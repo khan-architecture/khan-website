@@ -1,0 +1,108 @@
+{
+  "items": [
+    {
+      "icon": "survey",
+      "title": {
+        "en": "Architectural Survey & Measurement",
+        "ku": "پشکنین و پێوانی تەلارسازی",
+        "ar": "المسح والقياس المعماري"
+      },
+      "text": {
+        "en": "Precise on-site surveys of historic structures using laser scanning and photogrammetry to capture every dimension and detail.",
+        "ku": "پشکنینی وردی شوێنی بۆ پێکهاتە مێژووییەکان بە بەکارهێنانی سکانی لەیزەری و فۆتۆگرامێتری بۆ گرتنی هەموو ڕەهەند و وردەکارییەک.",
+        "ar": "مسوحات ميدانية دقيقة للأبنية التاريخية باستخدام المسح بالليزر والمسح التصويري لالتقاط كل بُعد وتفصيل."
+      }
+    },
+    {
+      "icon": "cube",
+      "title": {
+        "en": "3D Architectural Modelling",
+        "ku": "مۆدێلکردنی تەلارسازیی سێ ڕەهەندی",
+        "ar": "النمذجة المعمارية ثلاثية الأبعاد"
+      },
+      "text": {
+        "en": "High-fidelity digital 3D models of Erbil's historic buildings, citadel towers, khans, and mosques, accessible online.",
+        "ku": "مۆدێلی دیجیتاڵیی سێ ڕەهەندیی ورد بۆ بینا مێژووییەکانی هەولێر، بورجەکانی قەڵا، خانەکان و مزگەوتەکان، لەسەر هێڵ بەردەستن.",
+        "ar": "نماذج رقمية ثلاثية الأبعاد عالية الدقة لمباني أربيل التاريخية وأبراج القلعة والخانات والمساجد، متاحة عبر الإنترنت."
+      }
+    },
+    {
+      "icon": "layers",
+      "title": {
+        "en": "Structural Documentation",
+        "ku": "تۆمارکردنی پێکهاتەیی",
+        "ar": "التوثيق الإنشائي"
+      },
+      "text": {
+        "en": "Detailed elevation drawings, floor plans, and section cuts of heritage buildings produced to conservation-grade standards.",
+        "ku": "نەخشەی وردی ڕوو، پلانی نهۆم و بڕگەی بینا کەلەپوورییەکان کە بەپێی ستانداردی پاراستن بەرهەم دەهێنرێن.",
+        "ar": "رسومات واجهات ومساقط أفقية ومقاطع تفصيلية للمباني التراثية، مُنتَجة وفق معايير الصون."
+      }
+    },
+    {
+      "icon": "shield",
+      "title": {
+        "en": "Heritage Conservation Support",
+        "ku": "پشتگیریی پاراستنی کەلەپوور",
+        "ar": "دعم صون التراث"
+      },
+      "text": {
+        "en": "Providing architectural records to support restoration teams, enabling authentic and evidence-based conservation work.",
+        "ku": "دابینکردنی تۆماری تەلارسازی بۆ پشتگیریی تیمەکانی نۆژەنکردنەوە، بۆ ئەوەی کاری پاراستن ڕەسەن و بەڵگەبنەما بێت.",
+        "ar": "توفير سجلات معمارية لدعم فرق الترميم، بما يتيح عملاً في الصون أصيلاً وقائماً على الأدلة."
+      }
+    },
+    {
+      "icon": "camera",
+      "title": {
+        "en": "Virtual Architectural Tours",
+        "ku": "گەشتی ئەلکترۆنیی تەلارسازی",
+        "ar": "جولات معمارية افتراضية"
+      },
+      "text": {
+        "en": "Immersive virtual walk-throughs of Erbil's most significant architectural sites, accessible from anywhere in the world.",
+        "ku": "گەشتی ئەلکترۆنیی نوقمکەر بە گرنگترین شوێنە تەلارسازییەکانی هەولێردا، لە هەر شوێنێکی جیهانەوە بەردەستە.",
+        "ar": "جولات افتراضية غامرة في أهم المواقع المعمارية في أربيل، يمكن الوصول إليها من أي مكان في العالم."
+      }
+    },
+    {
+      "icon": "map",
+      "title": {
+        "en": "Urban Morphology Mapping",
+        "ku": "نەخشەکێشانی شێوەشناسیی شارستانی",
+        "ar": "رسم المورفولوجيا العمرانية"
+      },
+      "text": {
+        "en": "Documenting the historic urban fabric of Erbil — street networks, plot boundaries, building typologies, and spatial evolution.",
+        "ku": "تۆمارکردنی تەختەی شارستانیی مێژووییی هەولێر — تۆڕی شەقامەکان، سنووری پارچە زەوییەکان، جۆرەکانی بینا، و گەشەی شوێنی.",
+        "ar": "توثيق النسيج العمراني التاريخي لأربيل — شبكات الشوارع وحدود القطع وأنماط المباني والتطور المكاني."
+      }
+    },
+    {
+      "icon": "archive",
+      "title": {
+        "en": "Digital Archive",
+        "ku": "ئەرشیفی دیجیتاڵ",
+        "ar": "الأرشيف الرقمي"
+      },
+      "text": {
+        "en": "A growing repository of architectural drawings, historical photographs, and survey data freely accessible to researchers.",
+        "ku": "کۆگایەکی گەشەسەندوو لە نەخشەی تەلارسازی، وێنەی مێژوویی و داتای پشکنین کە بێبەرامبەر بۆ توێژەران بەردەستە.",
+        "ar": "مستودع متنامٍ من الرسومات المعمارية والصور التاريخية وبيانات المسح، متاح مجاناً للباحثين."
+      }
+    },
+    {
+      "icon": "book",
+      "title": {
+        "en": "Publications & Research",
+        "ku": "بڵاوکراوە و توێژینەوە",
+        "ar": "الإصدارات والبحوث"
+      },
+      "text": {
+        "en": "Producing scholarly publications on Erbil's architectural history, contributing to global knowledge of Kurdish heritage.",
+        "ku": "بەرهەمهێنانی بڵاوکراوەی زانستی دەربارەی مێژووی تەلارسازیی هەولێر، بۆ بەشداریکردن لە زانیاریی جیهانیی کەلەپووری کوردی.",
+        "ar": "إنتاج إصدارات علمية عن تاريخ أربيل المعماري، إسهاماً في المعرفة العالمية بالتراث الكردي."
+      }
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "slug": "about",
+  "title": {
+    "en": "About KHAN",
+    "ku": "دەربارەی خان",
+    "ar": "عن خان"
+  },
+  "description": {
+    "en": "KHAN is a non-governmental organization in Erbil documenting the architectural heritage of Kurdistan and Iraq — who we are, why we exist, and how we work.",
+    "ku": "خان ڕێکخراوێکی نەحکوومییە لە هەولێر کە میراتی تەلارسازی کوردستان و عێراق تۆمار دەکات — ئێمە کێین، بۆچی هەین، و چۆن کار دەکەین.",
+    "ar": "خان منظمة غير حكومية في أربيل توثّق التراث المعماري في كردستان والعراق — من نحن، ولماذا وُجدنا، وكيف نعمل."
+  },
+  "blocks": [
+    {
+      "type": "phead",
+      "eyebrow": {
+        "en": "About",
+        "ku": "دەربارە",
+        "ar": "من نحن"
+      },
+      "title": {
+        "en": "We work where heritage, architecture and nature meet.",
+        "ku": "ئێمە لەو خاڵەدا کار دەکەین کە کەلەپوور، تەلارسازی و سروشت پێکەوە دەگەن.",
+        "ar": "نعمل حيث يلتقي التراث والعمارة والطبيعة."
+      },
+      "lede": {
+        "en": "KHAN is a non-governmental organization based in Erbil, working across the Kurdistan Region and Iraq.",
+        "ku": "خان ڕێکخراوێکی نەحکوومییە کە لە هەولێر بنیاتنراوە و لە سەرانسەری هەرێمی کوردستان و عێراقدا کار دەکات.",
+        "ar": "خان منظمة غير حكومية مقرها أربيل، تعمل في إقليم كردستان والعراق."
+      }
+    },
+    {
+      "type": "text",
+      "eyebrow": {
+        "en": "Why we exist",
+        "ku": "بۆچی هەین",
+        "ar": "لماذا وُجدنا"
+      },
+      "title": {
+        "en": "Most of what is lost is lost quietly.",
+        "ku": "زۆربەی ئەوەی لەدەست دەچێت، بێدەنگ لەدەست دەچێت.",
+        "ar": "معظم ما يُفقد يُفقد بصمت."
+      },
+      "paragraphs": {
+        "en": [
+          "Buildings rarely disappear in a single dramatic event. They disappear through a slow accumulation of small decisions — a roof not repaired, a craft not passed on, an orchard sold, a channel filled in. By the time a loss is obvious enough to make the news, the knowledge needed to reverse it has usually gone too.",
+          "KHAN was founded to interrupt that sequence at the earliest possible point. We document before we intervene, we train while we repair, and we publish everything we learn so that the next repair does not have to start from nothing.",
+          "We are architects, surveyors, conservators, ecologists and archivists. We work with municipalities, universities, religious authorities and — most often — with the families who actually own and occupy the places in question."
+        ],
+        "ku": [
+          "بیناکان بەدەگمەن لە ڕووداوێکی دراماتیکی تاکدا لەناو دەچن. لە ڕێگەی کۆبوونەوەی هێواشی بڕیارە بچووکەکانەوە لەناو دەچن — سەقفێک چاک نەکراوە، پیشەیەک نەگوازراوەتەوە، باخێک فرۆشراوە، جۆگەیەک پڕکراوەتەوە. کاتێک لەدەستدانێک ئەوەندە ئاشکرا دەبێت کە ببێتە هەواڵ، ئەو زانیارییەی پێویستە بۆ گەڕاندنەوەی، بەزۆری ئەویش ڕۆیشتووە.",
+          "خان دامەزرا بۆ پچڕاندنی ئەم زنجیرەیە لە زووترین خاڵی گونجاودا. پێش دەستوەردان تۆمار دەکەین، لە کاتی چاککردنەوەدا ڕاهێنان دەکەین، و هەموو ئەوەی فێری دەبین بڵاوی دەکەینەوە بۆ ئەوەی چاککردنەوەی داهاتوو پێویست نەکات لە هیچەوە دەست پێ بکات.",
+          "ئێمە تەلارساز، پشکنەر، پارێزەر، ژینگەناس و ئەرشیفکارین. لەگەڵ شارەوانییەکان، زانکۆکان، دەسەڵاتە ئایینییەکان و — زۆرترین جار — لەگەڵ ئەو خێزانانە کار دەکەین کە بەڕاستی خاوەن و دانیشتووی ئەو شوێنانەن."
+        ],
+        "ar": [
+          "نادراً ما تختفي المباني في حدث درامي واحد. إنها تختفي عبر تراكم بطيء لقرارات صغيرة — سقف لم يُصلح، حرفة لم تُورَّث، بستان بيع، قناة رُدمت. وحين يصبح الفقد واضحاً بما يكفي ليصير خبراً، تكون المعرفة اللازمة لعكسه قد رحلت أيضاً.",
+          "تأسست خان لتقطع هذا التسلسل عند أبكر نقطة ممكنة. نوثّق قبل أن نتدخل، وندرّب بينما نُصلح، وننشر كل ما نتعلمه كي لا يبدأ الإصلاح التالي من الصفر.",
+          "نحن معماريون ومساحون ومرمّمون وعلماء بيئة وأرشيفيون. نعمل مع البلديات والجامعات والسلطات الدينية — وفي الأغلب — مع العائلات التي تملك هذه الأماكن وتسكنها فعلاً."
+        ]
+      }
+    },
+    {
+      "type": "band",
+      "theme": "dark",
+      "eyebrow": {
+        "en": "How we work",
+        "ku": "چۆن کار دەکەین",
+        "ar": "كيف نعمل"
+      },
+      "title": {
+        "en": "Four commitments we do not negotiate.",
+        "ku": "چوار پابەندبوون کە دانوستانیان لەسەر ناکەین.",
+        "ar": "أربعة التزامات لا نساوم عليها."
+      },
+      "points": [
+        {
+          "title": {
+            "en": "Document first",
+            "ku": "سەرەتا تۆمار بکە",
+            "ar": "التوثيق أولاً"
+          },
+          "text": {
+            "en": "No intervention begins before the site is measured, drawn and photographed. If funding disappears mid-project, the record still exists.",
+            "ku": "هیچ دەستوەردانێک دەست پێ ناکات پێش ئەوەی شوێنەکە بپێورێت، نەخشەی بۆ بکێشرێت و وێنەی بگیرێت. ئەگەر پارەدان لە ناوەڕاستی پڕۆژەدا بوەستێت، تۆمارەکە هێشتا هەیە.",
+            "ar": "لا يبدأ أي تدخّل قبل قياس الموقع ورسمه وتصويره. وإذا توقّف التمويل في منتصف المشروع، يبقى السجل موجوداً."
+          }
+        },
+        {
+          "title": {
+            "en": "Train while repairing",
+            "ku": "لە کاتی چاککردنەوەدا ڕاهێنان بکە",
+            "ar": "التدريب أثناء الإصلاح"
+          },
+          "text": {
+            "en": "Every construction contract carries an apprenticeship requirement. Skills stay in the region after we leave.",
+            "ku": "هەموو گرێبەستێکی بیناسازی مەرجی فێرخوازی لەگەڵدایە. شارەزاییەکان دوای ڕۆیشتنمان لە ناوچەکە دەمێننەوە.",
+            "ar": "كل عقد إنشاء يحمل شرط تدريب مهني. تبقى المهارات في المنطقة بعد رحيلنا."
+          }
+        },
+        {
+          "title": {
+            "en": "Publish openly",
+            "ku": "بە کراوەیی بڵاو بکەرەوە",
+            "ar": "النشر المفتوح"
+          },
+          "text": {
+            "en": "Drawings, datasets and methods are released for free reuse — including by people who disagree with us.",
+            "ku": "نەخشە، کۆمەڵە داتا و ڕێبازەکان بۆ بەکارهێنانەوەی بێبەرامبەر بڵاو دەکرێنەوە — لەوانەش لەلایەن ئەو کەسانەی لەگەڵمان کۆک نین.",
+            "ar": "تُنشر الرسومات والبيانات والمناهج لإعادة استخدام حرّة — بما في ذلك من قِبل من يختلفون معنا."
+          }
+        },
+        {
+          "title": {
+            "en": "Local materials",
+            "ku": "کەرەستەی ناوخۆیی",
+            "ar": "مواد محلية"
+          },
+          "text": {
+            "en": "We specify earth, lime and stone from within the region wherever the structure allows it.",
+            "ku": "خۆڵ، گەچ و بەردی ناو ناوچەکە دیاری دەکەین لە هەر شوێنێک کە پێکهاتەکە ڕێگەی پێبدات.",
+            "ar": "نحدّد التراب والجير والحجر من داخل المنطقة حيثما سمح الإنشاء بذلك."
+          }
+        }
+      ]
+    },
+    {
+      "type": "team",
+      "eyebrow": {
+        "en": "People",
+        "ku": "کەسان",
+        "ar": "الفريق"
+      },
+      "title": {
+        "en": "The team",
+        "ku": "تیمەکە",
+        "ar": "الفريق"
+      },
+      "lede": {
+        "en": "Replace these entries with your real team through the admin panel — name, role and photo.",
+        "ku": "ئەم تۆمارانە بە تیمی ڕاستەقینەت بگۆڕەوە لە ڕێگەی پانێڵی بەڕێوەبردنەوە — ناو، ئەرک و وێنە.",
+        "ar": "استبدل هذه المدخلات بفريقك الحقيقي عبر لوحة التحكم — الاسم والدور والصورة."
+      },
+      "items": [
+        {
+          "name": "—",
+          "photo": "",
+          "role": {
+            "en": "Director",
+            "ku": "بەڕێوەبەر",
+            "ar": "المدير"
+          }
+        },
+        {
+          "name": "—",
+          "photo": "",
+          "role": {
+            "en": "Head of documentation",
+            "ku": "سەرۆکی تۆمارکردن",
+            "ar": "رئيس التوثيق"
+          }
+        },
+        {
+          "name": "—",
+          "photo": "",
+          "role": {
+            "en": "Conservation lead",
+            "ku": "بەرپرسی پاراستن",
+            "ar": "مسؤول الصون"
+          }
+        },
+        {
+          "name": "—",
+          "photo": "",
+          "role": {
+            "en": "Landscape & ecology",
+            "ku": "دیمەن و ژینگە",
+            "ar": "المشهد والبيئة"
+          }
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "eyebrow": {
+        "en": "Work with us",
+        "ku": "لەگەڵمان کار بکە",
+        "ar": "اعمل معنا"
+      },
+      "title": {
+        "en": "Partnerships, commissions and collaborations.",
+        "ku": "هاوبەشی، ئەرکی سپێردراو و هاوکاری.",
+        "ar": "شراكات وتكليفات وتعاونات."
+      },
+      "lede": {
+        "en": "If you hold a site, fund conservation work, or want to bring KHAN into a project, we would like to hear from you.",
+        "ku": "ئەگەر خاوەنی شوێنێکیت، خەرجیی کاری پاراستن دەدەیت، یان دەتەوێت خان بهێنیتە ناو پڕۆژەیەکەوە، حەز دەکەین لێت ببیستین.",
+        "ar": "إن كنت تملك موقعاً، أو تموّل أعمال صون، أو ترغب في إشراك خان في مشروع، يسعدنا أن نسمع منك."
+      },
+      "primary": {
+        "label": {
+          "en": "Contact us",
+          "ku": "پەیوەندیمان پێوە بکە",
+          "ar": "تواصل معنا"
+        },
+        "url": "contact"
+      },
+      "secondary": {
+        "label": {
+          "en": "Our approach",
+          "ku": "ڕێبازمان",
+          "ar": "منهجنا"
+        },
+        "url": "approach"
+      }
+    }
+  ]
+}

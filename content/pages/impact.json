@@ -1,0 +1,210 @@
+{
+  "slug": "impact",
+  "title": {
+    "en": "Impact",
+    "ku": "کاریگەری",
+    "ar": "الأثر"
+  },
+  "description": {
+    "en": "What the documentation work has produced — buildings recorded, drawings published, people trained — and what still stands because of it.",
+    "ku": "کاری تۆمارکردن چی بەرهەم هێناوە — بینای تۆمارکراو، نەخشەی بڵاوکراوە، کەسانی ڕاهێنراو — و چی هێشتا بەهۆیەوە ماوە.",
+    "ar": "ما أنتجه عمل التوثيق — مبانٍ موثّقة، ورسومات منشورة، وأشخاص مدرَّبون — وما لا يزال قائماً بفضله."
+  },
+  "blocks": [
+    {
+      "type": "phead",
+      "eyebrow": {
+        "en": "Impact",
+        "ku": "کاریگەری",
+        "ar": "الأثر"
+      },
+      "title": {
+        "en": "What nine years produced.",
+        "ku": "نۆ ساڵ چی بەرهەم هێنا.",
+        "ar": "ما أنتجته تسع سنوات."
+      },
+      "lede": {
+        "en": "Numbers are the easy part. Underneath each one is a building still standing and someone who now knows how to keep it that way.",
+        "ku": "ژمارەکان ئاسانترین بەشن. لە ژێر هەر یەکێکیاندا بینایەکە هێشتا ڕاوەستاوە و کەسێکە کە ئێستا دەزانێت چۆن بەو شێوەیە بیهێڵێتەوە.",
+        "ar": "الأرقام هي الجزء السهل. تحت كل رقم مبنى ما زال قائماً وشخص يعرف الآن كيف يبقيه كذلك."
+      }
+    },
+    {
+      "type": "stats",
+      "theme": "dark",
+      "items": [
+        {
+          "value": 42,
+          "suffix": "",
+          "label": {
+            "en": "Sites documented",
+            "ku": "شوێنی تۆمارکراو",
+            "ar": "موقعاً موثّقاً"
+          }
+        },
+        {
+          "value": 17,
+          "suffix": "",
+          "label": {
+            "en": "Restoration projects",
+            "ku": "پڕۆژەی نۆژەنکردنەوە",
+            "ar": "مشروع ترميم"
+          }
+        },
+        {
+          "value": 3400,
+          "suffix": "+",
+          "label": {
+            "en": "Workshop participants",
+            "ku": "بەشداربووی وۆرکشۆپ",
+            "ar": "مشاركاً في الورش"
+          }
+        },
+        {
+          "value": 128,
+          "suffix": "",
+          "label": {
+            "en": "Craftspeople trained",
+            "ku": "پیشەوەری ڕاهێنراو",
+            "ar": "حرفياً مدرَّباً"
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "eyebrow": {
+        "en": "Beyond the numbers",
+        "ku": "لە دەرەوەی ژمارەکان",
+        "ar": "ما وراء الأرقام"
+      },
+      "title": {
+        "en": "The measures we actually watch.",
+        "ku": "ئەو پێوانانەی بەڕاستی چاودێریان دەکەین.",
+        "ar": "المقاييس التي نراقبها فعلاً."
+      },
+      "paragraphs": {
+        "en": [
+          "A restored building is not a result. A restored building that is still maintained five years later, by people who were not paid by us to do it, is a result.",
+          "So the indicators we report against are deliberately awkward ones: how many trained craftspeople are still working in conservation two years on; how many of our published methods have been cited in municipal guidance; how much of a repaired landscape has been extended by the families themselves without being asked.",
+          "Where these measures are weak, we say so. The annual report includes a section on what did not work, and it is usually the most useful thing in it."
+        ],
+        "ku": [
+          "بینایەکی نۆژەنکراوە ئەنجام نییە. بینایەکی نۆژەنکراوە کە پێنج ساڵ دواتریش هێشتا چاودێری دەکرێت، لەلایەن کەسانێکەوە کە ئێمە پارەمان بۆ ئەم کارە نەداون، ئەوە ئەنجامە.",
+          "بۆیە ئەو پێوەرانەی ڕاپۆرتیان لەسەر دەدەین بە ئەنقەست ناڕەحەتن: چەند پیشەوەرێکی ڕاهێنراو دوو ساڵ دواتر هێشتا لە پاراستندا کار دەکەن؛ چەند لە ڕێبازە بڵاوکراوەکانمان لە ڕێنماییە شارەوانییەکاندا ئاماژەیان پێکراوە؛ چەندێک لە دیمەنێکی چاککراوە لەلایەن خۆی خێزانەکانەوە فراوان کراوە بێ ئەوەی داوایان لێ بکرێت.",
+          "لە هەر شوێنێک ئەم پێوانانە لاواز بن، دەیڵێین. ڕاپۆرتی ساڵانە بەشێکی هەیە دەربارەی ئەوەی سەرکەوتوو نەبووە، و بەزۆری بەسوودترین شتی ناوییەتی."
+        ],
+        "ar": [
+          "المبنى المرمَّم ليس نتيجة. أما المبنى المرمَّم الذي ما زال يُصان بعد خمس سنوات، على يد أشخاص لم ندفع لهم لفعل ذلك، فهو نتيجة.",
+          "لذا فإن المؤشرات التي نرفع عنها التقارير محرجة عن قصد: كم من الحرفيين المدرَّبين ما زالوا يعملون في الصون بعد عامين؛ وكم من مناهجنا المنشورة ورد ذكرها في الإرشادات البلدية؛ وكم من مشهد مُصلَح وسّعته العائلات نفسها دون أن يُطلب منها.",
+          "وحين تكون هذه المقاييس ضعيفة، نقول ذلك. يتضمن التقرير السنوي قسماً عمّا لم ينجح، وهو عادةً أنفع ما فيه."
+        ]
+      }
+    },
+    {
+      "type": "band",
+      "theme": "forest",
+      "eyebrow": {
+        "en": "Environment",
+        "ku": "ژینگە",
+        "ar": "البيئة"
+      },
+      "title": {
+        "en": "Conservation is a climate strategy.",
+        "ku": "پاراستن ستراتیژێکی کەشوهەوایە.",
+        "ar": "الصون استراتيجية مناخية."
+      },
+      "lede": {
+        "en": "The greenest building is almost always the one that already exists. Repair avoids the carbon that demolition and replacement release.",
+        "ku": "سەوزترین بینا بەنزیکەیی هەمیشە ئەوەیە کە پێشتر هەیە. چاککردنەوە لەو کاربۆنە دەبوێرێت کە ڕووخاندن و جێگرتنەوە بەربەستیان دەکەن.",
+        "ar": "المبنى الأكثر خضرة هو غالباً المبنى القائم أصلاً. فالإصلاح يتجنّب الكربون الذي يطلقه الهدم والاستبدال."
+      },
+      "points": [
+        {
+          "title": {
+            "en": "Embodied carbon retained",
+            "ku": "کاربۆنی پاراستراو",
+            "ar": "كربون مُجسَّد محفوظ"
+          },
+          "text": {
+            "en": "Reusing an existing structure keeps decades of embodied energy in place rather than sending it to landfill.",
+            "ku": "بەکارهێنانەوەی پێکهاتەیەکی بەردەست دەیان ساڵ وزەی جێگیرکراو لە شوێنی خۆیدا دەهێڵێتەوە لەبری ناردنی بۆ زبڵدان.",
+            "ar": "تُبقي إعادة استخدام بناء قائم عقوداً من الطاقة المُجسَّدة في مكانها بدل إرسالها إلى المكبّ."
+          }
+        },
+        {
+          "title": {
+            "en": "Cooling without machines",
+            "ku": "فێنککردنەوە بێ ئامێر",
+            "ar": "تبريد بلا آلات"
+          },
+          "text": {
+            "en": "Courtyards, mass walls and shade lower interior temperatures measurably, cutting electricity demand in summer.",
+            "ku": "حەوش، دیوارە قورسەکان و سێبەر پلەی گەرمیی ناوەوە بە شێوەیەکی پێوانەکراو نزم دەکەنەوە، و پێداویستیی کارەبا لە هاویندا کەم دەکەنەوە.",
+            "ar": "تخفض الأفنية والجدران الكتلية والظلال درجات الحرارة الداخلية بشكل قابل للقياس، ما يقلّص الطلب على الكهرباء صيفاً."
+          }
+        },
+        {
+          "title": {
+            "en": "Landscapes that hold water",
+            "ku": "دیمەنی ئاوڕاگر",
+            "ar": "مشاهد تحتفظ بالماء"
+          },
+          "text": {
+            "en": "Terraces and channels slow runoff, reduce erosion and keep groundwater available through the dry months.",
+            "ku": "تەراسە و جۆگەکان ڕۆیشتنی ئاو هێواش دەکەنەوە، ڕووخان کەم دەکەنەوە و ئاوی ژێر زەوی لە مانگە وشکەکاندا بەردەست دەهێڵنەوە.",
+            "ar": "تبطّئ المدرّجات والقنوات الجريان السطحي وتقلّل التعرية وتُبقي المياه الجوفية متاحة خلال أشهر الجفاف."
+          }
+        }
+      ]
+    },
+    {
+      "type": "publications",
+      "eyebrow": {
+        "en": "Evidence",
+        "ku": "بەڵگە",
+        "ar": "الأدلة"
+      },
+      "title": {
+        "en": "Read the underlying reports",
+        "ku": "ڕاپۆرتە بنەڕەتییەکان بخوێنەرەوە",
+        "ar": "اقرأ التقارير الأساسية"
+      },
+      "limit": 3
+    },
+    {
+      "type": "cta",
+      "eyebrow": {
+        "en": "Support",
+        "ku": "پشتگیری",
+        "ar": "الدعم"
+      },
+      "title": {
+        "en": "Fund the documentation of a site.",
+        "ku": "خەرجیی تۆمارکردنی شوێنێک بدە.",
+        "ar": "موّل توثيق موقع."
+      },
+      "lede": {
+        "en": "A full survey of a single building costs less than most people expect — and it is the one thing that cannot be done after the loss.",
+        "ku": "پشکنینی تەواوی یەک بینا کەمتر تێدەچێت لەوەی زۆربەی خەڵک چاوەڕێی دەکەن — و ئەو تاکە شتەیە کە دوای لەدەستدان ناکرێت.",
+        "ar": "يكلّف المسح الكامل لمبنى واحد أقل ممّا يتوقع معظم الناس — وهو الشيء الوحيد الذي لا يمكن فعله بعد الفقد."
+      },
+      "primary": {
+        "label": {
+          "en": "Support KHAN",
+          "ku": "پشتگیری خان بکە",
+          "ar": "ادعم خان"
+        },
+        "url": "donate"
+      },
+      "secondary": {
+        "label": {
+          "en": "Get involved",
+          "ku": "بەشداری بکە",
+          "ar": "شارك معنا"
+        },
+        "url": "get-involved"
+      }
+    }
+  ]
+}

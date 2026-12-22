@@ -1,0 +1,178 @@
+{
+  "items": [
+    {
+      "slug": "erbil-citadel-workshops",
+      "featured": true,
+      "category": "architecture",
+      "year": "2025",
+      "image": "",
+      "location": { "en": "Erbil Citadel, Erbil", "ku": "قەڵای هەولێر، هەولێر", "ar": "قلعة أربيل، أربيل" },
+      "title": { "en": "Erbil Citadel Craft Workshops", "ku": "وۆرکشۆپەکانی پیشەی قەڵای هەولێر", "ar": "ورش الحرف في قلعة أربيل" },
+      "summary": { "en": "Six derelict houses on the citadel's southern edge repaired as working studios for plasterers, stonemasons and joiners — and as a training school for the next generation.", "ku": "شەش خانووی وێرانبوو لە باشووری قەڵاکە چاککرانەوە وەک ستۆدیۆی کارکردن بۆ گەچکار، بەردتاش و دارتاش — و وەک قوتابخانەیەکی ڕاهێنان بۆ نەوەی داهاتوو.", "ar": "ستة بيوت مهجورة على الحافة الجنوبية للقلعة أُعيد ترميمها كمشاغل عاملة للجصّاصين والحجّارين والنجّارين — وكمدرسة تدريب للجيل القادم." },
+      "body": {
+        "en": [
+          "The southern quarter of the Erbil Citadel held some of the last intact examples of nineteenth-century domestic plasterwork in the region. By 2021 four of the six houses had lost their roofs, and winter rain was doing in a season what neglect had taken decades to begin.",
+          "KHAN worked with the citadel authority and eleven local craftspeople to stabilise the structures using lime mortar and reclaimed brick, deliberately avoiding cement. The buildings now function as paid workshops: every restoration contract that comes through them carries an apprenticeship requirement, so the repair of the city funds the training of the people who will repair it next."
+        ],
+        "ku": [
+          "گەڕەکی باشووری قەڵای هەولێر هەندێک لە دوایین نموونە ساغەکانی گەچکاریی ماڵانی سەدەی نۆزدەیەمی لە ناوچەکەدا لەخۆ گرتبوو. تا ساڵی ٢٠٢١ چوار لە شەش خانووەکە سەقفەکانیان لەدەست دابوو، و بارانی زستان لە وەرزێکدا ئەوەی دەکرد کە پشتگوێخستن دەیان ساڵی پێویست بوو بۆ دەستپێکردنی.",
+          "خان لەگەڵ دەسەڵاتی قەڵاکە و یازدە پیشەوەری ناوخۆیی کاری کرد بۆ جێگیرکردنی پێکهاتەکان بە بەکارهێنانی مەلاتی گەچ و خشتی دووبارە بەکارهێنراو، بە ئەنقەست دوورکەوتنەوە لە چیمەنتۆ. ئێستا بیناکان وەک وۆرکشۆپی بەکرێ کار دەکەن: هەموو گرێبەستێکی نۆژەنکردنەوە کە بەناویاندا تێدەپەڕێت مەرجی فێرخوازی لەخۆ دەگرێت، بۆیە چاککردنەوەی شارەکە خەرجی ڕاهێنانی ئەو کەسانە دابین دەکات کە دواتر چاکی دەکەنەوە."
+        ],
+        "ar": [
+          "احتوى الحي الجنوبي من قلعة أربيل بعضاً من آخر النماذج السليمة لأعمال الجصّ المنزلية من القرن التاسع عشر في المنطقة. وبحلول عام ٢٠٢١ كانت أربعة من البيوت الستة قد فقدت سقوفها، وكانت أمطار الشتاء تُنجز في موسم واحد ما استغرق الإهمال عقوداً ليبدأه.",
+          "عملت خان مع هيئة القلعة وأحد عشر حرفياً محلياً على تثبيت الأبنية باستخدام مونة الجير والطابوق المستعاد، مع تجنّب الإسمنت عمداً. تعمل المباني اليوم كورش مأجورة: كل عقد ترميم يمرّ عبرها يحمل شرط تدريب مهني، فيصبح إصلاح المدينة ممولاً لتدريب من سيصلحها لاحقاً."
+        ]
+      },
+      "facts": [
+        { "label": { "en": "Buildings", "ku": "بینا", "ar": "مبانٍ" }, "value": { "en": "6 houses", "ku": "٦ خانوو", "ar": "٦ بيوت" } },
+        { "label": { "en": "Craftspeople", "ku": "پیشەوەر", "ar": "حرفيون" }, "value": { "en": "11 trained", "ku": "١١ ڕاهێنراو", "ar": "١١ مدرَّباً" } },
+        { "label": { "en": "Completed", "ku": "تەواوبوو", "ar": "اكتمل" }, "value": { "en": "2025", "ku": "٢٠٢٥", "ar": "٢٠٢٥" } }
+      ]
+    },
+    {
+      "slug": "halabja-memory-archive",
+      "featured": false,
+      "category": "heritage",
+      "year": "2025",
+      "image": "",
+      "location": { "en": "Halabja", "ku": "هەڵەبجە", "ar": "حلبجة" },
+      "title": { "en": "Halabja Community Memory Archive", "ku": "ئەرشیفی یادەوەریی کۆمەڵگای هەڵەبجە", "ar": "أرشيف ذاكرة مجتمع حلبجة" },
+      "summary": { "en": "A public archive of drawings, photographs and recorded testimony describing the town as it stood before 1988 — built from what families kept in their own homes.", "ku": "ئەرشیفێکی گشتی لە نەخشە، وێنە و شایەتحاڵی تۆمارکراو کە شارۆچکەکە وەک ئەوەی پێش ١٩٨٨ بووە وەسف دەکات — لەو شتانەوە دروستکراوە کە خێزانەکان لە ماڵەکانی خۆیاندا پاراستوویانە.", "ar": "أرشيف عام من الرسومات والصور والشهادات المسجّلة يصف البلدة كما كانت قبل عام ١٩٨٨ — مبنيّ ممّا احتفظت به العائلات في بيوتها." },
+      "body": {
+        "en": [
+          "Almost no architectural record survives of Halabja before 1988. What exists sits in family albums, in the memory of people who grew up there, and in a handful of municipal drawings that were never digitised.",
+          "Over eighteen months KHAN ran open scanning days in the town: residents brought photographs, deeds and letters, and left with the originals plus a digital copy. Alongside this, forty-three recorded interviews reconstruct streets, courtyards and shopfronts that no longer exist. The archive is free, bilingual and hosted publicly — it belongs to Halabja, not to us."
+        ],
+        "ku": [
+          "بەنزیکەیی هیچ تۆمارێکی تەلارسازیی هەڵەبجە پێش ١٩٨٨ نەماوە. ئەوەی هەیە لە ئەلبومی خێزانەکان، لە یادەوەریی ئەو کەسانەی لەوێ گەورە بوون، و لە چەند نەخشەیەکی شارەوانی کە هەرگیز دیجیتاڵ نەکراون.",
+          "بە درێژایی هژدە مانگ خان ڕۆژانی سکانکردنی کراوەی لە شارەکەدا ئەنجام دا: دانیشتووان وێنە، سەنەد و نامەیان دەهێنا، و بە ئەسڵەکە لەگەڵ کۆپییەکی دیجیتاڵ دەگەڕانەوە. لەگەڵ ئەمەدا، چل و سێ چاوپێکەوتنی تۆمارکراو شەقام، حەوش و بەردەم دوکانەکان دووبارە دروست دەکەنەوە کە ئیتر بوونیان نییە. ئەرشیفەکە بێبەرامبەرە، دووزمانەیە و بە شێوەی گشتی هەڵگیراوە — موڵکی هەڵەبجەیە، نەک ئێمە."
+        ],
+        "ar": [
+          "لم يبقَ تقريباً أي سجل معماري لحلبجة قبل عام ١٩٨٨. ما هو موجود يقبع في ألبومات العائلات، وفي ذاكرة من نشأوا هناك، وفي حفنة من الرسومات البلدية التي لم تُرقمن قط.",
+          "على مدى ثمانية عشر شهراً نظّمت خان أيام مسح ضوئي مفتوحة في البلدة: كان السكان يحضرون الصور والسندات والرسائل، ويعودون بالأصول مع نسخة رقمية. وإلى جانب ذلك، تعيد ثلاث وأربعون مقابلة مسجّلة بناء شوارع وأفنية وواجهات محال لم تعد قائمة. الأرشيف مجاني وثنائي اللغة ومستضاف علناً — إنه ملك لحلبجة، لا لنا."
+        ]
+      },
+      "facts": [
+        { "label": { "en": "Items scanned", "ku": "بەرهەمی سکانکراو", "ar": "مواد ممسوحة" }, "value": { "en": "2,900+", "ku": "٢٬٩٠٠+", "ar": "٢٬٩٠٠+" } },
+        { "label": { "en": "Interviews", "ku": "چاوپێکەوتن", "ar": "مقابلات" }, "value": { "en": "43", "ku": "٤٣", "ar": "٤٣" } },
+        { "label": { "en": "Access", "ku": "دەستگەیشتن", "ar": "الوصول" }, "value": { "en": "Free & public", "ku": "بێبەرامبەر و گشتی", "ar": "مجاني وعام" } }
+      ]
+    },
+    {
+      "slug": "amedi-hillside-terraces",
+      "featured": false,
+      "category": "nature",
+      "year": "2024",
+      "image": "",
+      "location": { "en": "Amedi, Duhok", "ku": "ئامێدی، دهۆک", "ar": "العمادية، دهوك" },
+      "title": { "en": "Amedi Hillside Terrace Restoration", "ku": "نۆژەنکردنەوەی تەراسەکانی شاخی ئامێدی", "ar": "ترميم مدرّجات سفح العمادية" },
+      "summary": { "en": "Rebuilding four kilometres of dry-stone agricultural terraces to stop soil loss below the old town — landscape repair as heritage conservation.", "ku": "دروستکردنەوەی چوار کیلۆمەتر تەراسەی کشتوکاڵیی بەردی وشک بۆ ڕاگرتنی لەدەستدانی خاک لە خوارووی شارە کۆنەکە — چاککردنەوەی دیمەن وەک پاراستنی کەلەپوور.", "ar": "إعادة بناء أربعة كيلومترات من المدرّجات الزراعية الحجرية الجافة لوقف انجراف التربة أسفل البلدة القديمة — إصلاح المشهد بوصفه صوناً للتراث." },
+      "body": {
+        "en": [
+          "The terraces below Amedi are several centuries old and were maintained continuously until the 1980s. Once abandoned, each winter carried away soil that had taken generations to build, undermining the slope the historic town sits on.",
+          "Working with fourteen families who hold land on the slope, KHAN rebuilt the retaining walls using the original dry-stone technique — no mortar, stones sorted and laid so the wall drains rather than dams. Olive, fig and pomegranate were replanted on the recovered ground. Soil monitoring in the two winters since shows loss reduced by roughly two thirds."
+        ],
+        "ku": [
+          "تەراسەکانی خوارووی ئامێدی چەند سەدەیەکیان بەسەردا تێپەڕیوە و بەردەوام تا ساڵانی ١٩٨٠ چاودێری کراون. دوای وازهێنان لێیان، هەموو زستانێک خاکێکی دەبرد کە چەندین نەوەی خایاندبوو بۆ دروستبوونی، و ئەو لێژاییەی لاواز دەکرد کە شارە مێژووییەکەی لەسەرە.",
+          "بە کارکردن لەگەڵ چواردە خێزان کە زەوییان لەسەر لێژاییەکە هەیە، خان دیوارە ڕاگرەکانی بە تەکنیکی ڕەسەنی بەردی وشک دروست کردەوە — بێ مەلات، بەردەکان پۆلێن کراون و دانراون بۆ ئەوەی دیوارەکە ئاو دەربکات نەک بەربەستی بکات. زەیتوون، هەنجیر و هەنار لەسەر زەوییە گەڕاوەکە چێنرانەوە. چاودێری خاک لە دوو زستانی ڕابردوودا نیشان دەدات کە لەدەستدان بەنزیکەیی بە دوو لەسەر سێ کەمبووەتەوە."
+        ],
+        "ar": [
+          "تعود مدرّجات أسفل العمادية إلى عدة قرون وظلّت تُصان باستمرار حتى ثمانينيات القرن الماضي. وبعد هجرها، صار كل شتاء يجرف تربة استغرق تكوينها أجيالاً، مقوّضاً المنحدر الذي تقوم عليه البلدة التاريخية.",
+          "بالعمل مع أربع عشرة عائلة تملك أرضاً على المنحدر، أعادت خان بناء الجدران الساندة بالتقنية الحجرية الجافة الأصلية — بلا مونة، تُفرز الحجارة وتُرصّ ليصرّف الجدار الماء بدل أن يحجزه. وأُعيدت زراعة الزيتون والتين والرمان على الأرض المستعادة. وتُظهر مراقبة التربة في الشتاءين التاليين انخفاض الفقد بنحو الثلثين."
+        ]
+      },
+      "facts": [
+        { "label": { "en": "Terraces rebuilt", "ku": "تەراسەی دروستکراوە", "ar": "مدرّجات معاد بناؤها" }, "value": { "en": "4 km", "ku": "٤ کم", "ar": "٤ كم" } },
+        { "label": { "en": "Families", "ku": "خێزان", "ar": "عائلات" }, "value": { "en": "14", "ku": "١٤", "ar": "١٤" } },
+        { "label": { "en": "Soil loss", "ku": "لەدەستدانی خاک", "ar": "فقد التربة" }, "value": { "en": "−66%", "ku": "−٦٦٪", "ar": "−٦٦٪" } }
+      ]
+    },
+    {
+      "slug": "mosul-riverside-school",
+      "featured": false,
+      "category": "architecture",
+      "year": "2024",
+      "image": "",
+      "location": { "en": "Old City, Mosul", "ku": "شاری کۆن، موسڵ", "ar": "المدينة القديمة، الموصل" },
+      "title": { "en": "Mosul Riverside School", "ku": "قوتابخانەی کەناری ڕووباری موسڵ", "ar": "مدرسة الموصل على ضفة النهر" },
+      "summary": { "en": "A primary school rebuilt inside the shell of a damaged courtyard house, using Mosul marble and traditional cooling rather than air conditioning.", "ku": "قوتابخانەیەکی سەرەتایی لە ناو کەلاکی خانوویەکی حەوشەداری زیانلێکەوتوو دروستکرایەوە، بە بەکارهێنانی مەڕمەڕی موسڵ و فێنککردنەوەی نەریتی لەبری ئامێری هەوای فێنک.", "ar": "مدرسة ابتدائية أُعيد بناؤها داخل هيكل بيت ذي فناء متضرّر، باستخدام رخام الموصل والتبريد التقليدي بدل التكييف." },
+      "body": {
+        "en": [
+          "The house had lost its upper floor and half its street facade, but the courtyard, the vaulted ground level and the riverside terrace survived. Demolition was the default recommendation; we argued for the opposite.",
+          "The school holds eight classrooms around the original courtyard. Deep reveals, the shaded arcade and the thermal mass of the surviving walls keep interior temperatures roughly six degrees below the street in July, with ceiling fans instead of air conditioning — a decision made as much for the electricity bill as for the carbon."
+        ],
+        "ku": [
+          "خانووەکە نهۆمی سەرەوە و نیوەی ڕووی شەقامەکەی لەدەست دابوو، بەڵام حەوشەکە، نهۆمی خوارەوەی قوبەدار و تەراسەی کەناری ڕووبار مابوونەوە. ڕووخاندن پێشنیاری بنەڕەتی بوو؛ ئێمە بەرگریمان لە پێچەوانەکەی کرد.",
+          "قوتابخانەکە هەشت پۆلی لە دەوری حەوشە ڕەسەنەکە لەخۆ گرتووە. کونە قووڵەکان، ڕێڕەوە سێبەردارەکە و قورسایی گەرمیی دیوارە ماوەکان پلەی گەرمیی ناوەوە بەنزیکەیی شەش پلە لە شەقامەکە نزمتر ڕادەگرن لە تەمووزدا، بە پەنکەی سەقف لەبری ئامێری هەوای فێنک — بڕیارێک کە بەقەد کاربۆن، بۆ پسوولەی کارەباش دراوە."
+        ],
+        "ar": [
+          "فقد البيت طابقه العلوي ونصف واجهته على الشارع، لكن الفناء والطابق الأرضي المعقود وشرفة النهر بقيت. كانت التوصية الافتراضية هي الهدم؛ وقد جادلنا بعكسها.",
+          "تضم المدرسة ثمانية صفوف حول الفناء الأصلي. تحافظ الفتحات العميقة والرواق المظلل والكتلة الحرارية للجدران الباقية على درجات حرارة داخلية أقل بنحو ست درجات من الشارع في تموز، بمراوح سقفية بدل التكييف — قرار اتُّخذ من أجل فاتورة الكهرباء بقدر ما اتُّخذ من أجل الكربون."
+        ]
+      },
+      "facts": [
+        { "label": { "en": "Classrooms", "ku": "پۆل", "ar": "صفوف" }, "value": { "en": "8", "ku": "٨", "ar": "٨" } },
+        { "label": { "en": "Pupils", "ku": "قوتابی", "ar": "تلاميذ" }, "value": { "en": "240", "ku": "٢٤٠", "ar": "٢٤٠" } },
+        { "label": { "en": "Cooling", "ku": "فێنککردنەوە", "ar": "التبريد" }, "value": { "en": "Passive", "ku": "بێ وزە", "ar": "سلبي" } }
+      ]
+    },
+    {
+      "slug": "lalish-water-channels",
+      "featured": false,
+      "category": "nature",
+      "year": "2023",
+      "image": "",
+      "location": { "en": "Lalish Valley, Duhok", "ku": "دۆڵی لالش، دهۆک", "ar": "وادي لالش، دهوك" },
+      "title": { "en": "Lalish Valley Water Channels", "ku": "جۆگەکانی ئاوی دۆڵی لالش", "ar": "قنوات المياه في وادي لالش" },
+      "summary": { "en": "Survey and repair of a spring-fed channel network that has irrigated the valley for centuries, mapped in full for the first time.", "ku": "پشکنین و چاککردنەوەی تۆڕی جۆگەی کانیاوی کە چەندین سەدەیە دۆڵەکە ئاو دەدات، بۆ یەکەم جار بە تەواوی نەخشەی بۆ کێشرا.", "ar": "مسح وإصلاح شبكة قنوات تغذّيها الينابيع وتروي الوادي منذ قرون، جرى رسم خريطتها كاملة لأول مرة." },
+      "body": {
+        "en": [
+          "The valley's channel system is a piece of engineering heritage that has never appeared on any official map. Sections run underground; others are cut directly into rock. Local knowledge of which stone lifts to divert which flow was held by three men, all over seventy.",
+          "KHAN surveyed and drew the full network, then repaired eleven collapsed sections with the same lime and stone technique used originally. The drawings, the flow measurements and the recorded interviews are published together, so the system can be maintained by people who did not grow up with it."
+        ],
+        "ku": [
+          "سیستەمی جۆگەکانی دۆڵەکە پارچەیەکی کەلەپووری ئەندازیارییە کە هەرگیز لەسەر هیچ نەخشەیەکی فەرمی دەرنەکەوتووە. بەشێکیان لە ژێر زەوییەوە دەڕۆن؛ بەشێکی تر ڕاستەوخۆ لە بەرد بڕدراون. زانیاریی ناوخۆیی سەبارەت بەوەی کام بەرد هەڵبگیرێت بۆ لادانی کام لێشاو، لای سێ پیاو بوو، هەموویان سەروو حەفتا ساڵ.",
+          "خان تۆڕەکەی بە تەواوی پشکنی و نەخشەی کێشا، پاشان یازدە بەشی ڕووخاوی بە هەمان تەکنیکی گەچ و بەردی سەرەتایی چاک کردەوە. نەخشەکان، پێوانەکانی لێشاو و چاوپێکەوتنە تۆمارکراوەکان پێکەوە بڵاو کراونەتەوە، بۆ ئەوەی سیستەمەکە لەلایەن کەسانێکەوە چاودێری بکرێت کە لەگەڵی گەورە نەبوون."
+        ],
+        "ar": [
+          "منظومة قنوات الوادي قطعة من التراث الهندسي لم تظهر قط على أي خريطة رسمية. تجري بعض المقاطع تحت الأرض، وأخرى محفورة في الصخر مباشرة. وكانت المعرفة المحلية بأي حجر يُرفع لتحويل أي تدفّق محصورة في ثلاثة رجال، جميعهم فوق السبعين.",
+          "مسحت خان الشبكة كاملة ورسمتها، ثم أصلحت أحد عشر مقطعاً منهاراً بالتقنية ذاتها من الجير والحجر المستخدمة أصلاً. نُشرت الرسومات وقياسات التدفق والمقابلات المسجّلة معاً، ليتمكّن من صيانة المنظومة من لم ينشأ معها."
+        ]
+      },
+      "facts": [
+        { "label": { "en": "Network mapped", "ku": "تۆڕی نەخشەکێشراو", "ar": "الشبكة الممسوحة" }, "value": { "en": "9.2 km", "ku": "٩٫٢ کم", "ar": "٩٫٢ كم" } },
+        { "label": { "en": "Sections repaired", "ku": "بەشی چاککراوە", "ar": "مقاطع مُصلحة" }, "value": { "en": "11", "ku": "١١", "ar": "١١" } },
+        { "label": { "en": "First full survey", "ku": "یەکەم پشکنینی تەواو", "ar": "أول مسح كامل" }, "value": { "en": "2023", "ku": "٢٠٢٣", "ar": "٢٠٢٣" } }
+      ]
+    },
+    {
+      "slug": "sulaymaniyah-earth-lab",
+      "featured": false,
+      "category": "heritage",
+      "year": "2023",
+      "image": "",
+      "location": { "en": "Sulaymaniyah", "ku": "سلێمانی", "ar": "السليمانية" },
+      "title": { "en": "Sulaymaniyah Earth Building Lab", "ku": "تاقیگەی بیناسازیی خۆڵی سلێمانی", "ar": "مختبر البناء الترابي في السليمانية" },
+      "summary": { "en": "An open testing facility for mud-brick, rammed earth and lime mixes made from regional soils, with published results any builder can use.", "ku": "تاقیگەیەکی کراوە بۆ تاقیکردنەوەی خشتی قوڕ، خۆڵی پەستێنراو و تێکەڵەی گەچ لە خاکی ناوچەکە، بە ئەنجامی بڵاوکراوە کە هەر بیناسازێک دەتوانێت بەکاری بهێنێت.", "ar": "منشأة اختبار مفتوحة للطوب الطيني والتراب المدكوك وخلطات الجير المصنوعة من تربة المنطقة، بنتائج منشورة يمكن لأي بنّاء استخدامها." },
+      "body": {
+        "en": [
+          "Contractors across the region will tell you earth construction is not strong enough for modern use. Very little of that claim rests on local testing — most of it is inherited assumption.",
+          "The lab tests compressive strength, erosion and thermal behaviour of mixes made from soils sampled across the governorate, and publishes every result openly, including the failures. Three municipalities now reference the data in their building guidance, and two commercial brickmakers have added a stabilised earth product."
+        ],
+        "ku": [
+          "وەرگرانی کار لە ناوچەکەدا پێت دەڵێن بیناسازیی خۆڵ بەهێز نییە بۆ بەکارهێنانی هاوچەرخ. زۆر کەم لەم بانگەشەیە پشت بە تاقیکردنەوەی ناوخۆیی دەبەستێت — زۆربەی گریمانەیەکی بەمیراتگیراوە.",
+          "تاقیگەکە بەهێزیی پەستان، ڕووخان و ڕەفتاری گەرمیی تێکەڵەکان تاقی دەکاتەوە کە لە خاکی وەرگیراو بە درێژایی پارێزگاکە دروستکراون، و هەموو ئەنجامێک بە کراوەیی بڵاو دەکاتەوە، لەوانەش شکستەکان. ئێستا سێ شارەوانی لە ڕێنماییە بیناسازییەکانیاندا ئاماژە بە داتاکە دەکەن، و دوو خشتدروستکەری بازرگانی بەرهەمێکی خۆڵی جێگیرکراویان زیاد کردووە."
+        ],
+        "ar": [
+          "سيخبرك المقاولون في المنطقة أن البناء الترابي ليس متيناً بما يكفي للاستخدام الحديث. لكن القليل جداً من هذا الادّعاء يستند إلى اختبارات محلية — معظمه افتراض موروث.",
+          "يختبر المختبر مقاومة الانضغاط والتعرية والسلوك الحراري لخلطات مصنوعة من تربة مأخوذة من أنحاء المحافظة، وينشر كل نتيجة علناً، بما فيها الإخفاقات. تستشهد ثلاث بلديات اليوم بهذه البيانات في إرشاداتها للبناء، وأضاف مصنعان تجاريان للطابوق منتجاً ترابياً مثبّتاً."
+        ]
+      },
+      "facts": [
+        { "label": { "en": "Soil samples", "ku": "نموونەی خاک", "ar": "عينات تربة" }, "value": { "en": "60", "ku": "٦٠", "ar": "٦٠" } },
+        { "label": { "en": "Mixes tested", "ku": "تێکەڵەی تاقیکراوە", "ar": "خلطات مختبرة" }, "value": { "en": "180", "ku": "١٨٠", "ar": "١٨٠" } },
+        { "label": { "en": "Data", "ku": "داتا", "ar": "البيانات" }, "value": { "en": "Open access", "ku": "دەستگەیشتنی کراوە", "ar": "وصول مفتوح" } }
+      ]
+    }
+  ]
+}

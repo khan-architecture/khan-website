@@ -1,0 +1,411 @@
+{
+  "items": [
+    {
+      "slug": "erbil-citadel",
+      "year": "2026",
+      "image": "",
+      "format": "survey",
+      "coords": {
+        "lat": 36.1911,
+        "lng": 44.0092
+      },
+      "era": "multi-period",
+      "status": "documented",
+      "kind": {
+        "en": "UNESCO World Heritage Site",
+        "ku": "شوێنی کەلەپووری جیهانیی یونسکۆ",
+        "ar": "موقع تراث عالمي لليونسكو"
+      },
+      "place": {
+        "en": "Erbil, Kurdistan Region",
+        "ku": "هەولێر، هەرێمی کوردستان",
+        "ar": "أربيل، إقليم كردستان"
+      },
+      "title": {
+        "en": "Erbil Citadel Architectural Legacy",
+        "ku": "میراتی تەلارسازیی قەڵای هەولێر",
+        "ar": "الإرث المعماري لقلعة أربيل"
+      },
+      "summary": {
+        "en": "A UNESCO World Heritage Site standing for over 6,000 years. Survey, structural documentation and 3D modelling of the citadel walls, towers, khans and houses.",
+        "ku": "شوێنێکی کەلەپووری جیهانیی یونسکۆ کە زیاتر لە ٦٬٠٠٠ ساڵە ڕاوەستاوە. پشکنین، تۆمارکردنی پێکهاتەیی و مۆدێلکردنی سێ ڕەهەندیی دیوار، بورج، خان و خانووەکانی قەڵاکە.",
+        "ar": "موقع تراث عالمي لليونسكو قائم منذ أكثر من ٦٬٠٠٠ عام. مسح وتوثيق إنشائي ونمذجة ثلاثية الأبعاد لأسوار القلعة وأبراجها وخاناتها وبيوتها."
+      },
+      "items": {
+        "en": "Survey · Elevations · 3D model · Virtual tour",
+        "ku": "پشکنین · ڕووەکان · مۆدێلی سێ ڕەهەندی · گەشتی ئەلکترۆنی",
+        "ar": "مسح · واجهات · نموذج ثلاثي الأبعاد · جولة افتراضية"
+      },
+      "gallery": [
+        {
+          "image": "",
+          "shape": "wide",
+          "caption": {
+            "en": "South facade, measured elevation",
+            "ku": "ڕووی باشوور، ڕووی پێوراو",
+            "ar": "الواجهة الجنوبية، رسم مقيس"
+          }
+        },
+        {
+          "image": "",
+          "shape": "square",
+          "caption": {
+            "en": "Courtyard, looking north",
+            "ku": "حەوش، ڕوو لە باکوور",
+            "ar": "الفناء، باتجاه الشمال"
+          }
+        },
+        {
+          "image": "",
+          "shape": "tall",
+          "caption": {
+            "en": "Decorative plasterwork detail",
+            "ku": "وردەکاریی گەچکاریی ڕازێنەرەوە",
+            "ar": "تفصيل من أعمال الجصّ الزخرفية"
+          }
+        },
+        {
+          "image": "",
+          "shape": "square",
+          "caption": {
+            "en": "Ground floor plan",
+            "ku": "پلانی نهۆمی خوارەوە",
+            "ar": "مسقط الطابق الأرضي"
+          }
+        },
+        {
+          "image": "",
+          "shape": "square",
+          "caption": {
+            "en": "Roof structure before stabilisation",
+            "ku": "پێکهاتەی سەقف پێش جێگیرکردن",
+            "ar": "هيكل السقف قبل التثبيت"
+          }
+        }
+      ],
+      "before": "",
+      "after": "",
+      "compareCaption": {
+        "en": "Drag the handle to compare the condition survey with the completed repair.",
+        "ku": "دەستەکە ڕابکێشە بۆ بەراوردکردنی پشکنینی دۆخ لەگەڵ چاککردنەوە تەواوبووەکە.",
+        "ar": "اسحب المقبض لمقارنة مسح الحالة بالإصلاح المنجز."
+      },
+      "explore": [
+        {
+          "type": "model",
+          "access": "free",
+          "url": "",
+          "title": {
+            "en": "3D model",
+            "ku": "مۆدێلی سێ ڕەهەندی",
+            "ar": "نموذج ثلاثي الأبعاد"
+          },
+          "note": {
+            "en": "Rotate the citadel tower, surveyed stone by stone.",
+            "ku": "قوللەی قەڵا بسووڕێنە، بەرد بە بەرد پشکنراوە.",
+            "ar": "أدر برج القلعة، الممسوح حجراً حجراً."
+          }
+        },
+        {
+          "type": "tour",
+          "access": "members",
+          "url": "",
+          "title": {
+            "en": "Virtual tour",
+            "ku": "گەشتی ئەلکترۆنی",
+            "ar": "جولة افتراضية"
+          },
+          "note": {
+            "en": "Walk the citadel lanes from your screen.",
+            "ku": "لە شاشەکەتەوە بە کۆڵانەکانی قەڵادا بڕۆ.",
+            "ar": "تجوّل في أزقة القلعة من شاشتك."
+          }
+        },
+        {
+          "type": "drawings",
+          "access": "members",
+          "url": "",
+          "title": {
+            "en": "Measured drawings",
+            "ku": "نەخشە پێوراوەکان",
+            "ar": "الرسومات المقيسة"
+          },
+          "note": {
+            "en": "Measured elevations, plans and the tower survey, as PDF.",
+            "ku": "ڕووە پێوراوەکان، پلانەکان و پشکنینی بورجەکە، بە PDF.",
+            "ar": "الواجهات المقيسة والمخططات ومسح البرج، بصيغة PDF."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "haji-daood-mosque",
+      "year": "2025",
+      "image": "/assets/img/uploads/haji-daood-interior.jpg",
+      "format": "survey",
+      "coords": {
+        "lat": null,
+        "lng": null
+      },
+      "era": "islamic",
+      "status": "documented",
+      "kind": {
+        "en": "Mosque",
+        "ku": "مزگەوت",
+        "ar": "مسجد"
+      },
+      "place": {
+        "en": "Erbil, Kurdistan Region",
+        "ku": "هەولێر، هەرێمی کوردستان",
+        "ar": "أربيل، إقليم كردستان"
+      },
+      "title": {
+        "en": "Haji Daood Mosque",
+        "ku": "مزگەوتی حاجی داود",
+        "ar": "جامع حاجي داود"
+      },
+      "summary": {
+        "en": "What holds up the domes? Measured survey, floor plan, long section and a 3D model of the prayer hall — six supports along its centre, seven bays along its length.",
+        "ku": "چی قوبەکان هەڵدەگرێت؟ پشکنینی پێوراو، پلان، بڕگەی درێژ و مۆدێلێکی سێ ڕەهەندی هۆڵی نوێژ — شەش ستوون بە درێژایی ناوەڕاستی، حەوت بڕگە بە درێژایی هۆڵەکە.",
+        "ar": "ما الذي يحمل القباب؟ مسح مقيس ومخطط أرضي ومقطع طولي ونموذج ثلاثي الأبعاد لقاعة الصلاة — ستة أسناد على محورها وسبع بحور على طولها."
+      },
+      "items": {
+        "en": "Survey · Plan · Section · 3D model",
+        "ku": "پشکنین · پلان · بڕگە · مۆدێلی سێ ڕەهەندی",
+        "ar": "مسح · مخطط · مقطع · نموذج ثلاثي الأبعاد"
+      },
+      "body": {
+        "en": [
+          "Arches carry the roof across the prayer hall, and a row of domes spans the bays between them. The structure reads clearly once it is drawn: the load travels from the domes, into the arches, down the six supports that run along the centre of the hall.",
+          "The plan records six supports along the centre of the hall. The long section records seven bays spanning its length. Together they explain a roof that looks complicated from below and turns out to be a single repeated idea.",
+          "The survey was made on site by measured hand survey and photogrammetry, then drawn to conservation standard and modelled in three dimensions."
+        ],
+        "ku": [
+          "تاقەکان سەقفەکە بە درێژایی هۆڵی نوێژدا هەڵدەگرن، و ڕیزێک قوبە بۆشاییەکانی نێوانیان دادەپۆشن. پێکهاتەکە بە ڕوونی دەخوێنرێتەوە کاتێک دەکێشرێت: بارەکە لە قوبەکانەوە دێت، دەچێتە ناو تاقەکان، و بەسەر ئەو شەش ستوونەدا دادەبەزێت کە بە ناوەڕاستی هۆڵەکەدا هەڵدەستن.",
+          "پلانەکە شەش ستوون بە درێژایی ناوەڕاستی هۆڵەکە تۆمار دەکات. بڕگە درێژەکە حەوت بڕگە بە درێژایی هۆڵەکە تۆمار دەکات. بەیەکەوە ئەو سەقفە ڕوون دەکەنەوە کە لە خوارەوە ئاڵۆز دیارە بەڵام دەرئەنجام یەک بیرۆکەی دووبارەکراوەیە.",
+          "پشکنینەکە لە شوێنەکەدا بە پێوانەی دەستی و فۆتۆگرامێتری ئەنجام درا، پاشان بە ستانداردی پاراستن کێشرا و بە سێ ڕەهەند مۆدێل کرا."
+        ],
+        "ar": [
+          "تحمل الأقواس السقف عبر قاعة الصلاة، ويمتد صف من القباب فوق البحور بينها. تتضح البنية حين تُرسم: ينتقل الحمل من القباب إلى الأقواس ثم ينزل على الأسناد الستة الممتدة في محور القاعة.",
+          "يسجّل المخطط ستة أسناد على محور القاعة، ويسجّل المقطع الطولي سبعة بحور على طولها. ويشرحان معاً سقفاً يبدو معقداً من الأسفل، بينما هو فكرة واحدة مكرّرة.",
+          "أُجري المسح في الموقع بالقياس اليدوي والمسح التصويري، ثم رُسم وفق معايير الحفاظ ونُمذج ثلاثياً."
+        ]
+      },
+      "explore": [
+        {
+          "type": "model",
+          "access": "free",
+          "url": "",
+          "title": {
+            "en": "3D model",
+            "ku": "مۆدێلی سێ ڕەهەندی",
+            "ar": "نموذج ثلاثي الأبعاد"
+          },
+          "note": {
+            "en": "Rotate the cutaway model of the prayer hall.",
+            "ku": "مۆدێلی بڕاوەی هۆڵی نوێژ بسووڕێنە.",
+            "ar": "أدر النموذج المقطوع لقاعة الصلاة."
+          }
+        },
+        {
+          "type": "tour",
+          "access": "members",
+          "url": "",
+          "title": {
+            "en": "Virtual tour",
+            "ku": "گەشتی ئەلکترۆنی",
+            "ar": "جولة افتراضية"
+          },
+          "note": {
+            "en": "Walk through the hall, bay by bay.",
+            "ku": "بڕگە بە بڕگە بەناو هۆڵەکەدا بڕۆ.",
+            "ar": "تجوّل في القاعة بحراً بحراً."
+          }
+        },
+        {
+          "type": "drawings",
+          "access": "members",
+          "url": "",
+          "title": {
+            "en": "Measured drawings",
+            "ku": "نەخشە پێوراوەکان",
+            "ar": "الرسومات المقيسة"
+          },
+          "note": {
+            "en": "Floor plan, long section and the cutaway axonometric, as PDF.",
+            "ku": "پلانی نهۆم، بڕگەی درێژ و ئەکسۆنۆمێتری بڕاو، بە PDF.",
+            "ar": "المخطط الأرضي والمقطع الطولي والأكسنومتري المقطوع، بصيغة PDF."
+          }
+        }
+      ],
+      "gallery": [
+        {
+          "image": "/assets/img/uploads/haji-daood-axonometric.jpg",
+          "shape": "wide",
+          "caption": {
+            "en": "Cutaway axonometric — the prayer hall from above",
+            "ku": "ئەکسۆنۆمێتری بڕاو — هۆڵی نوێژ لە سەرەوە",
+            "ar": "أكسنومتري مقطوع — قاعة الصلاة من الأعلى"
+          }
+        },
+        {
+          "image": "/assets/img/uploads/haji-daood-plan.jpg",
+          "shape": "wide",
+          "caption": {
+            "en": "Floor plan — six supports along the centre of the hall",
+            "ku": "پلانی نهۆم — شەش ستوون بە درێژایی ناوەڕاستی هۆڵەکە",
+            "ar": "المخطط الأرضي — ستة أسناد على محور القاعة"
+          }
+        },
+        {
+          "image": "/assets/img/uploads/haji-daood-section.jpg",
+          "shape": "wide",
+          "caption": {
+            "en": "Long section — seven bays span the length of the hall",
+            "ku": "بڕگەی درێژ — حەوت بڕگە درێژی هۆڵەکە دادەپۆشن",
+            "ar": "مقطع طولي — سبعة بحور على طول القاعة"
+          }
+        },
+        {
+          "image": "/assets/img/uploads/haji-daood-model.jpg",
+          "shape": "wide",
+          "caption": {
+            "en": "3D model — cutaway of the prayer hall",
+            "ku": "مۆدێلی سێ ڕەهەندی — بڕینی هۆڵی نوێژ",
+            "ar": "نموذج ثلاثي الأبعاد — مقطع في قاعة الصلاة"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "garaky-araban-2",
+      "year": "2025",
+      "image": "/assets/img/uploads/garaky-araban-courtyard.jpg",
+      "format": "survey",
+      "coords": {
+        "lat": null,
+        "lng": null
+      },
+      "era": "19th-century",
+      "status": "documented",
+      "kind": {
+        "en": "Courtyard house",
+        "ku": "ماڵی حەوشەدار",
+        "ar": "بيت ذو فناء"
+      },
+      "place": {
+        "en": "Garaky Araban, Erbil",
+        "ku": "گەڕەکی عەرەبان، هەولێر",
+        "ar": "كرك العربان، أربيل"
+      },
+      "title": {
+        "en": "Garaky Araban 2",
+        "ku": "گەڕەکی عەرەبان ٢",
+        "ar": "كرك العربان ٢"
+      },
+      "summary": {
+        "en": "A courtyard house in Erbil. Where do the stairs lead? One flight descends to the basement; across the courtyard, another rises to the upper gallery.",
+        "ku": "ماڵێکی حەوشەدار لە هەولێر. پلیکانەکان بۆ کوێ دەچن؟ یەک پلیکانە بەرەو ژێرزەمین دادەبەزێت؛ لەوبەری حەوشەکەوە، یەکێکی تر بەرەو ڕەواقی سەرەوە سەردەکەوێت.",
+        "ar": "بيت ذو فناء في أربيل. إلى أين تؤدي الأدراج؟ درج ينزل إلى القبو، وعبر الفناء درج آخر يصعد إلى الرواق العلوي."
+      },
+      "items": {
+        "en": "Survey · Cutaway · Photographs",
+        "ku": "پشکنین · بڕین · وێنەکان",
+        "ar": "مسح · مقطع · صور"
+      },
+      "body": {
+        "en": [
+          "At street level a few steps lift the entrance above the street, and the low windows beside the door hint at another floor below.",
+          "Inside, the house organises itself around the courtyard. One flight of stairs descends to the basement, the cool room used through the heat of the Erbil summer. Across the courtyard a second flight rises to the upper gallery, which links the rooms on the first floor without passing through any of them.",
+          "The cutaway drawing shows the three levels in one view — basement, courtyard and gallery — and makes a plan that is hard to read on paper immediately obvious."
+        ],
+        "ku": [
+          "لە ئاستی شەقامەوە چەند پلیکانەیەک دەرگاکە لە شەقام بەرزتر دەکەنەوە، و پەنجەرە نزمەکانی تەنیشت دەرگاکە ئاماژە بە نهۆمێکی تر لە خوارەوە دەکەن.",
+          "لە ناوەوە، ماڵەکە خۆی لە دەوری حەوشەکە ڕێک دەخات. یەک پلیکانە بەرەو ژێرزەمین دادەبەزێت، ئەو ژوورە ساردەی بە درێژایی گەرمای هاوینی هەولێر بەکار دەهێنرێت. لەوبەری حەوشەکەوە پلیکانەیەکی دووەم بەرەو ڕەواقی سەرەوە سەردەکەوێت، کە ژوورەکانی نهۆمی یەکەم بە یەکەوە دەبەستێتەوە بەبێ ئەوەی بە هیچیاندا تێپەڕێت.",
+          "نەخشەی بڕاوەکە هەر سێ ئاستەکە لە یەک دیمەندا پیشان دەدات — ژێرزەمین، حەوشە و ڕەواق — و پلانێک کە لەسەر کاغەز بە ئاسانی ناخوێنرێتەوە دەکاتە شتێکی ڕوون."
+        ],
+        "ar": [
+          "عند مستوى الشارع ترفع بضع درجات المدخل فوق الشارع، وتلمّح النوافذ المنخفضة بجانب الباب إلى طابق آخر في الأسفل.",
+          "في الداخل ينتظم البيت حول الفناء. ينزل درج إلى القبو، الغرفة الباردة المستخدمة طوال حرّ صيف أربيل. وعبر الفناء يصعد درج ثانٍ إلى الرواق العلوي الذي يربط غرف الطابق الأول دون المرور بأيّ منها.",
+          "يُظهر الرسم المقطوع المستويات الثلاثة في مشهد واحد — القبو والفناء والرواق — ويجعل مخططاً يصعب قراءته على الورق بديهياً."
+        ]
+      },
+      "explore": [
+        {
+          "type": "model",
+          "access": "free",
+          "url": "",
+          "title": {
+            "en": "3D model",
+            "ku": "مۆدێلی سێ ڕەهەندی",
+            "ar": "نموذج ثلاثي الأبعاد"
+          },
+          "note": {
+            "en": "Rotate the house and cut through its three levels.",
+            "ku": "ماڵەکە بسووڕێنە و بە هەر سێ ئاستەکەیدا ببڕە.",
+            "ar": "أدر البيت واقطع مستوياته الثلاثة."
+          }
+        },
+        {
+          "type": "tour",
+          "access": "members",
+          "url": "",
+          "title": {
+            "en": "Virtual tour",
+            "ku": "گەشتی ئەلکترۆنی",
+            "ar": "جولة افتراضية"
+          },
+          "note": {
+            "en": "Stand in the courtyard and look up.",
+            "ku": "لە حەوشەکەدا بوەستە و سەیری سەرەوە بکە.",
+            "ar": "قف في الفناء وانظر إلى الأعلى."
+          }
+        },
+        {
+          "type": "drawings",
+          "access": "members",
+          "url": "",
+          "title": {
+            "en": "Measured drawings",
+            "ku": "نەخشە پێوراوەکان",
+            "ar": "الرسومات المقيسة"
+          },
+          "note": {
+            "en": "The cutaway through all three levels, plus street elevation, as PDF.",
+            "ku": "بڕین بە هەر سێ ئاستەکەدا، لەگەڵ ڕووی شەقام، بە PDF.",
+            "ar": "المقطع عبر المستويات الثلاثة مع واجهة الشارع، بصيغة PDF."
+          }
+        }
+      ],
+      "gallery": [
+        {
+          "image": "/assets/img/uploads/garaky-araban-street.jpg",
+          "shape": "wide",
+          "caption": {
+            "en": "At street level — steps lift the entrance above the street",
+            "ku": "لە ئاستی شەقام — پلیکانەکان دەرگاکە بەرز دەکەنەوە",
+            "ar": "عند مستوى الشارع — درجات ترفع المدخل"
+          }
+        },
+        {
+          "image": "/assets/img/uploads/garaky-araban-cutaway.jpg",
+          "shape": "wide",
+          "caption": {
+            "en": "Cutaway — basement, courtyard and upper gallery",
+            "ku": "بڕین — ژێرزەمین، حەوشە و ڕەواقی سەرەوە",
+            "ar": "مقطع — القبو والفناء والرواق العلوي"
+          }
+        },
+        {
+          "image": "/assets/img/uploads/garaky-araban-courtyard.jpg",
+          "shape": "wide",
+          "caption": {
+            "en": "The courtyard, looking toward the gallery",
+            "ku": "حەوشەکە، ڕوو لە ڕەواقەکە",
+            "ar": "الفناء، باتجاه الرواق"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "slug": "donate",
+  "title": {
+    "en": "Support KHAN",
+    "ku": "پشتگیری خان بکە",
+    "ar": "ادعم خان"
+  },
+  "description": {
+    "en": "Support the work: regular giving lets KHAN begin a survey before a grant exists, which is usually when a building needs recording most.",
+    "ku": "پشتیوانی لە کارەکە بکە: بەخشینی بەردەوام ڕێگە بە خان دەدات پشکنینێک دەست پێ بکات پێش ئەوەی گرانتێک هەبێت، کە بەزۆری هەر ئەو کاتەیە بینایەک زۆرترین پێویستی بە تۆمارکردن هەیە.",
+    "ar": "ادعم العمل: التبرع المنتظم يتيح لخان بدء مسح قبل وجود منحة، وهو غالباً الوقت الذي يحتاج فيه المبنى للتوثيق أكثر."
+  },
+  "blocks": [
+    {
+      "type": "phead",
+      "eyebrow": {
+        "en": "Support",
+        "ku": "پشتگیری",
+        "ar": "الدعم"
+      },
+      "title": {
+        "en": "Documentation cannot wait for a grant cycle.",
+        "ku": "تۆمارکردن ناتوانێت چاوەڕێی سووڕی گرانت بکات.",
+        "ar": "التوثيق لا يمكنه انتظار دورة المنح."
+      },
+      "lede": {
+        "en": "Buildings collapse on their own schedule. Unrestricted giving is what lets us send a team next week instead of next year.",
+        "ku": "بیناکان بەپێی کاتی خۆیان دەڕووخێن. بەخشینی بێمەرج ئەوەیە کە ڕێگەمان پێدەدات هەفتەی داهاتوو تیمێک بنێرین لەبری ساڵی داهاتوو.",
+        "ar": "تنهار المباني وفق جدولها الخاص. التبرع غير المقيّد هو ما يتيح لنا إرسال فريق الأسبوع القادم بدل العام القادم."
+      }
+    },
+    {
+      "type": "levels",
+      "eyebrow": {
+        "en": "What giving funds",
+        "ku": "بەخشین خەرجیی چی دەدات",
+        "ar": "ما يموّله التبرع"
+      },
+      "title": {
+        "en": "Where the money goes",
+        "ku": "پارەکە بۆ کوێ دەڕوات",
+        "ar": "إلى أين يذهب المال"
+      },
+      "lede": {
+        "en": "Indicative costs from recent projects. Payment processing can be connected to this page whenever you are ready.",
+        "ku": "تێچووی ئاماژەیی لە پڕۆژە نوێیەکانەوە. پرۆسێسکردنی پارەدان دەتوانرێت بەم پەڕەیەوە ببەسترێت هەر کاتێک ئامادە بوویت.",
+        "ar": "تكاليف استرشادية من مشاريع حديثة. يمكن ربط معالجة الدفع بهذه الصفحة متى كنت مستعداً."
+      },
+      "items": [
+        {
+          "amount": "$40",
+          "title": {
+            "en": "One day of survey",
+            "ku": "یەک ڕۆژ پشکنین",
+            "ar": "يوم مسح واحد"
+          },
+          "text": {
+            "en": "Covers a volunteer surveyor in the field for a day, including travel and equipment.",
+            "ku": "خەرجیی پشکنەرێکی خۆبەخش لە مەیداندا بۆ ڕۆژێک دەدات، لەوانەش گەشت و ئامێر.",
+            "ar": "يغطي مساحاً متطوعاً في الميدان ليوم واحد، بما في ذلك السفر والمعدات."
+          }
+        },
+        {
+          "amount": "$250",
+          "title": {
+            "en": "A recorded oral history",
+            "ku": "مێژوویەکی زارەکیی تۆمارکراو",
+            "ar": "تاريخ شفوي مسجّل"
+          },
+          "text": {
+            "en": "Interview, transcription and translation into all three languages, published openly.",
+            "ku": "چاوپێکەوتن، نووسینەوە و وەرگێڕان بۆ هەر سێ زمانەکە، بە کراوەیی بڵاوکراوە.",
+            "ar": "مقابلة ونسخ وترجمة إلى اللغات الثلاث، منشورة علناً."
+          }
+        },
+        {
+          "amount": "$1,200",
+          "title": {
+            "en": "Full survey of one building",
+            "ku": "پشکنینی تەواوی یەک بینا",
+            "ar": "مسح كامل لمبنى واحد"
+          },
+          "text": {
+            "en": "Measured drawings, photogrammetry and material sampling — the record that survives whatever happens next.",
+            "ku": "نەخشەی پێوراو، فۆتۆگرامێتری و وەرگرتنی نموونەی کەرەستە — ئەو تۆمارەی دەمێنێتەوە هەرچی ڕوو بدات.",
+            "ar": "رسومات مقيسة ومسح تصويري وعينات مواد — السجل الذي يبقى مهما حدث لاحقاً."
+          }
+        },
+        {
+          "amount": "$5,000",
+          "title": {
+            "en": "One apprenticeship",
+            "ku": "یەک فێرخوازی",
+            "ar": "تدريب مهني واحد"
+          },
+          "text": {
+            "en": "A full year of paid training for one craftsperson in plaster, stone or joinery.",
+            "ku": "ساڵێکی تەواو ڕاهێنانی بەکرێ بۆ یەک پیشەوەر لە گەچ، بەرد یان دارتاشیدا.",
+            "ar": "سنة كاملة من التدريب المأجور لحرفي واحد في الجصّ أو الحجر أو النجارة."
+          }
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "theme": "dark",
+      "eyebrow": {
+        "en": "Transparency",
+        "ku": "ڕوونی",
+        "ar": "الشفافية"
+      },
+      "title": {
+        "en": "You can check what we did with it.",
+        "ku": "دەتوانیت بپشکنیت چیمان پێکردووە.",
+        "ar": "بإمكانك التحقق ممّا فعلناه به."
+      },
+      "lede": {
+        "en": "Every annual report publishes a full financial breakdown, including overheads and the projects that overran.",
+        "ku": "هەموو ڕاپۆرتێکی ساڵانە وردەکاریی داراییی تەواو بڵاو دەکاتەوە، لەوانەش تێچووی گشتی و ئەو پڕۆژانەی لە بودجە تێپەڕیون.",
+        "ar": "ينشر كل تقرير سنوي تفصيلاً مالياً كاملاً، بما في ذلك النفقات العامة والمشاريع التي تجاوزت ميزانيتها."
+      },
+      "points": [
+        {
+          "title": {
+            "en": "Published accounts",
+            "ku": "حساباتی بڵاوکراوە",
+            "ar": "حسابات منشورة"
+          },
+          "text": {
+            "en": "Full statement in the annual report, downloadable from the publications page.",
+            "ku": "ڕاپۆرتی تەواو لە ڕاپۆرتی ساڵانەدا، لە پەڕەی بڵاوکراوەکانەوە دەتوانرێت دابگیرێت.",
+            "ar": "بيان كامل في التقرير السنوي، قابل للتحميل من صفحة الإصدارات."
+          }
+        },
+        {
+          "title": {
+            "en": "Named projects",
+            "ku": "پڕۆژەی ناودراو",
+            "ar": "مشاريع مسمّاة"
+          },
+          "text": {
+            "en": "Restricted gifts are reported against the specific site they funded.",
+            "ku": "بەخشینە مەرجدارەکان بەرامبەر بەو شوێنە دیاریکراوەی خەرجییان داوە ڕاپۆرت دەکرێن.",
+            "ar": "تُرفع تقارير الهبات المقيّدة مقابل الموقع المحدد الذي موّلته."
+          }
+        },
+        {
+          "title": {
+            "en": "Failures included",
+            "ku": "شکستەکانیش لەخۆدەگرێت",
+            "ar": "الإخفاقات مشمولة"
+          },
+          "text": {
+            "en": "The report has a section on what did not work. It is not a marketing document.",
+            "ku": "ڕاپۆرتەکە بەشێکی هەیە دەربارەی ئەوەی سەرکەوتوو نەبووە. بەڵگەنامەیەکی بازاڕکردن نییە.",
+            "ar": "يتضمن التقرير قسماً عمّا لم ينجح. إنه ليس وثيقة تسويقية."
+          }
+        }
+      ]
+    },
+    {
+      "type": "form",
+      "variant": "donate",
+      "eyebrow": {
+        "en": "Give",
+        "ku": "ببەخشە",
+        "ar": "تبرّع"
+      },
+      "title": {
+        "en": "Make a donation or arrange a transfer",
+        "ku": "بەخشینێک بکە یان گواستنەوەیەک ڕێکبخە",
+        "ar": "قدّم تبرعاً أو رتّب تحويلاً"
+      },
+      "lede": {
+        "en": "Send this form and we will reply with bank transfer details, or with an online payment link once processing is connected.",
+        "ku": "ئەم فۆڕمە بنێرە و وەڵامت دەدەینەوە بە وردەکاریی گواستنەوەی بانکی، یان بە بەستەرێکی پارەدانی ئۆنلاین کاتێک پرۆسێسکردن بەستراوە.",
+        "ar": "أرسل هذا النموذج وسنردّ بتفاصيل التحويل المصرفي، أو برابط دفع إلكتروني بمجرد ربط المعالجة."
+      }
+    }
+  ]
+}

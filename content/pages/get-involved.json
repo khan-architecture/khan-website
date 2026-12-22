@@ -1,0 +1,148 @@
+{
+  "slug": "get-involved",
+  "title": {
+    "en": "Get involved",
+    "ku": "بەشداری بکە",
+    "ar": "شارك معنا"
+  },
+  "description": {
+    "en": "Volunteer on a survey, partner on a project, propose an article for Khan Magazine, or bring a building at risk to our attention.",
+    "ku": "بە خۆبەخشی لە پشکنینێکدا بەشداری بکە، لە پڕۆژەیەکدا هاوبەش بە، وتارێک بۆ گۆڤاری خان پێشنیار بکە، یان بینایەکی مەترسیدار ئاگادارمان بکەرەوە.",
+    "ar": "تطوّع في مسح، أو شارك في مشروع، أو اقترح مقالاً لمجلة خان، أو نبّهنا إلى مبنى مهدّد."
+  },
+  "blocks": [
+    {
+      "type": "phead",
+      "eyebrow": {
+        "en": "Get involved",
+        "ku": "بەشداری بکە",
+        "ar": "شارك معنا"
+      },
+      "title": {
+        "en": "There is more work than there are hands.",
+        "ku": "کار زیاترە لەو دەستانەی هەن.",
+        "ar": "العمل أكثر من الأيدي المتاحة."
+      },
+      "lede": {
+        "en": "Whether you have a weekend, a skill, a building or a budget — there is a way in.",
+        "ku": "جا کۆتایی هەفتەیەکت هەبێت، شارەزاییەک، بینایەک یان بودجەیەک — ڕێگایەک بۆ بەشداریکردن هەیە.",
+        "ar": "سواء كان لديك عطلة نهاية أسبوع أو مهارة أو مبنى أو ميزانية — هناك طريق للمشاركة."
+      }
+    },
+    {
+      "type": "pillars",
+      "eyebrow": {
+        "en": "Ways to help",
+        "ku": "ڕێگاکانی یارمەتیدان",
+        "ar": "طرق المساعدة"
+      },
+      "title": {
+        "en": "Four ways to work with KHAN.",
+        "ku": "چوار ڕێگا بۆ کارکردن لەگەڵ خان.",
+        "ar": "أربع طرق للعمل مع خان."
+      },
+      "items": [
+        {
+          "num": "01",
+          "title": {
+            "en": "Volunteer on a survey",
+            "ku": "لە پشکنینێکدا خۆبەخش بە",
+            "ar": "تطوّع في مسح"
+          },
+          "text": {
+            "en": "Join a documentation team for a field season. Training provided, travel and accommodation covered. Open to students and graduates.",
+            "ku": "بەشداری تیمێکی تۆمارکردن بکە بۆ وەرزێکی مەیدانی. ڕاهێنان پێشکەش دەکرێت، خەرجیی گەشت و نیشتەجێبوون دابین دەکرێت. کراوەیە بۆ قوتابیان و دەرچووان.",
+            "ar": "انضم إلى فريق توثيق لموسم ميداني. التدريب متوفر، والسفر والإقامة مغطّيان. متاح للطلبة والخريجين."
+          }
+        },
+        {
+          "num": "02",
+          "title": {
+            "en": "Report a site at risk",
+            "ku": "شوێنێکی مەترسیدار ڕاپۆرت بکە",
+            "ar": "أبلغ عن موقع مهدَّد"
+          },
+          "text": {
+            "en": "If you know a building, channel or landscape that is disappearing, tell us. Early notice is worth more than late funding.",
+            "ku": "ئەگەر بینایەک، جۆگەیەک یان دیمەنێک دەناسیت کە لەناودەچێت، پێمان بڵێ. ئاگادارکردنەوەی زوو لە پارەدانی درەنگ بەنرخترە.",
+            "ar": "إذا كنت تعرف مبنى أو قناة أو مشهداً في طريقه إلى الزوال، أخبرنا. الإشعار المبكر أثمن من التمويل المتأخر."
+          }
+        },
+        {
+          "num": "03",
+          "title": {
+            "en": "Partner on a project",
+            "ku": "لە پڕۆژەیەکدا هاوبەش بە",
+            "ar": "اشترك في مشروع"
+          },
+          "text": {
+            "en": "Municipalities, universities and foundations: we co-design programmes and share the record openly.",
+            "ku": "شارەوانی، زانکۆ و دامەزراوەکان: بەیەکەوە پڕۆگرام دیزاین دەکەین و تۆمارەکە بە کراوەیی هاوبەش دەکەین.",
+            "ar": "البلديات والجامعات والمؤسسات: نصمّم البرامج معاً ونتشارك السجل علناً."
+          }
+        },
+        {
+          "num": "04",
+          "title": {
+            "en": "Give",
+            "ku": "ببەخشە",
+            "ar": "تبرّع"
+          },
+          "text": {
+            "en": "Regular giving is what lets us start a survey before a grant exists — which is usually when it matters most.",
+            "ku": "بەخشینی بەردەوام ئەوەیە کە ڕێگەمان پێدەدات پشکنینێک دەست پێ بکەین پێش ئەوەی گرانتێک هەبێت — کە بەزۆری هەر ئەو کاتەیە گرنگترینە.",
+            "ar": "التبرع المنتظم هو ما يتيح لنا بدء مسح قبل وجود منحة — وهو غالباً الوقت الأهم."
+          }
+        }
+      ]
+    },
+    {
+      "type": "form",
+      "variant": "involve",
+      "eyebrow": {
+        "en": "Start here",
+        "ku": "لێرەوە دەست پێ بکە",
+        "ar": "ابدأ من هنا"
+      },
+      "title": {
+        "en": "Tell us how you'd like to help",
+        "ku": "پێمان بڵێ چۆن حەز دەکەیت یارمەتی بدەیت",
+        "ar": "أخبرنا كيف تودّ المساعدة"
+      },
+      "lede": {
+        "en": "We read every message. Expect a reply within a week.",
+        "ku": "هەموو نامەیەک دەخوێنینەوە. چاوەڕێی وەڵام بە لە ماوەی هەفتەیەکدا.",
+        "ar": "نقرأ كل رسالة. توقّع رداً خلال أسبوع."
+      }
+    },
+    {
+      "type": "cta",
+      "eyebrow": {
+        "en": "Or give directly",
+        "ku": "یان ڕاستەوخۆ ببەخشە",
+        "ar": "أو تبرّع مباشرة"
+      },
+      "title": {
+        "en": "Every survey funded is a record that outlives the building.",
+        "ku": "هەر پشکنینێکی خەرجیدراو تۆمارێکە کە لە بیناکە زیاتر دەمێنێتەوە.",
+        "ar": "كل مسح مموَّل هو سجل يبقى بعد المبنى."
+      },
+      "primary": {
+        "label": {
+          "en": "Support KHAN",
+          "ku": "پشتگیری خان بکە",
+          "ar": "ادعم خان"
+        },
+        "url": "donate"
+      },
+      "secondary": {
+        "label": {
+          "en": "Contact",
+          "ku": "پەیوەندی",
+          "ar": "تواصل"
+        },
+        "url": "contact"
+      }
+    }
+  ]
+}

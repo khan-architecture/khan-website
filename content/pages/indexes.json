@@ -1,0 +1,85 @@
+{
+  "projects": {
+    "title": {
+      "en": "Projects",
+      "ku": "پڕۆژەکان",
+      "ar": "المشاريع"
+    },
+    "eyebrow": {
+      "en": "Our work",
+      "ku": "کارەکانمان",
+      "ar": "أعمالنا"
+    },
+    "heading": {
+      "en": "Surveys, repairs and landscapes.",
+      "ku": "پشکنین، چاککردنەوە و دیمەنەکان.",
+      "ar": "مسوحات وإصلاحات ومشاهد."
+    },
+    "lede": {
+      "en": "Every project page lists what we measured, what we changed and what it cost.",
+      "ku": "هەموو پەڕەیەکی پڕۆژە ئەوە دەخاتەڕوو کە چیمان پێواوە، چیمان گۆڕیوە و چەندی تێچووە.",
+      "ar": "تعرض كل صفحة مشروع ما قِسناه وما غيّرناه وكم كلّف."
+    },
+    "categories": {
+      "heritage": {
+        "en": "Heritage",
+        "ku": "کەلەپوور",
+        "ar": "التراث"
+      },
+      "architecture": {
+        "en": "Architecture",
+        "ku": "تەلارسازی",
+        "ar": "العمارة"
+      },
+      "nature": {
+        "en": "Nature",
+        "ku": "سروشت",
+        "ar": "الطبيعة"
+      }
+    }
+  },
+  "news": {
+    "title": {
+      "en": "News",
+      "ku": "هەواڵ",
+      "ar": "الأخبار"
+    },
+    "eyebrow": {
+      "en": "Newsroom",
+      "ku": "ژووری هەواڵ",
+      "ar": "غرفة الأخبار"
+    },
+    "heading": {
+      "en": "News and field notes",
+      "ku": "هەواڵ و تێبینی مەیدانی",
+      "ar": "أخبار وملاحظات ميدانية"
+    },
+    "lede": {
+      "en": "Announcements, open calls and short reports from the field — what KHAN is surveying, publishing and organising right now.",
+      "ku": "ڕاگەیاندن، بانگەوازی کراوە و ڕاپۆرتی کورت لە مەیدانەوە — خان ئێستا چی دەپشکنێت، چی بڵاو دەکاتەوە و چی ڕێک دەخات.",
+      "ar": "إعلانات ودعوات مفتوحة وتقارير قصيرة من الميدان — ما تمسحه خان وتنشره وتنظّمه الآن."
+    }
+  },
+  "publications": {
+    "title": {
+      "en": "Publications",
+      "ku": "بڵاوکراوەکان",
+      "ar": "الإصدارات"
+    },
+    "eyebrow": {
+      "en": "Open access",
+      "ku": "دەستگەیشتنی کراوە",
+      "ar": "وصول مفتوح"
+    },
+    "heading": {
+      "en": "Reports, manuals and datasets",
+      "ku": "ڕاپۆرت، ڕێنمایی و کۆمەڵە داتا",
+      "ar": "تقارير وأدلة ومجموعات بيانات"
+    },
+    "lede": {
+      "en": "Everything we produce is free to download and free to reuse, including commercially.",
+      "ku": "هەموو ئەوەی بەرهەمی دەهێنین بێبەرامبەرە بۆ داگرتن و بێبەرامبەرە بۆ بەکارهێنانەوە، لەوانەش بە شێوەی بازرگانی.",
+      "ar": "كل ما ننتجه مجاني للتحميل وحرّ لإعادة الاستخدام، بما في ذلك التجاري."
+    }
+  }
+}

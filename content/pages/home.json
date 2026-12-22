@@ -1,0 +1,302 @@
+{
+  "slug": "",
+  "title": {
+    "en": "KHAN — Knowledge of Heritage, Architecture and Nature",
+    "ku": "خان — زانین لە کەلەپوور، تەلارسازی و سروشت",
+    "ar": "خان — معرفة التراث والعمارة والطبيعة"
+  },
+  "description": {
+    "en": "KHAN is a non-governmental organization documenting, protecting and reimagining the built and natural heritage of Kurdistan and Iraq.",
+    "ku": "خان ڕێکخراوێکی نەحکوومییە کە کەلەپووری بنیاتنراو و سروشتی کوردستان و عێراق تۆمار دەکات، دەیپارێزێت و لە نوێوە دەیخوێنێتەوە.",
+    "ar": "خان منظمة غير حكومية توثّق وتحمي وتعيد تصوّر التراث المعماري والطبيعي في كردستان والعراق."
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "image": "",
+      "eyebrow": {
+        "en": "A network of six platforms · Kurdistan & Iraq",
+        "ku": "تۆڕێک لە شەش سەکۆ · کوردستان و عێراق",
+        "ar": "شبكة من ست منصّات · كردستان والعراق"
+      },
+      "title": {
+        "en": "Heritage is not the past. It is what we choose to carry forward.",
+        "ku": "کەلەپوور ڕابردوو نییە. ئەوەیە کە هەڵدەبژێرین بەرەو داهاتوو بیبەین.",
+        "ar": "التراث ليس الماضي. إنه ما نختار أن نحمله إلى الأمام."
+      },
+      "lede": {
+        "en": "KHAN documents, protects and reimagines the built and natural heritage of Kurdistan and Iraq — with the communities who live inside it.",
+        "ku": "خان کەلەپووری بنیاتنراو و سروشتی کوردستان و عێراق تۆمار دەکات، دەیپارێزێت و لە نوێوە دەیخوێنێتەوە — لەگەڵ ئەو کۆمەڵگایانەی تێیدا دەژین.",
+        "ar": "توثّق خان التراث المعماري والطبيعي في كردستان والعراق وتحميه وتعيد تصوّره — مع المجتمعات التي تعيش داخله."
+      },
+      "primary": {
+        "label": {
+          "en": "Enter the network",
+          "ku": "بچۆ ناو تۆڕەکە",
+          "ar": "ادخل الشبكة"
+        },
+        "url": "architecture"
+      },
+      "secondary": {
+        "label": {
+          "en": "About KHAN",
+          "ku": "دەربارەی خان",
+          "ar": "عن خان"
+        },
+        "url": "about"
+      }
+    },
+    {
+      "type": "branches",
+      "eyebrow": {
+        "en": "The KHAN network",
+        "ku": "تۆڕی خان",
+        "ar": "شبكة خان"
+      },
+      "title": {
+        "en": "Six branches. One organization.",
+        "ku": "شەش لق. یەک ڕێکخراو.",
+        "ar": "ستة فروع. منظمة واحدة."
+      },
+      "lede": {
+        "en": "Each branch is a full platform with its own work, archive and audience. Together they are how KHAN operates.",
+        "ku": "هەر لقێک سەکۆیەکی تەواوە بە کار، ئەرشیف و بینەری خۆیەوە. پێکەوە ئەوەن کە خان پێی کار دەکات.",
+        "ar": "كل فرع منصّة كاملة لها عملها وأرشيفها وجمهورها. ومعاً تشكّل الطريقة التي تعمل بها خان."
+      }
+    },
+    {
+      "type": "stats",
+      "items": [
+        {
+          "value": 42,
+          "suffix": "",
+          "label": {
+            "en": "Sites documented",
+            "ku": "شوێنی تۆمارکراو",
+            "ar": "موقعاً موثّقاً"
+          }
+        },
+        {
+          "value": 17,
+          "suffix": "",
+          "label": {
+            "en": "Restoration projects",
+            "ku": "پڕۆژەی نۆژەنکردنەوە",
+            "ar": "مشروع ترميم"
+          }
+        },
+        {
+          "value": 3400,
+          "suffix": "+",
+          "label": {
+            "en": "Workshop participants",
+            "ku": "بەشداربووی وۆرکشۆپ",
+            "ar": "مشاركاً في الورش"
+          }
+        },
+        {
+          "value": 9,
+          "suffix": "",
+          "label": {
+            "en": "Years of practice",
+            "ku": "ساڵ کارکردن",
+            "ar": "سنوات من العمل"
+          }
+        }
+      ]
+    },
+    {
+      "type": "marquee",
+      "words": {
+        "en": [
+          "Heritage documentation",
+          "Adaptive reuse",
+          "Traditional crafts",
+          "Landscape & ecology",
+          "Community archives",
+          "Climate-adapted design"
+        ],
+        "ku": [
+          "تۆمارکردنی کەلەپوور",
+          "بەکارهێنانەوەی گونجاو",
+          "پیشەی نەریتی",
+          "دیمەن و ژینگە",
+          "ئەرشیفی کۆمەڵگا",
+          "دیزاینی گونجاو لەگەڵ کەشوهەوا"
+        ],
+        "ar": [
+          "توثيق التراث",
+          "إعادة الاستخدام التكيّفي",
+          "الحرف التقليدية",
+          "المشهد والبيئة",
+          "أرشيف المجتمع",
+          "تصميم ملائم للمناخ"
+        ]
+      }
+    },
+    {
+      "type": "pillars",
+      "eyebrow": {
+        "en": "What KHAN stands for",
+        "ku": "خان چی دەگەیەنێت",
+        "ar": "ما تعنيه خان"
+      },
+      "title": {
+        "en": "Knowledge of Heritage, Architecture and Nature.",
+        "ku": "زانین لە کەلەپوور، تەلارسازی و سروشت.",
+        "ar": "معرفة التراث والعمارة والطبيعة."
+      },
+      "lede": {
+        "en": "Three strands of the same work. A building only survives when the knowledge to maintain it, the craft to repair it and the landscape around it survive too.",
+        "ku": "سێ لقی هەمان کار. بینایەک تەنها کاتێک دەمێنێتەوە کە ئەو زانیارییەی بۆ پاراستنی، ئەو پیشەیەی بۆ چاککردنەوەی، و ئەو دیمەنەی دەوروبەری، هەموویان بمێننەوە.",
+        "ar": "ثلاثة خيوط لعمل واحد. لا يبقى المبنى إلا إذا بقيت المعرفة اللازمة لصيانته، والحرفة القادرة على إصلاحه، والمشهد المحيط به."
+      },
+      "items": [
+        {
+          "num": "01",
+          "title": {
+            "en": "Heritage",
+            "ku": "کەلەپوور",
+            "ar": "التراث"
+          },
+          "text": {
+            "en": "We survey, measure and archive historic sites before they are lost — producing drawings, photogrammetry and oral histories that belong to the public, not to a file cabinet.",
+            "ku": "پێش ئەوەی لەدەست بچن، شوێنە مێژووییەکان دەپشکنین، دەیانپێوین و ئەرشیفیان دەکەین — بە دروستکردنی نەخشە، فۆتۆگرامێتری و مێژووی زارەکی کە موڵکی گشتین، نەک تەنها پەڕاوێک لە دۆسیەیەکدا.",
+            "ar": "نمسح المواقع التاريخية ونقيسها ونؤرشفها قبل أن تُفقد — منتجين رسومات ومسحاً تصويرياً وتاريخاً شفوياً يملكه الجمهور، لا خزانة ملفات."
+          }
+        },
+        {
+          "num": "02",
+          "title": {
+            "en": "Architecture",
+            "ku": "تەلارسازی",
+            "ar": "العمارة"
+          },
+          "text": {
+            "en": "We repair and adapt buildings so they can hold new life — libraries, workshops, clinics — using traditional materials and the craftspeople who still know how to work them.",
+            "ku": "بیناکان چاک دەکەینەوە و دەیانگونجێنین بۆ ئەوەی ژیانێکی نوێ هەڵبگرن — کتێبخانە، وۆرکشۆپ، نەخۆشخانە — بە بەکارهێنانی کەرەستەی نەریتی و ئەو وەستایانەی هێشتا دەزانن چۆن کاریان لەگەڵ بکەن.",
+            "ar": "نُصلح المباني ونكيّفها لتحتضن حياة جديدة — مكتبات وورشاً وعيادات — باستخدام المواد التقليدية والحرفيين الذين ما زالوا يعرفون كيف يعملون بها."
+          }
+        },
+        {
+          "num": "03",
+          "title": {
+            "en": "Nature",
+            "ku": "سروشت",
+            "ar": "الطبيعة"
+          },
+          "text": {
+            "en": "We treat rivers, orchards and mountainsides as heritage too — restoring the landscapes that shaped these settlements and protect them from a warming climate.",
+            "ku": "ڕووبار، باخ و شاخەکانیش وەک کەلەپوور مامەڵەیان لەگەڵ دەکەین — ئەو دیمەنانە دەگەڕێنینەوە کە ئەم نیشتەجێبوونانەیان شێوە پێداوە و لە گەرمبوونی کەشوهەوا دەیانپارێزن.",
+            "ar": "نتعامل مع الأنهار والبساتين وسفوح الجبال بوصفها تراثاً أيضاً — فنعيد إحياء المشاهد التي شكّلت هذه المستوطنات وتحميها من مناخ يزداد حرارة."
+          }
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "theme": "forest",
+      "eyebrow": {
+        "en": "Heritage and climate",
+        "ku": "کەلەپوور و کەشوهەوا",
+        "ar": "التراث والمناخ"
+      },
+      "title": {
+        "en": "The oldest buildings here were already climate architecture.",
+        "ku": "کۆنترین بیناکانی ئێرە پێشتر تەلارسازیی کەشوهەوا بوون.",
+        "ar": "أقدم المباني هنا كانت أصلاً عمارة مناخية."
+      },
+      "lede": {
+        "en": "Thick mud-brick walls, shaded courtyards, wind towers, orchards that cool the air. Traditional construction in this region solved problems we are now paying consultants to rediscover. KHAN documents these techniques and puts them back to work.",
+        "ku": "دیواری ئەستووری خشتی قوڕ، حەوشەی سێبەردار، بورجی با، باخەکان کە هەوا فێنک دەکەنەوە. بیناسازیی نەریتی لەم ناوچەیەدا ئەو کێشانەی چارەسەر کردووە کە ئێستا پارە بە شارەزایان دەدەین بۆ دۆزینەوەیان. خان ئەم تەکنیکانە تۆمار دەکات و دەیانگەڕێنێتەوە سەر کار.",
+        "ar": "جدران سميكة من الطوب الطيني، وأفنية مظللة، وملاقف هواء، وبساتين تبرّد الجو. حلّت العمارة التقليدية في هذه المنطقة مشكلات ندفع اليوم للاستشاريين لإعادة اكتشافها. توثّق خان هذه التقنيات وتعيدها إلى الاستخدام."
+      },
+      "points": [
+        {
+          "title": {
+            "en": "Passive cooling",
+            "ku": "فێنککردنەوەی بێ وزە",
+            "ar": "تبريد سلبي"
+          },
+          "text": {
+            "en": "Courtyard and mass-wall strategies measured on site and published as open guidance for builders.",
+            "ku": "ستراتیژی حەوش و دیوارە قورسەکان لە شوێنەکەدا پێوراون و وەک ڕێنمایی کراوە بۆ بیناسازان بڵاو کراونەتەوە.",
+            "ar": "استراتيجيات الفناء والجدران الكتلية مقيسة ميدانياً ومنشورة كإرشاد مفتوح للبنّائين."
+          }
+        },
+        {
+          "title": {
+            "en": "Local materials",
+            "ku": "کەرەستەی ناوخۆیی",
+            "ar": "مواد محلية"
+          },
+          "text": {
+            "en": "Earth, lime and stone sourced within kilometres — not container-shipped concrete and glass.",
+            "ku": "خۆڵ، گەچ و بەرد لە چەند کیلۆمەتریەکەوە دەهێنرێن — نەک کۆنکریت و شووشەی هاوردەکراو بە کۆنتەینەر.",
+            "ar": "تراب وجير وحجر من مسافة كيلومترات — لا خرسانة وزجاج مشحونان في حاويات."
+          }
+        },
+        {
+          "title": {
+            "en": "Living landscapes",
+            "ku": "دیمەنی زیندوو",
+            "ar": "مشاهد حيّة"
+          },
+          "text": {
+            "en": "Replanting orchard belts and repairing water channels that once made these towns habitable in summer.",
+            "ku": "چاندنەوەی کەمەری باخەکان و چاککردنەوەی جۆگەکانی ئاو کە جارێک ئەم شارۆچکانەیان لە هاویندا شیاوی ژیان کردبوو.",
+            "ar": "إعادة زراعة أحزمة البساتين وإصلاح قنوات المياه التي جعلت هذه البلدات صالحة للعيش صيفاً."
+          }
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "eyebrow": {
+        "en": "Latest",
+        "ku": "دوایین",
+        "ar": "الأحدث"
+      },
+      "title": {
+        "en": "News and field notes",
+        "ku": "هەواڵ و تێبینی مەیدانی",
+        "ar": "أخبار وملاحظات ميدانية"
+      },
+      "limit": 3
+    },
+    {
+      "type": "cta",
+      "eyebrow": {
+        "en": "Get involved",
+        "ku": "بەشداری بکە",
+        "ar": "شارك معنا"
+      },
+      "title": {
+        "en": "Heritage survives when people decide it should.",
+        "ku": "کەلەپوور کاتێک دەمێنێتەوە کە خەڵک بڕیار بدەن بمێنێتەوە.",
+        "ar": "يبقى التراث حين يقرّر الناس أن يبقى."
+      },
+      "lede": {
+        "en": "Volunteer on a survey, partner with us on a project, or fund the documentation of a site before it disappears.",
+        "ku": "لە پشکنینێکدا خۆبەخش بە، لە پڕۆژەیەکدا هاوبەشمان بە، یان خەرجی تۆمارکردنی شوێنێک بدە پێش ئەوەی بسڕێتەوە.",
+        "ar": "تطوّع في مسح ميداني، أو اشترك معنا في مشروع، أو موّل توثيق موقع قبل أن يختفي."
+      },
+      "primary": {
+        "label": {
+          "en": "Get involved",
+          "ku": "بەشداری بکە",
+          "ar": "شارك معنا"
+        },
+        "url": "get-involved"
+      },
+      "secondary": {
+        "label": {
+          "en": "Contact us",
+          "ku": "پەیوەندیمان پێوە بکە",
+          "ar": "تواصل معنا"
+        },
+        "url": "contact"
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "items": [
+    {
+      "slug": "earth-mix-dataset",
+      "year": "2026",
+      "file": "",
+      "type": { "en": "Dataset", "ku": "کۆمەڵە داتا", "ar": "مجموعة بيانات" },
+      "title": { "en": "Regional Earth Mix Testing — Full Dataset", "ku": "تاقیکردنەوەی تێکەڵەی خۆڵی ناوچەیی — کۆمەڵە داتای تەواو", "ar": "اختبار الخلطات الترابية الإقليمية — مجموعة البيانات الكاملة" },
+      "summary": { "en": "180 mixes from 60 soil samples: compressive strength, erosion resistance and thermal lag, with methodology and raw readings.", "ku": "١٨٠ تێکەڵە لە ٦٠ نموونەی خاک: بەهێزیی پەستان، بەرگری لە ڕووخان و دواکەوتنی گەرمی، لەگەڵ ڕێباز و خوێندنەوە خاوەکان.", "ar": "١٨٠ خلطة من ٦٠ عينة تربة: مقاومة الانضغاط ومقاومة التعرية والتأخر الحراري، مع المنهجية والقراءات الخام." }
+    },
+    {
+      "slug": "annual-report-2025",
+      "year": "2025",
+      "file": "",
+      "type": { "en": "Annual report", "ku": "ڕاپۆرتی ساڵانە", "ar": "تقرير سنوي" },
+      "title": { "en": "KHAN Annual Report 2025", "ku": "ڕاپۆرتی ساڵانەی خان ٢٠٢٥", "ar": "التقرير السنوي لخان ٢٠٢٥" },
+      "summary": { "en": "Programme results, full financial statement and an honest account of what did not work this year.", "ku": "ئەنجامی پڕۆگرامەکان، ڕاپۆرتی دارایی تەواو و ڕوونکردنەوەیەکی ڕاستگۆیانە لەوەی ئەمساڵ سەرکەوتوو نەبوو.", "ar": "نتائج البرامج، والبيان المالي الكامل، وعرض صادق لما لم ينجح هذا العام." }
+    },
+    {
+      "slug": "citadel-plaster-manual",
+      "year": "2025",
+      "file": "",
+      "type": { "en": "Field manual", "ku": "ڕێنمایی مەیدانی", "ar": "دليل ميداني" },
+      "title": { "en": "Lime Plaster Repair: A Field Manual", "ku": "چاککردنەوەی گەچی کلس: ڕێنماییەکی مەیدانی", "ar": "ترميم جصّ الجير: دليل ميداني" },
+      "summary": { "en": "Step-by-step repair guidance for historic lime plaster, written with the citadel workshop craftspeople. Illustrated, trilingual.", "ku": "ڕێنمایی هەنگاو بە هەنگاوی چاککردنەوە بۆ گەچی کلسی مێژوویی، لەگەڵ پیشەوەرانی وۆرکشۆپی قەڵا نووسراوە. وێنەدار، سێزمانە.", "ar": "إرشادات ترميم خطوة بخطوة لجصّ الجير التاريخي، كُتبت مع حرفيي ورش القلعة. مصوّر وثلاثي اللغة." }
+    },
+    {
+      "slug": "lalish-channel-survey",
+      "year": "2023",
+      "file": "",
+      "type": { "en": "Survey", "ku": "پشکنین", "ar": "مسح" },
+      "title": { "en": "Lalish Valley Channel Survey", "ku": "پشکنینی جۆگەکانی دۆڵی لالش", "ar": "مسح قنوات وادي لالش" },
+      "summary": { "en": "The first complete map of the valley's spring-fed irrigation network, with flow measurements and recorded oral testimony.", "ku": "یەکەم نەخشەی تەواوی تۆڕی ئاودێریی کانیاوی دۆڵەکە، لەگەڵ پێوانەی لێشاو و شایەتحاڵی زارەکیی تۆمارکراو.", "ar": "أول خريطة كاملة لشبكة الري المغذّاة بالينابيع في الوادي، مع قياسات التدفق وشهادات شفوية مسجّلة." }
+    }
+  ]
+}

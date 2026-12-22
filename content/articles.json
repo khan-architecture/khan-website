@@ -1,0 +1,127 @@
+{
+  "items": [
+    {
+      "slug": "who-owns-a-ruin",
+      "issue": "03",
+      "date": "2026-05-20",
+      "image": "",
+      "kind": {
+        "en": "Essay",
+        "ku": "وتار",
+        "ar": "مقالة"
+      },
+      "author": {
+        "en": "Editorial",
+        "ku": "دەستەی نووسین",
+        "ar": "هيئة التحرير"
+      },
+      "title": {
+        "en": "Who owns a ruin?",
+        "ku": "کێ خاوەنی کاولێکە؟",
+        "ar": "من يملك الخراب؟"
+      },
+      "summary": {
+        "en": "When a building is half-standing and its family has left the country, the law and the neighbourhood rarely agree on what should happen next.",
+        "ku": "کاتێک بینایەک نیوەڕووخاوە و خێزانەکەی وڵاتیان بەجێهێشتووە، یاسا و گەڕەک بەدەگمەن لەسەر ئەوەی دەبێت چی ڕووبدات کۆکن.",
+        "ar": "حين يكون المبنى نصف قائم وقد غادرت عائلته البلاد، نادراً ما يتفق القانون والحي على ما ينبغي أن يحدث تالياً."
+      },
+      "body": {
+        "en": [
+          "Ownership of a damaged historic building is rarely a single question. It is a stack of them: who holds the deed, who has maintained it, who lives beside it, and who will be there in twenty years.",
+          "In practice the deed is often the least useful answer. We have worked on sites where the legal owner has not seen the building in a decade, while a neighbour has been patching its roof each spring for free.",
+          "Any conservation law that cannot describe that neighbour has a hole in it. This essay argues for custodianship — a recognised, revocable role for the people who actually keep a building alive."
+        ],
+        "ku": [
+          "خاوەندارێتیی بینایەکی مێژووییی زیانلێکەوتوو بەدەگمەن یەک پرسیارە. کۆمەڵێک پرسیارە: کێ سەنەدەکەی هەیە، کێ چاودێریی کردووە، کێ لە تەنیشتیدا دەژی، و کێ لە بیست ساڵی داهاتوودا لەوێ دەبێت.",
+          "لە پراکتیکدا سەنەدەکە زۆرجار کەمسوودترین وەڵامە. لە شوێنانێکدا کارمان کردووە کە خاوەنە یاساییەکە دە ساڵە بینایەکەی نەبینیوە، لە کاتێکدا دراوسێیەک هەموو بەهارێک بەخۆڕایی سەقفەکەی چاک دەکاتەوە.",
+          "هەر یاسایەکی پاراستن کە نەتوانێت ئەم دراوسێیە وەسف بکات کەلێنێکی تێدایە. ئەم وتارە بەرگری لە پارێزەرایەتی دەکات — ڕۆڵێکی ناسراو و هەڵوەشێنراوە بۆ ئەو کەسانەی بەڕاستی بینایەک بە زیندوویی دەهێڵنەوە."
+        ],
+        "ar": [
+          "ملكية مبنى تاريخي متضرّر نادراً ما تكون سؤالاً واحداً. إنها كومة أسئلة: من يحمل السند، ومن صانه، ومن يسكن بجواره، ومن سيكون هناك بعد عشرين سنة.",
+          "عملياً، غالباً ما يكون السند أقل الإجابات فائدة. عملنا في مواقع لم يرَ مالكها القانوني المبنى منذ عقد، بينما ظل جار يرمّم سقفه كل ربيع مجاناً.",
+          "أي قانون صون لا يستطيع وصف هذا الجار فيه ثغرة. تدافع هذه المقالة عن الوصاية — دور معترف به وقابل للسحب لمن يُبقون المبنى حياً فعلاً."
+        ]
+      }
+    },
+    {
+      "slug": "craft-is-not-nostalgia",
+      "issue": "03",
+      "date": "2026-03-14",
+      "image": "",
+      "kind": {
+        "en": "Interview",
+        "ku": "چاوپێکەوتن",
+        "ar": "مقابلة"
+      },
+      "author": {
+        "en": "With the citadel plasterers",
+        "ku": "لەگەڵ گەچکارانی قەڵا",
+        "ar": "مع جصّاصي القلعة"
+      },
+      "title": {
+        "en": "Craft is not nostalgia",
+        "ku": "پیشە حەسرەتی ڕابردوو نییە",
+        "ar": "الحرفة ليست حنيناً"
+      },
+      "summary": {
+        "en": "Three plasterers on why traditional technique keeps winning on performance, not sentiment.",
+        "ku": "سێ گەچکار دەربارەی ئەوەی بۆچی تەکنیکی نەریتی بەردەوام لەسەر کارایی سەردەکەوێت، نەک لەسەر هەست.",
+        "ar": "ثلاثة جصّاصين عن سبب تفوّق التقنية التقليدية بالأداء لا بالعاطفة."
+      },
+      "body": {
+        "en": [
+          "\"People think we do it this way because our fathers did,\" says one. \"We do it this way because cement traps the water and the wall dies.\"",
+          "The conversation turns quickly from heritage to physics: vapour permeability, thermal mass, and the economics of a repair you can do again in thirty years without demolition."
+        ],
+        "ku": [
+          "یەکێکیان دەڵێت: «خەڵک وا دەزانن بەم شێوەیە دەیکەین چونکە باوکانمان کردوویانە. بەم شێوەیە دەیکەین چونکە چیمەنتۆ ئاو گیر دەخات و دیوارەکە دەمرێت.»",
+          "گفتوگۆکە بەخێرایی لە کەلەپوورەوە بەرەو فیزیا دەچێت: تێپەڕاندنی هەڵم، قورسایی گەرمی، و ئابووریی چاککردنەوەیەک کە دەتوانیت لە سی ساڵی داهاتوودا بێ ڕووخاندن دووبارەی بکەیتەوە."
+        ],
+        "ar": [
+          "يقول أحدهم: «يظن الناس أننا نفعل ذلك لأن آباءنا فعلوه. نفعله لأن الإسمنت يحبس الماء فيموت الجدار.»",
+          "ينتقل الحديث سريعاً من التراث إلى الفيزياء: نفاذية البخار، والكتلة الحرارية، واقتصاد إصلاح يمكنك تكراره بعد ثلاثين سنة دون هدم."
+        ]
+      }
+    },
+    {
+      "slug": "the-orchard-belt",
+      "issue": "02",
+      "date": "2025-12-02",
+      "image": "",
+      "kind": {
+        "en": "Photo story",
+        "ku": "چیرۆکی وێنەیی",
+        "ar": "قصة مصوّرة"
+      },
+      "author": {
+        "en": "Field team",
+        "ku": "تیمی مەیدانی",
+        "ar": "الفريق الميداني"
+      },
+      "title": {
+        "en": "The orchard belt",
+        "ku": "کەمەری باخەکان",
+        "ar": "حزام البساتين"
+      },
+      "summary": {
+        "en": "What the ring of gardens around a Kurdish town used to do for its summers — and what replaced it.",
+        "ku": "ئەو بازنە باخانەی دەوروبەری شارۆچکەیەکی کوردی چییان بۆ هاوینەکانی دەکرد — و چی جێگەی گرتنەوە.",
+        "ar": "ما كانت تفعله حلقة البساتين حول بلدة كردية بصيفها — وما الذي حلّ محلها."
+      },
+      "body": {
+        "en": [
+          "Before the ring road, most towns of this size sat inside a belt of irrigated gardens two or three hundred metres deep. The belt was not decorative. It was the cooling system.",
+          "These photographs follow what remains of one such belt across a single summer, from the last working channel to the plots now under concrete."
+        ],
+        "ku": [
+          "پێش ڕێگای بازنەیی، زۆربەی شارۆچکەکانی ئەم قەبارەیە لە ناو کەمەرێکی باخی ئاودێریکراودا بوون کە دوو یان سێ سەد مەتر قووڵ بوو. کەمەرەکە ڕازاندنەوە نەبوو. سیستەمی فێنککردنەوە بوو.",
+          "ئەم وێنانە شوێن ئەوە دەکەون کە لە یەکێک لەم کەمەرانە ماوەتەوە بە درێژایی یەک هاوین، لە دوایین جۆگەی کارا تا ئەو پارچە زەویانەی ئێستا لەژێر کۆنکریتدان."
+        ],
+        "ar": [
+          "قبل الطريق الدائري، كانت معظم البلدات بهذا الحجم تقع داخل حزام من الحدائق المروية بعمق مئتين أو ثلاثمئة متر. لم يكن الحزام زخرفياً. كان منظومة التبريد.",
+          "تتابع هذه الصور ما تبقّى من أحد هذه الأحزمة عبر صيف واحد، من آخر قناة عاملة إلى القطع التي صارت تحت الخرسانة."
+        ]
+      }
+    }
+  ]
+}

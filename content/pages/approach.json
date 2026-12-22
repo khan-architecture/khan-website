@@ -1,0 +1,254 @@
+{
+  "slug": "approach",
+  "title": {
+    "en": "Our approach",
+    "ku": "ڕێبازمان",
+    "ar": "منهجنا"
+  },
+  "description": {
+    "en": "How KHAN moves from measured survey to repair to publication: the method behind every building we record, and why we release the drawings openly.",
+    "ku": "چۆن خان لە پشکنینی پێوراوەوە بەرەو چاککردنەوە و بڵاوکردنەوە دەڕوات: ئەو ڕێبازەی لە پشت هەر بینایەکەوەیە کە تۆماری دەکەین، و بۆچی نەخشەکان بە کراوەیی بڵاو دەکەینەوە.",
+    "ar": "كيف تنتقل خان من المسح المقيس إلى الإصلاح إلى النشر: المنهج خلف كل مبنى نوثّقه، ولماذا ننشر الرسومات علناً."
+  },
+  "blocks": [
+    {
+      "type": "phead",
+      "eyebrow": {
+        "en": "Approach",
+        "ku": "ڕێباز",
+        "ar": "المنهج"
+      },
+      "title": {
+        "en": "Survey. Repair. Publish. Repeat.",
+        "ku": "پشکنین. چاککردنەوە. بڵاوکردنەوە. دووبارەکردنەوە.",
+        "ar": "مسح. إصلاح. نشر. تكرار."
+      },
+      "lede": {
+        "en": "A method that assumes we will not always be there — so the knowledge has to stay behind.",
+        "ku": "ڕێبازێک کە وا دادەنێت ئێمە هەمیشە لەوێ نابین — بۆیە زانیارییەکە دەبێت بمێنێتەوە.",
+        "ar": "منهج يفترض أننا لن نكون هناك دائماً — لذا يجب أن تبقى المعرفة."
+      }
+    },
+    {
+      "type": "steps",
+      "eyebrow": {
+        "en": "The method",
+        "ku": "ڕێبازەکە",
+        "ar": "الطريقة"
+      },
+      "title": {
+        "en": "Four stages, in order.",
+        "ku": "چوار قۆناغ، بە ڕیزبەندی.",
+        "ar": "أربع مراحل، بالترتيب."
+      },
+      "items": [
+        {
+          "num": "01",
+          "title": {
+            "en": "Survey and record",
+            "ku": "پشکنین و تۆمارکردن",
+            "ar": "المسح والتسجيل"
+          },
+          "text": {
+            "en": "Measured drawings, photogrammetry, material sampling and oral history. Nothing is touched until the record is complete.",
+            "ku": "نەخشەی پێوراو، فۆتۆگرامێتری، وەرگرتنی نموونەی کەرەستە و مێژووی زارەکی. هیچ شتێک دەست لێ نادرێت تا تۆمارەکە تەواو بێت.",
+            "ar": "رسومات مقيسة ومسح تصويري وأخذ عينات مواد وتاريخ شفوي. لا يُمسّ شيء قبل اكتمال السجل."
+          }
+        },
+        {
+          "num": "02",
+          "title": {
+            "en": "Agree with the community",
+            "ku": "ڕێککەوتن لەگەڵ کۆمەڵگا",
+            "ar": "الاتفاق مع المجتمع"
+          },
+          "text": {
+            "en": "Owners, neighbours and users decide what the building becomes. We advise; we do not impose a programme.",
+            "ku": "خاوەنەکان، دراوسێکان و بەکارهێنەران بڕیار دەدەن بینایەکە دەبێتە چی. ئێمە ڕاوێژ دەدەین؛ پڕۆگرامێک بەسەردا ناسەپێنین.",
+            "ar": "المالكون والجيران والمستخدمون يقررون ما سيصير إليه المبنى. نحن نُشير، ولا نفرض برنامجاً."
+          }
+        },
+        {
+          "num": "03",
+          "title": {
+            "en": "Repair with local hands",
+            "ku": "چاککردنەوە بە دەستی ناوخۆیی",
+            "ar": "الإصلاح بأيدٍ محلية"
+          },
+          "text": {
+            "en": "Regional materials, traditional technique, and an apprenticeship attached to every contract.",
+            "ku": "کەرەستەی ناوچەیی، تەکنیکی نەریتی، و فێرخوازییەک بەستراو بە هەموو گرێبەستێکەوە.",
+            "ar": "مواد إقليمية وتقنية تقليدية وتدريب مهني مرتبط بكل عقد."
+          }
+        },
+        {
+          "num": "04",
+          "title": {
+            "en": "Publish everything",
+            "ku": "هەموو شتێک بڵاو بکەرەوە",
+            "ar": "نشر كل شيء"
+          },
+          "text": {
+            "en": "Drawings, costs, methods and mistakes released openly, so the next team starts further ahead than we did.",
+            "ku": "نەخشە، تێچوو، ڕێباز و هەڵەکان بە کراوەیی بڵاو دەکرێنەوە، بۆ ئەوەی تیمی داهاتوو لە ئێمە پێشکەوتووتر دەست پێ بکات.",
+            "ar": "تُنشر الرسومات والتكاليف والمناهج والأخطاء علناً، ليبدأ الفريق التالي من نقطة أبعد ممّا بدأنا منها."
+          }
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "theme": "forest",
+      "eyebrow": {
+        "en": "Materials",
+        "ku": "کەرەستە",
+        "ar": "المواد"
+      },
+      "title": {
+        "en": "Earth, lime and stone — measured, not assumed.",
+        "ku": "خۆڵ، گەچ و بەرد — پێوراو، نەک گریمانەکراو.",
+        "ar": "تراب وجير وحجر — مقيسة، لا مفترضة."
+      },
+      "lede": {
+        "en": "We test every mix we specify, and we publish the failures alongside the successes. Conservation advice that cannot be checked is just opinion with better vocabulary.",
+        "ku": "هەموو تێکەڵەیەک تاقی دەکەینەوە کە دیاری دەکەین، و شکستەکان لەگەڵ سەرکەوتنەکاندا بڵاو دەکەینەوە. ڕاوێژی پاراستن کە نەتوانرێت بپشکنرێت، تەنها بۆچوونێکە بە وشەی جوانتر.",
+        "ar": "نختبر كل خلطة نحدّدها، وننشر الإخفاقات إلى جانب النجاحات. فنصيحة الصون التي لا يمكن التحقق منها ليست سوى رأي بمفردات أفضل."
+      },
+      "points": [
+        {
+          "title": {
+            "en": "No cement on historic fabric",
+            "ku": "بێ چیمەنتۆ لەسەر پێکهاتەی مێژوویی",
+            "ar": "لا إسمنت على النسيج التاريخي"
+          },
+          "text": {
+            "en": "Cement traps moisture in earth and lime walls and accelerates the decay it was meant to stop.",
+            "ku": "چیمەنتۆ شێ لە دیواری خۆڵ و گەچدا گیر دەخات و ئەو تێکچوونە خێرا دەکات کە دەبووایە ڕایبگرێت.",
+            "ar": "يحبس الإسمنت الرطوبة في جدران التراب والجير ويسرّع التلف الذي كان يُفترض أن يوقفه."
+          }
+        },
+        {
+          "title": {
+            "en": "Sourced within reach",
+            "ku": "دابینکراو لە نزیکەوە",
+            "ar": "مصدرها قريب"
+          },
+          "text": {
+            "en": "Where possible, material travels tens of kilometres rather than thousands.",
+            "ku": "لە هەر جێگایەک بکرێت، کەرەستە دەیان کیلۆمەتر دەگوازرێتەوە نەک هەزاران.",
+            "ar": "حيثما أمكن، تنتقل المواد عشرات الكيلومترات لا آلافها."
+          }
+        },
+        {
+          "title": {
+            "en": "Reversible where possible",
+            "ku": "گەڕانەوەپێکراو لە هەر شوێنێک بکرێت",
+            "ar": "قابلة للعكس حيثما أمكن"
+          },
+          "text": {
+            "en": "Interventions are designed so a future conservator can undo them without damage.",
+            "ku": "دەستوەردانەکان بەو شێوەیە دیزاین دەکرێن کە پارێزەرێکی داهاتوو بتوانێت بێ زیان هەڵیانوەشێنێتەوە.",
+            "ar": "تُصمّم التدخلات بحيث يستطيع مرمّم مستقبلي التراجع عنها دون ضرر."
+          }
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "eyebrow": {
+        "en": "Questions",
+        "ku": "پرسیارەکان",
+        "ar": "أسئلة"
+      },
+      "title": {
+        "en": "Common questions",
+        "ku": "پرسیارە باوەکان",
+        "ar": "أسئلة شائعة"
+      },
+      "items": [
+        {
+          "q": {
+            "en": "Do you take on private commissions?",
+            "ku": "ئەرکی سپێردراوی تایبەت وەردەگرن؟",
+            "ar": "هل تقبلون تكليفات خاصة؟"
+          },
+          "a": {
+            "en": "Yes, where the building has heritage value and the owner accepts our documentation and publication terms. Fees from private work subsidise the open-access programmes.",
+            "ku": "بەڵێ، لەو حاڵەتانەدا کە بیناکە بەهای کەلەپووری هەبێت و خاوەنەکە مەرجەکانی تۆمارکردن و بڵاوکردنەوەمان قبووڵ بکات. کرێی کاری تایبەت خەرجیی پڕۆگرامە کراوەکان دابین دەکات.",
+            "ar": "نعم، حين يكون للمبنى قيمة تراثية ويقبل المالك شروطنا في التوثيق والنشر. ورسوم العمل الخاص تدعم البرامج مفتوحة الوصول."
+          }
+        },
+        {
+          "q": {
+            "en": "Who owns the drawings you produce?",
+            "ku": "ئەو نەخشانەی دروستیان دەکەن موڵکی کێن؟",
+            "ar": "لمن تعود ملكية الرسومات التي تنتجونها؟"
+          },
+          "a": {
+            "en": "The record is released publicly under an open licence. Owners keep the rights to their property; the public keeps the right to the knowledge.",
+            "ku": "تۆمارەکە بە شێوەی گشتی و بە مۆڵەتێکی کراوە بڵاو دەکرێتەوە. خاوەنەکان مافی موڵکەکەیان بۆ دەمێنێتەوە؛ گشت مافی زانیارییەکەیان بۆ دەمێنێتەوە.",
+            "ar": "يُنشر السجل علناً برخصة مفتوحة. يحتفظ المالكون بحقوق ملكيتهم، ويحتفظ الجمهور بحق المعرفة."
+          }
+        },
+        {
+          "q": {
+            "en": "Can students join fieldwork?",
+            "ku": "قوتابیان دەتوانن بەشداری کاری مەیدانی بکەن؟",
+            "ar": "هل يمكن للطلبة المشاركة في العمل الميداني؟"
+          },
+          "a": {
+            "en": "Yes. We run open calls for volunteer surveyors before each field season, with training provided and travel covered.",
+            "ku": "بەڵێ. پێش هەر وەرزێکی مەیدانی بانگەوازی کراوە بۆ پشکنەری خۆبەخش دەکەینەوە، بە ڕاهێنانی پێشکەشکراو و خەرجیی گەشتی دابینکراو.",
+            "ar": "نعم. نطلق دعوات مفتوحة لمساحين متطوعين قبل كل موسم ميداني، مع توفير التدريب وتغطية السفر."
+          }
+        },
+        {
+          "q": {
+            "en": "How is KHAN funded?",
+            "ku": "خان چۆن خەرجی دابین دەکات؟",
+            "ar": "كيف تُموَّل خان؟"
+          },
+          "a": {
+            "en": "Through grants, private commissions, and individual donations. The annual report publishes the full breakdown every year.",
+            "ku": "لە ڕێگەی گرانت، ئەرکی سپێردراوی تایبەت و بەخشینی تاکەکەسی. ڕاپۆرتی ساڵانە هەموو ساڵێک وردەکاریی تەواو بڵاو دەکاتەوە.",
+            "ar": "عبر المنح والتكليفات الخاصة والتبرعات الفردية. وينشر التقرير السنوي التفصيل الكامل كل عام."
+          }
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "eyebrow": {
+        "en": "Next",
+        "ku": "دواتر",
+        "ar": "التالي"
+      },
+      "title": {
+        "en": "See the method applied.",
+        "ku": "ڕێبازەکە ببینە لە کاتی جێبەجێکردندا.",
+        "ar": "شاهد المنهج مطبَّقاً."
+      },
+      "lede": {
+        "en": "Every project page lists what we measured, what we changed and what it cost.",
+        "ku": "هەموو پەڕەیەکی پڕۆژە ئەوە دەخاتەڕوو کە چیمان پێواوە، چیمان گۆڕیوە و چەندی تێچووە.",
+        "ar": "تعرض كل صفحة مشروع ما قِسناه وما غيّرناه وكم كلّف."
+      },
+      "primary": {
+        "label": {
+          "en": "View projects",
+          "ku": "پڕۆژەکان ببینە",
+          "ar": "عرض المشاريع"
+        },
+        "url": "architecture/projects"
+      },
+      "secondary": {
+        "label": {
+          "en": "Publications",
+          "ku": "بڵاوکراوەکان",
+          "ar": "الإصدارات"
+        },
+        "url": "documentation/learn"
+      }
+    }
+  ]
+}

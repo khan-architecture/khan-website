@@ -1,0 +1,112 @@
+{
+  "items": [
+    {
+      "era": {
+        "en": "Pre-Sumerian",
+        "ku": "پێش سومەری",
+        "ar": "ما قبل السومريين"
+      },
+      "image": "",
+      "title": {
+        "en": "A name that never changed",
+        "ku": "ناوێک کە هەرگیز نەگۆڕا",
+        "ar": "اسم لم يتغيّر قط"
+      },
+      "text": {
+        "en": "Erbil appears in written sources with remarkable continuity of its name since pre-Sumerian times, making it one of the longest continuously named settlements in the world.",
+        "ku": "هەولێر لە سەرچاوە نووسراوەکاندا بە بەردەوامییەکی سەرنجڕاکێشی ناوەکەیەوە دەردەکەوێت لە سەردەمی پێش سومەرییەکانەوە، کە دەیکاتە یەکێک لە درێژترین نیشتەجێبووە بەردەوام ناودراوەکانی جیهان.",
+        "ar": "تظهر أربيل في المصادر المكتوبة باستمرارية لافتة لاسمها منذ ما قبل السومريين، ما يجعلها من أطول المستوطنات المسمّاة باستمرار في العالم."
+      }
+    },
+    {
+      "era": {
+        "en": "Assyrian period",
+        "ku": "سەردەمی ئاشووری",
+        "ar": "العصر الآشوري"
+      },
+      "image": "",
+      "title": {
+        "en": "Arbela, city of Ishtar",
+        "ku": "ئەربیلا، شاری ئیشتار",
+        "ar": "أربيلا، مدينة عشتار"
+      },
+      "text": {
+        "en": "Under the Assyrians the city was a major religious centre, its temple of Ishtar drawing pilgrims from across Mesopotamia.",
+        "ku": "لە ژێر دەسەڵاتی ئاشوورییەکاندا شارەکە ناوەندێکی گەورەی ئایینی بوو، پەرستگای ئیشتاری زیارەتکەری لە سەرانسەری میزۆپۆتامیاوە ڕادەکێشا.",
+        "ar": "في العهد الآشوري كانت المدينة مركزاً دينياً كبيراً، واجتذب معبد عشتار فيها الحجاج من أنحاء بلاد الرافدين."
+      }
+    },
+    {
+      "era": {
+        "en": "Islamic period",
+        "ku": "سەردەمی ئیسلامی",
+        "ar": "العصر الإسلامي"
+      },
+      "image": "",
+      "title": {
+        "en": "The mound becomes a walled town",
+        "ku": "گردەکە دەبێتە شارێکی شووراوی",
+        "ar": "التل يصير بلدة مسوّرة"
+      },
+      "text": {
+        "en": "Successive Islamic dynasties built and rebuilt on the mound, establishing the dense fabric of houses, mosques and hammams that shaped the citadel.",
+        "ku": "دوودمانە ئیسلامییە یەک لەدوای یەکەکان لەسەر گردەکە بنیاتیان نا و بنیاتیان دەنایەوە، و ئەو تەختە چڕەی خانوو، مزگەوت و حەمامیان دامەزراند کە شێوەی قەڵاکەی دیاری کرد.",
+        "ar": "بنت السلالات الإسلامية المتعاقبة وأعادت البناء على التل، فأنشأت النسيج الكثيف من البيوت والمساجد والحمّامات الذي شكّل القلعة."
+      }
+    },
+    {
+      "era": {
+        "en": "19th century",
+        "ku": "سەدەی نۆزدەیەم",
+        "ar": "القرن التاسع عشر"
+      },
+      "image": "",
+      "title": {
+        "en": "The houses we survey today",
+        "ku": "ئەو خانووانەی ئەمڕۆ دەیانپشکنین",
+        "ar": "البيوت التي نمسحها اليوم"
+      },
+      "text": {
+        "en": "Most of the standing fabric on the citadel dates from this period — courtyard houses with decorative plasterwork, the subject of much of our documentation.",
+        "ku": "زۆربەی ئەو تەختەیەی لەسەر قەڵاکە ماوەتەوە بۆ ئەم سەردەمە دەگەڕێتەوە — خانووی حەوشەدار بە گەچکاریی ڕازێنەرەوە، کە بابەتی زۆربەی تۆمارکردنەکانمانن.",
+        "ar": "يعود معظم النسيج القائم على القلعة إلى هذه الفترة — بيوت ذات أفنية بأعمال جصّ زخرفية، وهي موضوع معظم توثيقنا."
+      }
+    },
+    {
+      "era": {
+        "en": "2014",
+        "ku": "٢٠١٤",
+        "ar": "٢٠١٤"
+      },
+      "image": "",
+      "title": {
+        "en": "Inscribed as a World Heritage Site",
+        "ku": "وەک شوێنی کەلەپووری جیهانی تۆمار کرا",
+        "ar": "إدراجها موقع تراث عالمي"
+      },
+      "text": {
+        "en": "UNESCO inscribed Erbil Citadel on the World Heritage List, recognising a multilayered archaeological mound with over thirty metres of deposits reaching back to the beginnings of urbanisation in Mesopotamia.",
+        "ku": "یونسکۆ قەڵای هەولێری لە لیستی کەلەپووری جیهانیدا تۆمار کرد، بە دانپێدانان بە گردێکی شوێنەوارناسیی چەند چینی کە زیاتر لە سی مەتر تەرشی تێدایە و دەگەڕێتەوە بۆ سەرەتاکانی شارنشینی لە میزۆپۆتامیا.",
+        "ar": "أدرجت اليونسكو قلعة أربيل على قائمة التراث العالمي، اعترافاً بتلّ أثري متعدد الطبقات يضم أكثر من ثلاثين متراً من الرواسب تعود إلى بدايات التمدّن في بلاد الرافدين."
+      }
+    },
+    {
+      "era": {
+        "en": "Today",
+        "ku": "ئەمڕۆ",
+        "ar": "اليوم"
+      },
+      "image": "",
+      "title": {
+        "en": "Documentation as protection",
+        "ku": "تۆمارکردن وەک پاراستن",
+        "ar": "التوثيق بوصفه حماية"
+      },
+      "text": {
+        "en": "KHAN surveys, models and archives what stands now, so that the record survives whatever happens to the fabric.",
+        "ku": "خان ئەوەی ئێستا ڕاوەستاوە دەیپشکنێت، مۆدێلی بۆ دروست دەکات و ئەرشیفی دەکات، بۆ ئەوەی تۆمارەکە بمێنێتەوە هەرچییەک بەسەر تەختەکەدا بێت.",
+        "ar": "تمسح خان وتنمذج وتؤرشف ما هو قائم الآن، ليبقى السجل مهما حدث للنسيج."
+      }
+    }
+  ]
+}

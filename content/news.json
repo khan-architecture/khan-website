@@ -1,0 +1,56 @@
+{
+  "items": [
+    {
+      "slug": "earth-lab-results-2026",
+      "date": "2026-06-18",
+      "image": "",
+      "category": { "en": "Research", "ku": "توێژینەوە", "ar": "بحث" },
+      "title": { "en": "Three years of earth-mix testing, published in full", "ku": "سێ ساڵ تاقیکردنەوەی تێکەڵەی خۆڵ، بە تەواوی بڵاوکرایەوە", "ar": "ثلاث سنوات من اختبار الخلطات الترابية، منشورة بالكامل" },
+      "summary": { "en": "Every result from the Sulaymaniyah lab is now downloadable, including the mixes that failed. Here is what the data says about building with regional soils.", "ku": "ئێستا هەموو ئەنجامێکی تاقیگەی سلێمانی دەتوانرێت دابگیرێت، لەوانەش ئەو تێکەڵانەی شکستیان هێنا. ئەمە ئەوەیە کە داتاکە دەربارەی بیناسازی بە خاکی ناوچەکە دەیڵێت.", "ar": "أصبحت كل نتائج مختبر السليمانية قابلة للتحميل، بما فيها الخلطات التي أخفقت. إليك ما تقوله البيانات عن البناء بتربة المنطقة." },
+      "body": {
+        "en": ["We have argued for years that the case against earth construction in this region rests on assumption rather than measurement. This dataset is our attempt to settle the question with numbers rather than opinion.", "The full archive covers 180 mixes drawn from 60 soil samples, tested for compressive strength, erosion resistance and thermal lag. It is free to download and free to reuse, including commercially."],
+        "ku": ["ساڵانێکە دەڵێین ئەو بەڵگانەی دژی بیناسازیی خۆڵن لەم ناوچەیەدا پشت بە گریمانە دەبەستن نەک پێوان. ئەم کۆمەڵە داتایە هەوڵی ئێمەیە بۆ یەکلاکردنەوەی پرسەکە بە ژمارە نەک بە بۆچوون.", "ئەرشیفە تەواوەکە ١٨٠ تێکەڵە لەخۆ دەگرێت کە لە ٦٠ نموونەی خاکەوە وەرگیراون، تاقیکراونەتەوە بۆ بەهێزیی پەستان، بەرگری لە ڕووخان و دواکەوتنی گەرمی. بێبەرامبەرە بۆ داگرتن و بێبەرامبەرە بۆ بەکارهێنانەوە، لەوانەش بە شێوەی بازرگانی."],
+        "ar": ["نجادل منذ سنوات بأن الحجج ضد البناء الترابي في هذه المنطقة تقوم على الافتراض لا على القياس. هذه المجموعة من البيانات محاولتنا لحسم المسألة بالأرقام لا بالآراء.", "يغطي الأرشيف الكامل ١٨٠ خلطة مستخلصة من ٦٠ عينة تربة، اختُبرت لمقاومة الانضغاط ومقاومة التعرية والتأخر الحراري. التحميل مجاني وإعادة الاستخدام مجانية، بما في ذلك التجاري."]
+      }
+    },
+    {
+      "slug": "amedi-second-winter",
+      "date": "2026-04-02",
+      "image": "",
+      "category": { "en": "Field note", "ku": "تێبینی مەیدانی", "ar": "ملاحظة ميدانية" },
+      "title": { "en": "Amedi terraces hold through a second winter", "ku": "تەراسەکانی ئامێدی زستانی دووەمیش بەرگری دەکەن", "ar": "مدرّجات العمادية تصمد شتاءً ثانياً" },
+      "summary": { "en": "Soil monitoring below the old town shows erosion down by roughly two thirds since the dry-stone walls were rebuilt.", "ku": "چاودێریی خاک لە خوارووی شارە کۆنەکە نیشان دەدات کە ڕووخان بەنزیکەیی بە دوو لەسەر سێ کەمبووەتەوە لەوەتەی دیوارە بەردینە وشکەکان دروستکراونەتەوە.", "ar": "تُظهر مراقبة التربة أسفل البلدة القديمة انخفاض الانجراف بنحو الثلثين منذ إعادة بناء الجدران الحجرية الجافة." },
+      "body": {
+        "en": ["Two winters is not yet proof, but it is the strongest indication so far that the terrace repair is doing what it was meant to do.", "The families farming the slope have replanted more ground than the project asked for — which is the outcome we care about most, because it means the maintenance will outlive our involvement."],
+        "ku": ["دوو زستان هێشتا بەڵگە نییە، بەڵام بەهێزترین ئاماژەیە تا ئێستا کە چاککردنەوەی تەراسەکان ئەو کارە دەکات کە بۆی دانرابوو.", "ئەو خێزانانەی لەسەر لێژاییەکە کشتوکاڵ دەکەن زەوییەکی زیاتریان چاندووەتەوە لەوەی پڕۆژەکە داوای کردبوو — کە ئەمە ئەو ئەنجامەیە زۆرترین گرنگیی پێدەدەین، چونکە واتای ئەوەیە چاودێریکردن لە بەشداریی ئێمە زیاتر دەمێنێتەوە."],
+        "ar": ["شتاءان ليسا برهاناً بعد، لكنهما أقوى مؤشر حتى الآن على أن ترميم المدرّجات يؤدي ما وُضع من أجله.", "أعادت العائلات التي تزرع المنحدر زراعة مساحة أكبر ممّا طلبه المشروع — وهي النتيجة التي تهمّنا أكثر، لأنها تعني أن الصيانة ستبقى بعد انتهاء مشاركتنا."]
+      }
+    },
+    {
+      "slug": "citadel-workshops-open",
+      "date": "2026-02-11",
+      "image": "",
+      "category": { "en": "Announcement", "ku": "ڕاگەیاندن", "ar": "إعلان" },
+      "title": { "en": "The citadel craft workshops are open", "ku": "وۆرکشۆپەکانی پیشەی قەڵا کرانەوە", "ar": "افتتاح ورش الحرف في القلعة" },
+      "summary": { "en": "Six restored houses on the Erbil Citadel begin work as paid studios and a training school for plaster, stone and joinery.", "ku": "شەش خانووی نۆژەنکراوە لە قەڵای هەولێر دەست بە کار دەکەن وەک ستۆدیۆی بەکرێ و قوتابخانەیەکی ڕاهێنان بۆ گەچ، بەرد و دارتاشی.", "ar": "ستة بيوت مرمّمة في قلعة أربيل تبدأ العمل كمشاغل مأجورة ومدرسة تدريب للجصّ والحجر والنجارة." },
+      "body": {
+        "en": ["Applications for the first apprenticeship cohort open this month. Priority goes to applicants from the citadel's surrounding neighbourhoods.", "Every restoration contract routed through the workshops carries a training requirement, so the work funds the next generation of craftspeople directly."],
+        "ku": ["داواکاری بۆ یەکەم کۆمەڵی فێرخوازی ئەم مانگە دەکرێتەوە. لە پێشینەدا بۆ داواکارانی گەڕەکەکانی دەوروبەری قەڵاکەیە.", "هەموو گرێبەستێکی نۆژەنکردنەوە کە بەناو وۆرکشۆپەکاندا تێدەپەڕێت مەرجی ڕاهێنانی لەگەڵدایە، بۆیە کارەکە ڕاستەوخۆ خەرجیی نەوەی داهاتووی پیشەوەران دابین دەکات."],
+        "ar": ["تُفتح طلبات الالتحاق بأول فوج تدريب هذا الشهر. الأولوية للمتقدمين من الأحياء المحيطة بالقلعة.", "كل عقد ترميم يمرّ عبر الورش يحمل شرط تدريب، فيموّل العمل مباشرة الجيل القادم من الحرفيين."]
+      }
+    },
+    {
+      "slug": "open-call-volunteers",
+      "date": "2025-11-24",
+      "image": "",
+      "category": { "en": "Open call", "ku": "بانگەوازی کراوە", "ar": "دعوة مفتوحة" },
+      "title": { "en": "Open call: volunteer surveyors for spring fieldwork", "ku": "بانگەوازی کراوە: پشکنەری خۆبەخش بۆ کاری مەیدانیی بەهار", "ar": "دعوة مفتوحة: مساحون متطوعون للعمل الميداني الربيعي" },
+      "summary": { "en": "We are looking for architecture and engineering students to join documentation teams in three governorates.", "ku": "بەدوای قوتابیانی تەلارسازی و ئەندازیاریدا دەگەڕێین بۆ بەشداریکردن لە تیمەکانی تۆمارکردن لە سێ پارێزگادا.", "ar": "نبحث عن طلبة عمارة وهندسة للانضمام إلى فرق التوثيق في ثلاث محافظات." },
+      "body": {
+        "en": ["No prior survey experience is required — training is provided over two days before fieldwork begins.", "Travel and accommodation are covered. Applications are open to students and recent graduates from any university in Iraq."],
+        "ku": ["پێویست بە ئەزموونی پێشووی پشکنین ناکات — ڕاهێنان لە ماوەی دوو ڕۆژدا پێش دەستپێکردنی کاری مەیدانی پێشکەش دەکرێت.", "خەرجیی گەشت و نیشتەجێبوون دابین دەکرێت. داواکاری کراوەیە بۆ قوتابیان و دەرچووانی نوێی هەر زانکۆیەکی عێراق."],
+        "ar": ["لا يُشترط خبرة سابقة في المسح — يُقدَّم تدريب لمدة يومين قبل بدء العمل الميداني.", "تكاليف السفر والإقامة مغطاة. الطلبات مفتوحة للطلبة والخريجين الجدد من أي جامعة في العراق."]
+      }
+    }
+  ]
+}

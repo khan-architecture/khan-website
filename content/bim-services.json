@@ -1,0 +1,82 @@
+{
+  "items": [
+    {
+      "icon": "cube",
+      "title": {
+        "en": "Heritage BIM (HBIM)",
+        "ku": "BIM ـی کەلەپوور (HBIM)",
+        "ar": "نمذجة التراث (HBIM)"
+      },
+      "text": {
+        "en": "Historic buildings modelled as they actually are, not as an idealised drawing. Every wall carries its real thickness, its material and its condition.",
+        "ku": "بینا مێژووییەکان وەک ئەوەی هەن مۆدێل دەکرێن، نەک وەک نەخشەیەکی ئایدیاڵ. هەر دیوارێک ئەستووری ڕاستەقینە و کەرەستە و دۆخی خۆی هەڵدەگرێت.",
+        "ar": "تُنمذَج المباني التاريخية كما هي فعلاً، لا كرسم مثالي. كل جدار يحمل سماكته الحقيقية ومادته وحالته."
+      }
+    },
+    {
+      "icon": "survey",
+      "title": {
+        "en": "Scan to BIM",
+        "ku": "لە سکانەوە بۆ BIM",
+        "ar": "من المسح إلى النموذج"
+      },
+      "text": {
+        "en": "Point clouds from laser scanning and photogrammetry turned into a clean, usable model, with the survey data kept alongside it for verification.",
+        "ku": "هەوری خاڵ لە سکانی لەیزەری و فۆتۆگرامێتری دەگۆڕدرێن بۆ مۆدێلێکی پاک و بەکارهێنراو، لەگەڵ پاراستنی داتای پشکنین بۆ پشکنینەوە.",
+        "ar": "تتحوّل سُحب النقاط من المسح بالليزر والمسح التصويري إلى نموذج نظيف قابل للاستخدام، مع الاحتفاظ ببيانات المسح للتحقق."
+      }
+    },
+    {
+      "icon": "layers",
+      "title": {
+        "en": "Phasing and change over time",
+        "ku": "قۆناغەکان و گۆڕان بە درێژایی کات",
+        "ar": "المراحل والتغيّر عبر الزمن"
+      },
+      "text": {
+        "en": "A model that shows which parts are original, which were added, and when. The building's history becomes something you can switch on and off.",
+        "ku": "مۆدێلێک کە پیشان دەدات کام بەش ڕەسەنە، کام زیادکراوە، و کەی. مێژووی بیناکە دەبێتە شتێک کە دەتوانیت بیکەیتەوە و بیکوژێنیتەوە.",
+        "ar": "نموذج يُظهر الأجزاء الأصلية وما أُضيف ومتى. يصبح تاريخ المبنى طبقة يمكنك إظهارها أو إخفاؤها."
+      }
+    },
+    {
+      "icon": "shield",
+      "title": {
+        "en": "Condition and risk data",
+        "ku": "داتای دۆخ و مەترسی",
+        "ar": "بيانات الحالة والمخاطر"
+      },
+      "text": {
+        "en": "Cracks, damp, structural movement and material decay recorded against the model itself, so a conservation plan can be costed from real quantities.",
+        "ku": "شەق، شێداری، جووڵەی پێکهاتەیی و لەناوچوونی کەرەستە بەرامبەر بە خودی مۆدێلەکە تۆمار دەکرێن، تاکو پلانی پاراستن لەسەر بڕی ڕاستەقینە نرخ بکرێت.",
+        "ar": "تُسجَّل الشقوق والرطوبة والحركة الإنشائية وتلف المواد على النموذج نفسه، لتُسعَّر خطة الحفاظ من كميات حقيقية."
+      }
+    },
+    {
+      "icon": "reuse",
+      "title": {
+        "en": "Coordination and clash detection",
+        "ku": "ڕێکخستن و دۆزینەوەی پێکدادان",
+        "ar": "التنسيق وكشف التعارض"
+      },
+      "text": {
+        "en": "New services, structure and finishes tested against the historic fabric in the model, before anyone cuts into a wall that has stood for a century.",
+        "ku": "خزمەتگوزاری، پێکهاتە و ڕووکاری نوێ لە مۆدێلەکەدا بەرامبەر بە پێکهاتەی مێژوویی تاقی دەکرێنەوە، پێش ئەوەی کەس دیوارێک ببڕێت کە سەدەیەکە ڕاوەستاوە.",
+        "ar": "تُختبَر الخدمات والإنشاءات والتشطيبات الجديدة مقابل النسيج التاريخي داخل النموذج، قبل أن يقطع أحد جداراً صمد قرناً."
+      }
+    },
+    {
+      "icon": "archive",
+      "title": {
+        "en": "Deliverables you own",
+        "ku": "بەرهەمەکان کە موڵکی خۆتن",
+        "ar": "مخرجات تملكها"
+      },
+      "text": {
+        "en": "Native model files, IFC for long-term exchange, drawings, schedules and quantities. No proprietary lock on your own building's data.",
+        "ku": "فایلی ڕەسەنی مۆدێل، IFC بۆ ئاڵوگۆڕی درێژخایەن، نەخشە، خشتە و بڕەکان. هیچ کۆتێکی تایبەتمەندانە لەسەر داتای بیناکەی خۆت نییە.",
+        "ar": "ملفات النموذج الأصلية، وIFC للتبادل طويل الأمد، والرسومات والجداول والكميات. لا قيود ملكية على بيانات مبناك."
+      }
+    }
+  ]
+}

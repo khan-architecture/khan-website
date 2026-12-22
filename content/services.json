@@ -1,0 +1,82 @@
+{
+  "items": [
+    {
+      "icon": "doc",
+      "title": {
+        "en": "Measured survey & recording",
+        "ku": "پشکنین و تۆمارکردنی پێوراو",
+        "ar": "المسح والتسجيل المقيس"
+      },
+      "text": {
+        "en": "Laser and hand survey, photogrammetry, condition mapping and material analysis, delivered as drawings you own outright.",
+        "ku": "پشکنینی لەیزەری و دەستی، فۆتۆگرامێتری، نەخشەی دۆخ و شیکاریی کەرەستە، وەک نەخشەیەک پێشکەش دەکرێت کە بە تەواوی موڵکی خۆتە.",
+        "ar": "مسح بالليزر واليدوي، ومسح تصويري، وخرائط الحالة، وتحليل المواد، تُسلَّم كرسومات تملكها بالكامل."
+      }
+    },
+    {
+      "icon": "arch",
+      "title": {
+        "en": "Conservation & repair",
+        "ku": "پاراستن و چاککردنەوە",
+        "ar": "الصون والإصلاح"
+      },
+      "text": {
+        "en": "Structural stabilisation and fabric repair using lime, earth and stone, with a named craftsperson responsible for each trade.",
+        "ku": "جێگیرکردنی پێکهاتە و چاککردنەوەی تەخت بە بەکارهێنانی گەچ، خۆڵ و بەرد، بە پیشەوەرێکی ناودراو بەرپرس لە هەر پیشەیەک.",
+        "ar": "تثبيت إنشائي وإصلاح النسيج باستخدام الجير والتراب والحجر، مع حرفي مسمّى مسؤول عن كل مهنة."
+      }
+    },
+    {
+      "icon": "reuse",
+      "title": {
+        "en": "Adaptive reuse & new build",
+        "ku": "بەکارهێنانەوەی گونجاو و بینای نوێ",
+        "ar": "إعادة الاستخدام التكيّفي والبناء الجديد"
+      },
+      "text": {
+        "en": "Turning surviving structures into schools, libraries, clinics and workshops — and designing new buildings that behave like the old ones.",
+        "ku": "گۆڕینی پێکهاتە ماوەکان بۆ قوتابخانە، کتێبخانە، نەخۆشخانە و وۆرکشۆپ — و دیزاینکردنی بینای نوێ کە وەک کۆنەکان ڕەفتار دەکەن.",
+        "ar": "تحويل الأبنية الباقية إلى مدارس ومكتبات وعيادات وورش — وتصميم مبانٍ جديدة تتصرّف كالقديمة."
+      }
+    },
+    {
+      "icon": "leaf",
+      "title": {
+        "en": "Landscape & water",
+        "ku": "دیمەن و ئاو",
+        "ar": "المشهد والمياه"
+      },
+      "text": {
+        "en": "Terrace reconstruction, orchard replanting and repair of historic irrigation channels, with monitoring after handover.",
+        "ku": "دروستکردنەوەی تەراسە، چاندنەوەی باخ و چاککردنەوەی جۆگە مێژووییەکانی ئاودێری، لەگەڵ چاودێری دوای تەسلیمکردن.",
+        "ar": "إعادة بناء المدرّجات وإعادة زراعة البساتين وإصلاح قنوات الري التاريخية، مع مراقبة بعد التسليم."
+      }
+    },
+    {
+      "icon": "people",
+      "title": {
+        "en": "Advisory & training",
+        "ku": "ڕاوێژ و ڕاهێنان",
+        "ar": "الاستشارة والتدريب"
+      },
+      "text": {
+        "en": "Conservation plans, heritage impact assessments, and apprenticeship programmes written into the construction contract.",
+        "ku": "پلانی پاراستن، هەڵسەنگاندنی کاریگەریی کەلەپوور، و پڕۆگرامی فێرخوازی کە لە گرێبەستی بیناسازیدا نووسراون.",
+        "ar": "خطط الصون، وتقييمات الأثر على التراث، وبرامج تدريب مهني مكتوبة داخل عقد الإنشاء."
+      }
+    },
+    {
+      "icon": "open",
+      "title": {
+        "en": "Open publication",
+        "ku": "بڵاوکردنەوەی کراوە",
+        "ar": "النشر المفتوح"
+      },
+      "text": {
+        "en": "Every commission ends with a public record. Clients keep their property rights; the knowledge goes to everyone.",
+        "ku": "هەموو ئەرکێکی سپێردراو بە تۆمارێکی گشتی کۆتایی دێت. ڕاژەخوازان مافی موڵکەکەیان بۆ دەمێنێتەوە؛ زانیارییەکە بۆ هەمووانە.",
+        "ar": "ينتهي كل تكليف بسجل عام. يحتفظ العملاء بحقوق ملكيتهم؛ وتذهب المعرفة إلى الجميع."
+      }
+    }
+  ]
+}

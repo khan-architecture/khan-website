@@ -1,0 +1,12 @@
+{
+  "name": "khan-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "KHAN — Knowledge of Heritage, Architecture and Nature. Trilingual static website (EN/KU/AR).",
+  "scripts": {
+    "build": "node build.js",
+    "start": "node build.js --serve",
+    "dev": "node build.js --serve"
+  },
+  "engines": { "node": ">=18" }
+}

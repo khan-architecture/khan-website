@@ -1,0 +1,241 @@
+{
+  "items": [
+    {
+      "slug": "mosul-riverfront-2026",
+      "year": "2026",
+      "image": "",
+      "status": "open",
+      "deadline": "2026-10-31",
+      "kind": {
+        "en": "Open ideas competition",
+        "ku": "پێشبڕکێی کراوەی بیرۆکە",
+        "ar": "مسابقة أفكار مفتوحة"
+      },
+      "prize": {
+        "en": "$12,000 in prizes",
+        "ku": "١٢٬٠٠٠ دۆلار خەڵات",
+        "ar": "جوائز بقيمة ١٢٬٠٠٠ دولار"
+      },
+      "title": {
+        "en": "Mosul Riverfront: ideas for the edge",
+        "ku": "کەناری ڕووباری موسڵ: بیرۆکە بۆ لێوارەکە",
+        "ar": "واجهة الموصل النهرية: أفكار للحافة"
+      },
+      "summary": {
+        "en": "An open call for proposals that reconnect the Old City to the Tigris without erasing what survived.",
+        "ku": "بانگەوازێکی کراوە بۆ پێشنیارەکانی گەڕاندنەوەی پەیوەندیی شارە کۆنەکە بە دیجلەوە بێ سڕینەوەی ئەوەی ماوەتەوە.",
+        "ar": "دعوة مفتوحة لمقترحات تعيد وصل المدينة القديمة بدجلة دون محو ما تبقّى."
+      },
+      "body": {
+        "en": [
+          "Open to architects, landscape architects, planners and students worldwide. Teams may be interdisciplinary; at least one member must be based in Iraq.",
+          "Submissions are anonymous. The brief, site drawings and survey data are downloadable from the Documentation branch at no cost."
+        ],
+        "ku": [
+          "کراوەیە بۆ تەلارساز، تەلارسازی دیمەن، پلاندانەر و قوتابیانی سەرانسەری جیهان. تیمەکان دەتوانن فرەپسپۆڕ بن؛ دەبێت لانیکەم یەک ئەندام لە عێراق نیشتەجێ بێت.",
+          "ناردنەکان بێناون. بەرنامەکە، نەخشەکانی شوێنەکە و داتای پشکنین بێبەرامبەر لە لقی تۆمارکردنەوە دەتوانرێن دابگیرێن."
+        ],
+        "ar": [
+          "مفتوحة للمعماريين ومعماريي المشهد والمخططين والطلبة حول العالم. يمكن أن تكون الفرق متعددة التخصصات؛ على أن يكون عضو واحد على الأقل مقيماً في العراق.",
+          "التقديم مجهول الهوية. البرنامج ورسومات الموقع وبيانات المسح متاحة للتحميل مجاناً من فرع التوثيق."
+        ]
+      },
+      "dates": [
+        {
+          "label": {
+            "en": "Registration opens",
+            "ku": "کردنەوەی تۆمارکردن",
+            "ar": "فتح التسجيل"
+          },
+          "value": {
+            "en": "1 July 2026",
+            "ku": "١ی تەمووزی ٢٠٢٦",
+            "ar": "١ تموز ٢٠٢٦"
+          }
+        },
+        {
+          "label": {
+            "en": "Questions close",
+            "ku": "کۆتایی پرسیارەکان",
+            "ar": "إغلاق الأسئلة"
+          },
+          "value": {
+            "en": "15 September 2026",
+            "ku": "١٥ی ئەیلولی ٢٠٢٦",
+            "ar": "١٥ أيلول ٢٠٢٦"
+          }
+        },
+        {
+          "label": {
+            "en": "Submission deadline",
+            "ku": "دوا وادەی ناردن",
+            "ar": "الموعد النهائي للتسليم"
+          },
+          "value": {
+            "en": "31 October 2026",
+            "ku": "٣١ی تشرینی یەکەمی ٢٠٢٦",
+            "ar": "٣١ تشرين الأول ٢٠٢٦"
+          }
+        },
+        {
+          "label": {
+            "en": "Results",
+            "ku": "ئەنجامەکان",
+            "ar": "النتائج"
+          },
+          "value": {
+            "en": "December 2026",
+            "ku": "کانوونی یەکەمی ٢٠٢٦",
+            "ar": "كانون الأول ٢٠٢٦"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "photographing-heritage-2026",
+      "year": "2026",
+      "image": "",
+      "status": "open",
+      "deadline": "2026-09-15",
+      "kind": {
+        "en": "Photography prize",
+        "ku": "خەڵاتی وێنەگری",
+        "ar": "جائزة تصوير"
+      },
+      "prize": {
+        "en": "$3,000 and publication",
+        "ku": "٣٬٠٠٠ دۆلار و بڵاوکردنەوە",
+        "ar": "٣٬٠٠٠ دولار والنشر"
+      },
+      "title": {
+        "en": "Photographing heritage under pressure",
+        "ku": "وێنەگرتنی کەلەپوور لەژێر فشاردا",
+        "ar": "تصوير التراث تحت الضغط"
+      },
+      "summary": {
+        "en": "An annual prize for photographers documenting buildings and landscapes at risk across Iraq.",
+        "ku": "خەڵاتێکی ساڵانە بۆ وێنەگرانی تۆمارکردنی بینا و دیمەنە مەترسیدارەکان بە درێژایی عێراق.",
+        "ar": "جائزة سنوية للمصوّرين الذين يوثّقون المباني والمشاهد المهدَّدة في أنحاء العراق."
+      },
+      "body": {
+        "en": [
+          "Open to photographers of any age or nationality. Series of five to twelve images.",
+          "Winning work is published in the Magazine and enters the public archive under a licence chosen by the photographer."
+        ],
+        "ku": [
+          "کراوەیە بۆ وێنەگرانی هەر تەمەن و ڕەگەزنامەیەک. زنجیرەیەک لە پێنج تا دوازدە وێنە.",
+          "کاری براوە لە گۆڤارەکەدا بڵاو دەکرێتەوە و بە مۆڵەتێکی هەڵبژێردراوی وێنەگرەکە دەچێتە ناو ئەرشیفی گشتییەوە."
+        ],
+        "ar": [
+          "مفتوحة للمصوّرين من أي عمر أو جنسية. سلسلة من خمس إلى اثنتي عشرة صورة.",
+          "يُنشر العمل الفائز في المجلة ويدخل الأرشيف العام برخصة يختارها المصوّر."
+        ]
+      },
+      "dates": [
+        {
+          "label": {
+            "en": "Submissions open",
+            "ku": "کردنەوەی ناردن",
+            "ar": "فتح التقديم"
+          },
+          "value": {
+            "en": "1 June 2026",
+            "ku": "١ی حوزەیرانی ٢٠٢٦",
+            "ar": "١ حزيران ٢٠٢٦"
+          }
+        },
+        {
+          "label": {
+            "en": "Deadline",
+            "ku": "دوا وادە",
+            "ar": "الموعد النهائي"
+          },
+          "value": {
+            "en": "15 September 2026",
+            "ku": "١٥ی ئەیلولی ٢٠٢٦",
+            "ar": "١٥ أيلول ٢٠٢٦"
+          }
+        },
+        {
+          "label": {
+            "en": "Exhibition",
+            "ku": "پێشانگا",
+            "ar": "المعرض"
+          },
+          "value": {
+            "en": "November 2026, Erbil",
+            "ku": "تشرینی دووەمی ٢٠٢٦، هەولێر",
+            "ar": "تشرين الثاني ٢٠٢٦، أربيل"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "school-of-the-future-2025",
+      "year": "2025",
+      "image": "",
+      "status": "closed",
+      "deadline": "2025-08-30",
+      "kind": {
+        "en": "Student competition",
+        "ku": "پێشبڕکێی قوتابیان",
+        "ar": "مسابقة طلابية"
+      },
+      "prize": {
+        "en": "Built pilot project",
+        "ku": "پڕۆژەی پێشەنگی دروستکراو",
+        "ar": "مشروع تجريبي منفَّذ"
+      },
+      "title": {
+        "en": "A school without air conditioning",
+        "ku": "قوتابخانەیەک بەبێ ئامێری هەوای فێنک",
+        "ar": "مدرسة بلا تكييف"
+      },
+      "summary": {
+        "en": "Students were asked to design a primary school for a Mosul summer using no mechanical cooling. 214 entries from 19 countries.",
+        "ku": "داوا لە قوتابیان کرا قوتابخانەیەکی سەرەتایی بۆ هاوینی موسڵ دیزاین بکەن بەبێ بەکارهێنانی فێنککەری میکانیکی. ٢١٤ ناردن لە ١٩ وڵاتەوە.",
+        "ar": "طُلب من الطلبة تصميم مدرسة ابتدائية لصيف الموصل دون تبريد ميكانيكي. ٢١٤ مشاركة من ١٩ بلداً."
+      },
+      "body": {
+        "en": [
+          "The winning scheme is now being developed with KHAN Architecture as a pilot on a municipal site.",
+          "All shortlisted entries are published in full, with the jury's written reasoning."
+        ],
+        "ku": [
+          "نەخشەی براوە ئێستا لەگەڵ تەلارسازیی خان وەک پڕۆژەیەکی پێشەنگ لەسەر زەوییەکی شارەوانی پەرەی پێدەدرێت.",
+          "هەموو ناردنە هەڵبژێردراوەکان بە تەواوی بڵاو دەکرێنەوە، لەگەڵ ڕوونکردنەوەی نووسراوی دەستەی دادوەران."
+        ],
+        "ar": [
+          "يجري تطوير التصميم الفائز الآن مع فرع العمارة في خان كمشروع تجريبي على أرض بلدية.",
+          "تُنشر كل المشاركات المرشّحة كاملة، مع التعليل المكتوب للجنة التحكيم."
+        ]
+      },
+      "dates": [
+        {
+          "label": {
+            "en": "Entries",
+            "ku": "ناردنەکان",
+            "ar": "المشاركات"
+          },
+          "value": {
+            "en": "214 from 19 countries",
+            "ku": "٢١٤ لە ١٩ وڵاتەوە",
+            "ar": "٢١٤ من ١٩ بلداً"
+          }
+        },
+        {
+          "label": {
+            "en": "Winner",
+            "ku": "براوە",
+            "ar": "الفائز"
+          },
+          "value": {
+            "en": "Announced October 2025",
+            "ku": "ڕاگەیەنرا لە تشرینی یەکەمی ٢٠٢٥",
+            "ar": "أُعلن في تشرين الأول ٢٠٢٥"
+          }
+        }
+      ]
+    }
+  ]
+}

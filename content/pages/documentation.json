@@ -1,0 +1,141 @@
+{
+  "hero": {
+    "eyebrow": {
+      "en": "Erbil's Digital Charm",
+      "ku": "جوانیی دیجیتاڵیی هەولێر",
+      "ar": "سحر أربيل الرقمي"
+    },
+    "title": {
+      "en": "Erbil Citadel Architectural Legacy",
+      "ku": "میراتی تەلارسازیی قەڵای هەولێر",
+      "ar": "الإرث المعماري لقلعة أربيل"
+    },
+    "lede": {
+      "en": "A UNESCO World Heritage Site standing for over 6,000 years.",
+      "ku": "شوێنێکی کەلەپووری جیهانیی یونسکۆ کە زیاتر لە ٦٬٠٠٠ ساڵە ڕاوەستاوە.",
+      "ar": "موقع تراث عالمي لليونسكو قائم منذ أكثر من ٦٬٠٠٠ عام."
+    }
+  },
+  "services": {
+    "eyebrow": {
+      "en": "Services",
+      "ku": "خزمەتگوزارییەکان",
+      "ar": "الخدمات"
+    },
+    "title": {
+      "en": "What the documentation programme delivers",
+      "ku": "پڕۆگرامی تۆمارکردن چی پێشکەش دەکات",
+      "ar": "ما يقدّمه برنامج التوثيق"
+    }
+  },
+  "impact": {
+    "eyebrow": {
+      "en": "Our impact",
+      "ku": "کاریگەریمان",
+      "ar": "أثرنا"
+    },
+    "title": {
+      "en": "Preserving Erbil's architecture for eternity",
+      "ku": "پاراستنی تەلارسازیی هەولێر بۆ هەتاهەتایە",
+      "ar": "حفظ عمارة أربيل إلى الأبد"
+    },
+    "lede": {
+      "en": "From ancient castle walls to the ornate carved facades of traditional cells — each structure we document will be a permanent record for future architects, historians and restorers.",
+      "ku": "لە دیوارە کۆنەکانی قەڵاوە تا ڕووە هەڵکۆڵدراوە ڕازێنراوەکانی ژوورە نەریتییەکان — هەر پێکهاتەیەک کە تۆماری دەکەین دەبێتە تۆمارێکی هەمیشەیی بۆ تەلارساز، مێژوونووس و نۆژەنکەرەوانی داهاتوو.",
+      "ar": "من أسوار القلعة القديمة إلى الواجهات المنحوتة المزخرفة للغرف التقليدية — كل بناء نوثّقه سيكون سجلاً دائماً لمعماريي ومؤرخي ومرمّمي المستقبل."
+    }
+  },
+  "numbers": {
+    "eyebrow": {
+      "en": "In numbers",
+      "ku": "بە ژمارە",
+      "ar": "بالأرقام"
+    },
+    "title": {
+      "en": "Our architectural documentation record",
+      "ku": "تۆماری تۆمارکردنی تەلارسازیمان",
+      "ar": "سجلّنا في التوثيق المعماري"
+    },
+    "items": [
+      {
+        "value": 2,
+        "suffix": "+",
+        "label": {
+          "en": "Buildings documented",
+          "ku": "بینای تۆمارکراو",
+          "ar": "مبانٍ موثّقة"
+        }
+      },
+      {
+        "value": 5,
+        "suffix": "+",
+        "label": {
+          "en": "Seminars",
+          "ku": "سیمینار",
+          "ar": "ندوات"
+        }
+      },
+      {
+        "value": 0,
+        "suffix": "+",
+        "label": {
+          "en": "Training",
+          "ku": "ڕاهێنان",
+          "ar": "تدريب"
+        }
+      },
+      {
+        "value": 3,
+        "suffix": "+",
+        "label": {
+          "en": "Conferences",
+          "ku": "کۆنفرانس",
+          "ar": "مؤتمرات"
+        }
+      }
+    ]
+  },
+  "history": {
+    "lede": {
+      "en": "Erbil is among the longest continuously inhabited settlements on earth. This section carries the historical background that frames every building we document.",
+      "ku": "هەولێر یەکێکە لەو نیشتەجێبوونانەی درێژترین ماوە بەردەوام ئاوەدان بووە لەسەر زەوی. ئەم بەشە ئەو پێشینە مێژووییە هەڵدەگرێت کە چوارچێوەی هەموو بینایەک دەکات کە تۆماری دەکەین.",
+      "ar": "أربيل من أطول المستوطنات المأهولة باستمرار على وجه الأرض. يحمل هذا القسم الخلفية التاريخية التي تؤطّر كل مبنى نوثّقه."
+    },
+    "note": {
+      "en": "Ready for your text — paste the historical background from the existing site into this section through the admin panel.",
+      "ku": "ئامادەیە بۆ دەقەکەت — پێشینە مێژووییەکە لە ماڵپەڕە بەردەستەکەوە لە ڕێگەی پانێڵی بەڕێوەبردنەوە بخە ناو ئەم بەشەوە.",
+      "ar": "جاهز لنصّك — الصق الخلفية التاريخية من الموقع الحالي في هذا القسم عبر لوحة التحكم."
+    }
+  },
+  "map": {
+    "lede": {
+      "en": "An interactive map of every documented structure in Erbil, with links through to its survey, drawings and 3D model.",
+      "ku": "نەخشەیەکی کارلێکەر بۆ هەموو پێکهاتەیەکی تۆمارکراوی هەولێر، بە بەستەرەوە بۆ پشکنین، نەخشە و مۆدێلی سێ ڕەهەندییەکەی.",
+      "ar": "خريطة تفاعلية لكل بناء موثّق في أربيل، مع روابط إلى مسحه ورسوماته ونموذجه ثلاثي الأبعاد."
+    },
+    "note": {
+      "en": "The map component will be connected once you tell me which mapping service you use — Leaflet with OpenStreetMap, Mapbox, or Google Maps.",
+      "ku": "پێکهاتەی نەخشە دەبەسترێت کاتێک پێم بڵێیت کام خزمەتگوزاریی نەخشە بەکار دەهێنیت — Leaflet لەگەڵ OpenStreetMap، Mapbox، یان Google Maps.",
+      "ar": "سيُربط مكوّن الخريطة بمجرد أن تخبرني بخدمة الخرائط التي تستخدمها — Leaflet مع OpenStreetMap أو Mapbox أو خرائط Google."
+    }
+  },
+  "conserve": {
+    "lede": {
+      "en": "Own a historic building in Erbil? Send us its location and a few photographs, and the documentation team will assess whether it can be surveyed and added to the archive.",
+      "ku": "خاوەنی بینایەکی مێژووی لە هەولێریت؟ شوێنەکەی و چەند وێنەیەکمان بۆ بنێرە، و تیمی تۆمارکردن هەڵدەسەنگێنێت کە ئایا دەکرێت بپشکنرێت و بخرێتە ناو ئەرشیفەوە.",
+      "ar": "هل تملك مبنى تاريخياً في أربيل؟ أرسل لنا موقعه وبضع صور، وسيقيّم فريق التوثيق ما إذا كان يمكن مسحه وإضافته إلى الأرشيف."
+    }
+  },
+  "learn": {
+    "seminars": {
+      "en": "Seminars and courses",
+      "ku": "سیمینار و کۆرسەکان",
+      "ar": "الندوات والدورات"
+    },
+    "studies": {
+      "en": "Studies and reports",
+      "ku": "لێکۆڵینەوە و ڕاپۆرتەکان",
+      "ar": "الدراسات والتقارير"
+    }
+  }
+}

@@ -1,0 +1,396 @@
+{
+  "items": [
+    {
+      "slug": "architecture",
+      "code": "01",
+      "motif": "architecture",
+      "color": {
+        "hero": "#510400",
+        "accent": "#c58848",
+        "ink": "#8f5a24",
+        "soft": "#f4ece3"
+      },
+      "name": {
+        "en": "Architecture",
+        "ku": "تەلارسازی",
+        "ar": "العمارة"
+      },
+      "tagline": {
+        "en": "Design, repair and adaptive reuse",
+        "ku": "دیزاین، چاککردنەوە و بەکارهێنانەوەی گونجاو",
+        "ar": "التصميم والإصلاح وإعادة الاستخدام التكيّفي"
+      },
+      "summary": {
+        "en": "The studio arm of KHAN. Measured surveys turn into repair strategies, and repair strategies turn into buildings that hold new public life.",
+        "ku": "باڵی ستۆدیۆی خان. پشکنینی پێوراو دەبێتە ستراتیژی چاککردنەوە، و ستراتیژی چاککردنەوەش دەبێتە بینایەک کە ژیانێکی گشتیی نوێ هەڵدەگرێت.",
+        "ar": "الذراع التصميمية لخان. تتحوّل المسوحات المقيسة إلى استراتيجيات إصلاح، وتتحوّل استراتيجيات الإصلاح إلى مبانٍ تحتضن حياة عامة جديدة."
+      },
+      "nav": [
+        {
+          "slug": "projects",
+          "label": {
+            "en": "Projects",
+            "ku": "پڕۆژەکان",
+            "ar": "المشاريع"
+          }
+        },
+        {
+          "slug": "services",
+          "label": {
+            "en": "Services",
+            "ku": "خزمەتگوزارییەکان",
+            "ar": "الخدمات"
+          }
+        },
+        {
+          "slug": "team",
+          "label": {
+            "en": "Studio & team",
+            "ku": "ستۆدیۆ و تیم",
+            "ar": "الاستوديو والفريق"
+          }
+        }
+      ],
+      "cta": {
+        "title": {
+          "en": "Bring us a building.",
+          "ku": "بینایەکمان بۆ بهێنە.",
+          "ar": "أحضر لنا مبنى."
+        },
+        "lede": {
+          "en": "Send the address and a few photographs. That is enough to start a conversation about what can be saved.",
+          "ku": "ناونیشانەکە و چەند وێنەیەک بنێرە. ئەوە بەسە بۆ دەستپێکردنی گفتوگۆیەک دەربارەی ئەوەی چی دەتوانرێت بپارێزرێت.",
+          "ar": "أرسل العنوان وبضع صور. هذا يكفي لبدء حديث عمّا يمكن إنقاذه."
+        }
+      }
+    },
+    {
+      "slug": "documentation",
+      "code": "02",
+      "motif": "documentation",
+      "color": {
+        "hero": "#3d4033",
+        "accent": "#b9be99",
+        "ink": "#5f6450",
+        "soft": "#eceee4"
+      },
+      "name": {
+        "en": "Documentation",
+        "ku": "تۆمارکردن",
+        "ar": "التوثيق"
+      },
+      "tagline": {
+        "en": "Erbil's Digital Charm",
+        "ku": "جوانیی دیجیتاڵیی هەولێر",
+        "ar": "سحر أربيل الرقمي"
+      },
+      "summary": {
+        "en": "Precise survey, 3D modelling and open archiving of Erbil's historic architecture — from the citadel walls to the carved facades of traditional houses.",
+        "ku": "پشکنینی وردی، مۆدێلکردنی سێ ڕەهەندی و ئەرشیفکردنی کراوەی تەلارسازیی مێژووییی هەولێر — لە دیوارەکانی قەڵاوە تا ڕووە هەڵکۆڵدراوەکانی خانووە نەریتییەکان.",
+        "ar": "مسح دقيق ونمذجة ثلاثية الأبعاد وأرشفة مفتوحة لعمارة أربيل التاريخية — من أسوار القلعة إلى الواجهات المنحوتة للبيوت التقليدية."
+      },
+      "nav": [
+        {
+          "slug": "history",
+          "label": {
+            "en": "City's historical background",
+            "ku": "پێشینەی مێژووییی شار",
+            "ar": "الخلفية التاريخية للمدينة"
+          }
+        },
+        {
+          "slug": "buildings",
+          "label": {
+            "en": "Documented buildings",
+            "ku": "بینا تۆمارکراوەکان",
+            "ar": "المباني الموثّقة"
+          }
+        },
+        {
+          "slug": "learn",
+          "label": {
+            "en": "Learn",
+            "ku": "فێربوون",
+            "ar": "تعلّم"
+          }
+        },
+        {
+          "slug": "conserve",
+          "label": {
+            "en": "Conserve your building",
+            "ku": "بیناکەت بپارێزە",
+            "ar": "حافظ على مبناك"
+          }
+        }
+      ],
+      "cta": {
+        "title": {
+          "en": "Which building should we record next?",
+          "ku": "کام بینا دەبێت دواتر تۆمار بکەین؟",
+          "ar": "أي مبنى نوثّقه تالياً؟"
+        },
+        "lede": {
+          "en": "Send its name, its location and a photograph. A building that is not recorded today may not be here for us tomorrow.",
+          "ku": "ناو و شوێن و وێنەیەکی بنێرە. ئەو بینایەی ئەمڕۆ تۆمار نەکرێت، لەوانەیە سبەینێ بۆمان نەمێنێت.",
+          "ar": "أرسل اسمه وموقعه وصورة له. المبنى الذي لا يُوثَّق اليوم قد لا يبقى لنا غداً."
+        }
+      }
+    },
+    {
+      "slug": "magazine",
+      "code": "03",
+      "motif": "magazine",
+      "color": {
+        "hero": "#7a5324",
+        "accent": "#f0c188",
+        "ink": "#8a5a1f",
+        "soft": "#f8efe2"
+      },
+      "name": {
+        "en": "Magazine",
+        "ku": "گۆڤار",
+        "ar": "المجلة"
+      },
+      "tagline": {
+        "en": "Writing on heritage, cities and nature",
+        "ku": "نووسین دەربارەی کەلەپوور، شار و سروشت",
+        "ar": "كتابات في التراث والمدن والطبيعة"
+      },
+      "summary": {
+        "en": "Essays, interviews and photo stories from practitioners across the region — the argument that runs alongside the work.",
+        "ku": "وتار، چاوپێکەوتن و چیرۆکی وێنەیی لە کارکەرانی ناوچەکەوە — ئەو گفتوگۆیەی بەلای کارەکەوە دەڕوات.",
+        "ar": "مقالات ومقابلات وقصص مصوّرة من ممارسين في المنطقة — النقاش الذي يسير إلى جانب العمل."
+      },
+      "nav": [
+        {
+          "slug": "articles",
+          "label": {
+            "en": "Articles",
+            "ku": "وتارەکان",
+            "ar": "المقالات"
+          }
+        },
+        {
+          "slug": "issues",
+          "label": {
+            "en": "Issues",
+            "ku": "ژمارەکان",
+            "ar": "الأعداد"
+          }
+        },
+        {
+          "slug": "submit",
+          "label": {
+            "en": "Write for us",
+            "ku": "بۆ ئێمە بنووسە",
+            "ar": "اكتب معنا"
+          }
+        }
+      ],
+      "cta": {
+        "title": {
+          "en": "Write for Khan Magazine.",
+          "ku": "بۆ گۆڤاری خان بنووسە.",
+          "ar": "اكتب لمجلة خان."
+        },
+        "lede": {
+          "en": "We publish in Kurdish, and we are looking for essays, interviews and photo stories from people who work on these buildings.",
+          "ku": "بە کوردی بڵاو دەکەینەوە، و بەدوای وتار، چاوپێکەوتن و چیرۆکی وێنەییدا دەگەڕێین لەلایەن ئەو کەسانەی لەسەر ئەم بینایانە کار دەکەن.",
+          "ar": "ننشر بالكردية، ونبحث عن مقالات ومقابلات وقصص مصوّرة ممّن يعملون على هذه المباني."
+        }
+      }
+    },
+    {
+      "slug": "bim",
+      "code": "04",
+      "motif": "bim",
+      "color": {
+        "hero": "#3f4650",
+        "accent": "#c58848",
+        "ink": "#5b6270",
+        "soft": "#eceef1"
+      },
+      "name": {
+        "en": "BIM",
+        "ku": "BIM",
+        "ar": "BIM"
+      },
+      "tagline": {
+        "en": "Building Information Modelling",
+        "ku": "مۆدێلکردنی زانیاریی بینا",
+        "ar": "نمذجة معلومات البناء"
+      },
+      "summary": {
+        "en": "Surveys become coordinated models that carry data — materials, condition, phasing — and not geometry alone. This is the bridge between what we record and what gets built.",
+        "ku": "پشکنینەکان دەبنە مۆدێلی ڕێکخراو کە زانیاری هەڵدەگرن — کەرەستە، دۆخ و قۆناغەکان — نەک تەنها شێوەی ئەندازەیی. ئەمە ئەو پردەیە لەنێوان ئەوەی تۆماری دەکەین و ئەوەی بنیات دەنرێت.",
+        "ar": "تتحوّل المسوحات إلى نماذج منسّقة تحمل البيانات — المواد والحالة ومراحل البناء — لا الهندسة وحدها. هذا هو الجسر بين ما نوثّقه وما يُبنى."
+      },
+      "nav": [
+        {
+          "slug": "services",
+          "label": {
+            "en": "Services",
+            "ku": "خزمەتگوزارییەکان",
+            "ar": "الخدمات"
+          }
+        },
+        {
+          "slug": "workflow",
+          "label": {
+            "en": "Scan to BIM",
+            "ku": "لە سکانەوە بۆ BIM",
+            "ar": "من المسح إلى BIM"
+          }
+        },
+        {
+          "slug": "standards",
+          "label": {
+            "en": "Standards",
+            "ku": "ستانداردەکان",
+            "ar": "المعايير"
+          }
+        }
+      ],
+      "cta": {
+        "title": {
+          "en": "Have a building that needs modelling?",
+          "ku": "بینایەکت هەیە پێویستی بە مۆدێلکردن بێت؟",
+          "ar": "هل لديك مبنى يحتاج إلى نمذجة؟"
+        },
+        "lede": {
+          "en": "Tell us what the model is for — a repair budget, a permit, a thesis — and we will tell you the level of detail it needs.",
+          "ku": "پێمان بڵێ مۆدێلەکە بۆ چییە — بودجەی چاککردنەوە، مۆڵەت، نامەیەکی زانستی — و ئێمەش ئاستی ووردی پێویستت پێ دەڵێین.",
+          "ar": "أخبرنا لماذا تريد النموذج — ميزانية إصلاح أو رخصة أو أطروحة — ونخبرك بمستوى التفصيل اللازم."
+        }
+      }
+    },
+    {
+      "slug": "activities",
+      "code": "05",
+      "motif": "activities",
+      "color": {
+        "hero": "#16171a",
+        "accent": "#c58848",
+        "ink": "#3d3f45",
+        "soft": "#eceded"
+      },
+      "name": {
+        "en": "Activities",
+        "ku": "چالاکییەکان",
+        "ar": "الأنشطة"
+      },
+      "tagline": {
+        "en": "Workshops, training and public programmes",
+        "ku": "وۆرکشۆپ، ڕاهێنان و پڕۆگرامی گشتی",
+        "ar": "ورش وتدريب وبرامج عامة"
+      },
+      "summary": {
+        "en": "Where the knowledge moves. Craft training, field schools, public walks and school programmes across Kurdistan and Iraq.",
+        "ku": "ئەو شوێنەی زانیاری تێیدا دەجوڵێت. ڕاهێنانی پیشە، قوتابخانەی مەیدانی، پیاسەی گشتی و پڕۆگرامی قوتابخانەکان بە درێژایی کوردستان و عێراق.",
+        "ar": "حيث تنتقل المعرفة. تدريب حرفي ومدارس ميدانية وجولات عامة وبرامج مدرسية في كردستان والعراق."
+      },
+      "nav": [
+        {
+          "slug": "events",
+          "label": {
+            "en": "Events",
+            "ku": "ڕووداوەکان",
+            "ar": "الفعاليات"
+          }
+        },
+        {
+          "slug": "training",
+          "label": {
+            "en": "Training",
+            "ku": "ڕاهێنان",
+            "ar": "التدريب"
+          }
+        },
+        {
+          "slug": "volunteer",
+          "label": {
+            "en": "Volunteer",
+            "ku": "خۆبەخشی",
+            "ar": "التطوع"
+          }
+        }
+      ],
+      "cta": {
+        "title": {
+          "en": "Come and learn a trade.",
+          "ku": "وەرە و پیشەیەک فێر بە.",
+          "ar": "تعال وتعلّم حرفة."
+        },
+        "lede": {
+          "en": "Lime plaster, stone, timber and survey — taught on real buildings by the craftspeople who still know how.",
+          "ku": "گەچ، بەرد، دار و پشکنین — لەسەر بینای ڕاستەقینە فێر دەکرێن لەلایەن ئەو پیشەوەرانەی هێشتا دەیزانن.",
+          "ar": "الجص والحجر والخشب والمسح — تُدرَّس على مبانٍ حقيقية على يد الحرفيين الذين ما زالوا يعرفون."
+        }
+      }
+    },
+    {
+      "slug": "competitions",
+      "code": "06",
+      "motif": "competitions",
+      "color": {
+        "hero": "#5d5a4d",
+        "accent": "#e6e0cc",
+        "ink": "#6d6a58",
+        "soft": "#f0eee6"
+      },
+      "name": {
+        "en": "Competitions",
+        "ku": "پێشبڕکێکان",
+        "ar": "المسابقات"
+      },
+      "tagline": {
+        "en": "Open calls, briefs and awards",
+        "ku": "بانگەوازی کراوە، بەرنامە و خەڵات",
+        "ar": "دعوات مفتوحة وبرامج وجوائز"
+      },
+      "summary": {
+        "en": "Open competitions for architects, students and photographers — briefs that put real sites and real questions in front of people.",
+        "ku": "پێشبڕکێی کراوە بۆ تەلارساز، قوتابی و وێنەگر — بەرنامەکان شوێنی ڕاستەقینە و پرسیاری ڕاستەقینە دەخەنە بەردەم خەڵک.",
+        "ar": "مسابقات مفتوحة للمعماريين والطلبة والمصوّرين — برامج تضع مواقع حقيقية وأسئلة حقيقية أمام الناس."
+      },
+      "nav": [
+        {
+          "slug": "open",
+          "label": {
+            "en": "Open calls",
+            "ku": "بانگەوازە کراوەکان",
+            "ar": "الدعوات المفتوحة"
+          }
+        },
+        {
+          "slug": "results",
+          "label": {
+            "en": "Results",
+            "ku": "ئەنجامەکان",
+            "ar": "النتائج"
+          }
+        },
+        {
+          "slug": "rules",
+          "label": {
+            "en": "Rules & FAQ",
+            "ku": "ڕێساکان و پرسیارەکان",
+            "ar": "القواعد والأسئلة"
+          }
+        }
+      ],
+      "cta": {
+        "title": {
+          "en": "Enter the next open call.",
+          "ku": "بەشداری بانگەوازی داهاتوو بکە.",
+          "ar": "شارك في الدعوة المفتوحة القادمة."
+        },
+        "lede": {
+          "en": "Free to enter, anonymous judging, and the jury publishes its reasoning for every shortlisted entry.",
+          "ku": "بەشداری بێبەرامبەرە، دادوەری بێناوە، و دەستەی دادوەران بۆ هەموو ناردنێکی هەڵبژێردراو ڕوونکردنەوەکەی بڵاو دەکاتەوە.",
+          "ar": "المشاركة مجانية، والتحكيم مجهول الهوية، وتنشر اللجنة تعليلها لكل مشاركة مرشّحة."
+        }
+      }
+    }
+  ]
+}

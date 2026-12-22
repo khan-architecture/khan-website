@@ -1,0 +1,57 @@
+{
+  "brand": {
+    "name": "KHAN",
+    "tagline": {
+      "en": "Knowledge of Heritage, Architecture and Nature",
+      "ku": "زانین لە کەلەپوور، تەلارسازی و سروشت",
+      "ar": "معرفة التراث والعمارة والطبيعة"
+    },
+    "shortDescription": {
+      "en": "A non-governmental organization documenting, protecting and reimagining the built and natural heritage of Kurdistan and Iraq.",
+      "ku": "ڕێکخراوێکی نەحکوومی کە کەلەپووری بنیاتنراو و سروشتی کوردستان و عێراق تۆمار دەکات، دەیپارێزێت و لە نوێوە دەیخوێنێتەوە.",
+      "ar": "منظمة غير حكومية توثّق وتحمي وتعيد تصوّر التراث المعماري والطبيعي في كردستان والعراق."
+    }
+  },
+  "contact": {
+    "email": "info@khan-architecture.org",
+    "phone": "+964 750 324 0323",
+    "address": {
+      "en": "Erbil, Kurdistan Region, Iraq",
+      "ku": "هەولێر، هەرێمی کوردستان، عێراق",
+      "ar": "أربيل، إقليم كردستان، العراق"
+    },
+    "hours": {
+      "en": "Sunday – Thursday, 9:00 – 17:00",
+      "ku": "یەکشەممە – پێنجشەممە، ٩:٠٠ – ١٧:٠٠",
+      "ar": "الأحد – الخميس، ٩:٠٠ – ١٧:٠٠"
+    }
+  },
+  "social": [
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/khan_organization",
+      "icon": "instagram"
+    },
+    {
+      "name": "Facebook",
+      "url": "https://www.facebook.com/share/1AM5tBTEkL/",
+      "icon": "facebook"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/company/khan-organization-for-architecture-environment/",
+      "icon": "linkedin"
+    }
+  ],
+  "legal": {
+    "registration": {
+      "en": "Registered non-governmental organization",
+      "ku": "ڕێکخراوی نەحکوومی تۆمارکراو",
+      "ar": "منظمة غير حكومية مسجلة"
+    }
+  },
+  "site": {
+    "domain": "khan-architecture.org",
+    "url": "https://www.khan-architecture.org"
+  }
+}

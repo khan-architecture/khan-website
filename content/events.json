@@ -1,0 +1,127 @@
+{
+  "items": [
+    {
+      "slug": "lime-plaster-workshop",
+      "date": "2026-09-12",
+      "endDate": "2026-09-14",
+      "image": "",
+      "status": "open",
+      "kind": {
+        "en": "Workshop",
+        "ku": "وۆرکشۆپ",
+        "ar": "ورشة"
+      },
+      "place": {
+        "en": "Erbil Citadel",
+        "ku": "قەڵای هەولێر",
+        "ar": "قلعة أربيل"
+      },
+      "title": {
+        "en": "Lime plaster: three-day intensive",
+        "ku": "گەچی کلس: کورسی چڕی سێ ڕۆژە",
+        "ar": "جصّ الجير: دورة مكثفة لثلاثة أيام"
+      },
+      "summary": {
+        "en": "Hands-on training in mixing, applying and repairing traditional lime plaster, taught by the citadel workshop craftspeople.",
+        "ku": "ڕاهێنانی دەستیی تێکەڵکردن، داخستن و چاککردنەوەی گەچی کلسی نەریتی، لەلایەن پیشەوەرانی وۆرکشۆپی قەڵاوە فێر دەکرێت.",
+        "ar": "تدريب عملي على خلط جصّ الجير التقليدي وتطبيقه وإصلاحه، يقدّمه حرفيو ورش القلعة."
+      },
+      "body": {
+        "en": [
+          "Twelve places. No prior experience needed, but you will be on your feet and covered in lime by the end of day one.",
+          "Materials and lunch included. Certificate of attendance issued by KHAN."
+        ],
+        "ku": [
+          "دوازدە شوێن. پێویست بە ئەزموونی پێشوو ناکات، بەڵام تا کۆتایی ڕۆژی یەکەم لەسەر پێ دەبیت و گەچ داتدەپۆشێت.",
+          "کەرەستە و نانی نیوەڕۆ لەخۆدەگرێت. بڕوانامەی بەشداری لەلایەن خانەوە دەدرێت."
+        ],
+        "ar": [
+          "اثنا عشر مقعداً. لا حاجة لخبرة سابقة، لكنك ستكون واقفاً ومغطى بالجير بنهاية اليوم الأول.",
+          "المواد والغداء مشمولة. تُصدر خان شهادة حضور."
+        ]
+      }
+    },
+    {
+      "slug": "amedi-field-school",
+      "date": "2026-07-05",
+      "endDate": "2026-07-19",
+      "image": "",
+      "status": "open",
+      "kind": {
+        "en": "Field school",
+        "ku": "قوتابخانەی مەیدانی",
+        "ar": "مدرسة ميدانية"
+      },
+      "place": {
+        "en": "Amedi, Duhok",
+        "ku": "ئامێدی، دهۆک",
+        "ar": "العمادية، دهوك"
+      },
+      "title": {
+        "en": "Amedi summer field school",
+        "ku": "قوتابخانەی مەیدانیی هاوینی ئامێدی",
+        "ar": "المدرسة الميدانية الصيفية في العمادية"
+      },
+      "summary": {
+        "en": "Two weeks of measured survey, terrace recording and photogrammetry for architecture and engineering students.",
+        "ku": "دوو هەفتە پشکنینی پێوراو، تۆمارکردنی تەراسە و فۆتۆگرامێتری بۆ قوتابیانی تەلارسازی و ئەندازیاری.",
+        "ar": "أسبوعان من المسح المقيس وتسجيل المدرّجات والمسح التصويري لطلبة العمارة والهندسة."
+      },
+      "body": {
+        "en": [
+          "Travel and accommodation covered for accepted participants. Applications close six weeks before the start date.",
+          "Work produced during the school enters the public archive with participants credited."
+        ],
+        "ku": [
+          "خەرجیی گەشت و نیشتەجێبوون بۆ بەشداربووە پەسەندکراوەکان دابین دەکرێت. داواکاری شەش هەفتە پێش ڕۆژی دەستپێکردن دادەخرێت.",
+          "ئەو کارەی لە ماوەی قوتابخانەکەدا بەرهەم دێت دەچێتە ناو ئەرشیفی گشتییەوە و ناوی بەشداربووان دەنووسرێت."
+        ],
+        "ar": [
+          "السفر والإقامة مغطّيان للمشاركين المقبولين. تُغلق الطلبات قبل ستة أسابيع من تاريخ البدء.",
+          "يدخل العمل المنتَج خلال المدرسة إلى الأرشيف العام مع ذكر أسماء المشاركين."
+        ]
+      }
+    },
+    {
+      "slug": "old-city-walk",
+      "date": "2026-06-06",
+      "endDate": "",
+      "image": "",
+      "status": "past",
+      "kind": {
+        "en": "Public walk",
+        "ku": "پیاسەی گشتی",
+        "ar": "جولة عامة"
+      },
+      "place": {
+        "en": "Old City, Mosul",
+        "ku": "شاری کۆن، موسڵ",
+        "ar": "المدينة القديمة، الموصل"
+      },
+      "title": {
+        "en": "Reading the old city on foot",
+        "ku": "خوێندنەوەی شارە کۆنەکە بە پێ",
+        "ar": "قراءة المدينة القديمة سيراً"
+      },
+      "summary": {
+        "en": "A free two-hour walk through the Old City, reading what the surviving facades say about how the city was built.",
+        "ku": "پیاسەیەکی بێبەرامبەری دوو کاتژمێری بە ناو شارە کۆنەکەدا، بۆ خوێندنەوەی ئەوەی ڕووە ماوەکان دەربارەی چۆنیەتیی دروستکردنی شارەکە دەیڵێن.",
+        "ar": "جولة مجانية لساعتين في المدينة القديمة، لقراءة ما تقوله الواجهات الباقية عن كيفية بناء المدينة."
+      },
+      "body": {
+        "en": [
+          "Held twice a year, in spring and autumn. Free, no booking required, all ages.",
+          "Announced here and on our social channels roughly three weeks in advance."
+        ],
+        "ku": [
+          "ساڵی دوو جار بەڕێوە دەچێت، لە بەهار و پاییزدا. بێبەرامبەرە، پێویست بە حیجزکردن ناکات، بۆ هەموو تەمەنێک.",
+          "لێرە و لە کەناڵە کۆمەڵایەتییەکانمان بەنزیکەیی سێ هەفتە پێشتر ڕادەگەیەنرێت."
+        ],
+        "ar": [
+          "تُقام مرتين سنوياً، في الربيع والخريف. مجانية، دون حجز، ولكل الأعمار.",
+          "يُعلن عنها هنا وعلى قنواتنا الاجتماعية قبل نحو ثلاثة أسابيع."
+        ]
+      }
+    }
+  ]
+}

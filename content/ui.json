@@ -1,0 +1,362 @@
+{
+  "nav": [
+    {
+      "slug": "architecture",
+      "label": {
+        "en": "Architecture",
+        "ku": "تەلارسازی",
+        "ar": "العمارة"
+      }
+    },
+    {
+      "slug": "documentation",
+      "label": {
+        "en": "Documentation",
+        "ku": "تۆمارکردن",
+        "ar": "التوثيق"
+      }
+    },
+    {
+      "slug": "magazine",
+      "label": {
+        "en": "Magazine",
+        "ku": "گۆڤار",
+        "ar": "المجلة"
+      }
+    },
+    {
+      "slug": "bim",
+      "label": {
+        "en": "BIM",
+        "ku": "BIM",
+        "ar": "BIM"
+      }
+    },
+    {
+      "slug": "activities",
+      "label": {
+        "en": "Activities",
+        "ku": "چالاکییەکان",
+        "ar": "الأنشطة"
+      }
+    },
+    {
+      "slug": "competitions",
+      "label": {
+        "en": "Competitions",
+        "ku": "پێشبڕکێکان",
+        "ar": "المسابقات"
+      }
+    },
+    {
+      "slug": "about",
+      "label": {
+        "en": "About",
+        "ku": "دەربارە",
+        "ar": "من نحن"
+      }
+    },
+    {
+      "slug": "contact",
+      "label": {
+        "en": "Contact",
+        "ku": "پەیوەندی",
+        "ar": "تواصل"
+      }
+    }
+  ],
+  "footerNav": [
+    {
+      "slug": "approach",
+      "label": {
+        "en": "Approach",
+        "ku": "ڕێبازمان",
+        "ar": "منهجنا"
+      }
+    },
+    {
+      "slug": "impact",
+      "label": {
+        "en": "Impact",
+        "ku": "کاریگەری",
+        "ar": "الأثر"
+      }
+    },
+    {
+      "slug": "news",
+      "label": {
+        "en": "News",
+        "ku": "هەواڵ",
+        "ar": "الأخبار"
+      }
+    },
+    {
+      "slug": "get-involved",
+      "label": {
+        "en": "Get involved",
+        "ku": "بەشداری بکە",
+        "ar": "شارك معنا"
+      }
+    },
+    {
+      "slug": "donate",
+      "label": {
+        "en": "Support KHAN",
+        "ku": "پشتگیری خان",
+        "ar": "ادعم خان"
+      }
+    }
+  ],
+  "strings": {
+    "donate": {
+      "en": "Support KHAN",
+      "ku": "پشتگیری خان بکە",
+      "ar": "ادعم خان"
+    },
+    "readMore": {
+      "en": "Read more",
+      "ku": "زیاتر بخوێنەوە",
+      "ar": "اقرأ المزيد"
+    },
+    "viewProject": {
+      "en": "View project",
+      "ku": "پڕۆژە ببینە",
+      "ar": "عرض المشروع"
+    },
+    "allProjects": {
+      "en": "All projects",
+      "ku": "هەموو پڕۆژەکان",
+      "ar": "كل المشاريع"
+    },
+    "allNews": {
+      "en": "All news",
+      "ku": "هەموو هەواڵەکان",
+      "ar": "كل الأخبار"
+    },
+    "download": {
+      "en": "Download PDF",
+      "ku": "داگرتنی PDF",
+      "ar": "تحميل PDF"
+    },
+    "backTo": {
+      "en": "Back to",
+      "ku": "گەڕانەوە بۆ",
+      "ar": "العودة إلى"
+    },
+    "home": {
+      "en": "Home",
+      "ku": "سەرەکی",
+      "ar": "الرئيسية"
+    },
+    "language": {
+      "en": "Language",
+      "ku": "زمان",
+      "ar": "اللغة"
+    },
+    "menu": {
+      "en": "Menu",
+      "ku": "پێڕست",
+      "ar": "القائمة"
+    },
+    "scroll": {
+      "en": "Scroll",
+      "ku": "بڕۆ خوارەوە",
+      "ar": "مرّر"
+    },
+    "filterAll": {
+      "en": "All",
+      "ku": "هەموو",
+      "ar": "الكل"
+    },
+    "location": {
+      "en": "Location",
+      "ku": "شوێن",
+      "ar": "الموقع"
+    },
+    "relatedWork": {
+      "en": "More projects",
+      "ku": "پڕۆژەی زیاتر",
+      "ar": "مشاريع أخرى"
+    },
+    "moreNews": {
+      "en": "More news",
+      "ku": "هەواڵی زیاتر",
+      "ar": "أخبار أخرى"
+    },
+    "sitemap": {
+      "en": "Explore",
+      "ku": "گەڕان",
+      "ar": "استكشف"
+    },
+    "organization": {
+      "en": "Organization",
+      "ku": "ڕێکخراو",
+      "ar": "المنظمة"
+    },
+    "getInTouch": {
+      "en": "Get in touch",
+      "ku": "پەیوەندیمان پێوە بکە",
+      "ar": "تواصل معنا"
+    },
+    "followUs": {
+      "en": "Follow us",
+      "ku": "شوێنمان بکەوە",
+      "ar": "تابعنا"
+    },
+    "rights": {
+      "en": "All rights reserved.",
+      "ku": "هەموو مافەکان پارێزراون.",
+      "ar": "جميع الحقوق محفوظة."
+    },
+    "privacy": {
+      "en": "Privacy",
+      "ku": "تایبەتمەندی",
+      "ar": "الخصوصية"
+    },
+    "formSuccess": {
+      "en": "Thank you — your message has been sent. We'll be in touch.",
+      "ku": "سوپاس — نامەکەت نێردرا. پەیوەندیت پێوە دەکەین.",
+      "ar": "شكراً — تم إرسال رسالتك. سنتواصل معك."
+    },
+    "formError": {
+      "en": "Something went wrong. Please email us directly.",
+      "ku": "هەڵەیەک ڕوویدا. تکایە ڕاستەوخۆ ئیمەیڵمان بۆ بنێرە.",
+      "ar": "حدث خطأ ما. يرجى مراسلتنا مباشرة."
+    },
+    "notFound": {
+      "en": "Page not found",
+      "ku": "پەڕە نەدۆزرایەوە",
+      "ar": "الصفحة غير موجودة"
+    },
+    "notFoundText": {
+      "en": "The page you are looking for has moved or no longer exists.",
+      "ku": "ئەو پەڕەیەی بەدوایدا دەگەڕێیت گواستراوەتەوە یان ئیتر بوونی نییە.",
+      "ar": "الصفحة التي تبحث عنها انتقلت أو لم تعد موجودة."
+    },
+    "explore": {
+      "en": "Explore the branch",
+      "ku": "لقەکە بگەڕێ",
+      "ar": "استكشف الفرع"
+    },
+    "branches": {
+      "en": "The KHAN network",
+      "ku": "تۆڕی خان",
+      "ar": "شبكة خان"
+    },
+    "elsewhere": {
+      "en": "Elsewhere in KHAN",
+      "ku": "لە شوێنی تری خان",
+      "ar": "في أماكن أخرى من خان"
+    },
+    "inThisBranch": {
+      "en": "In this branch",
+      "ku": "لەم لقەدا",
+      "ar": "في هذا الفرع"
+    },
+    "backToHub": {
+      "en": "KHAN home",
+      "ku": "سەرەکیی خان",
+      "ar": "الصفحة الرئيسية"
+    },
+    "open": {
+      "en": "Open",
+      "ku": "کراوە",
+      "ar": "مفتوح"
+    },
+    "closed": {
+      "en": "Closed",
+      "ku": "داخراو",
+      "ar": "مغلق"
+    },
+    "past": {
+      "en": "Past",
+      "ku": "ڕابردوو",
+      "ar": "سابق"
+    },
+    "deadline": {
+      "en": "Deadline",
+      "ku": "دوا وادە",
+      "ar": "الموعد النهائي"
+    },
+    "upcoming": {
+      "en": "Upcoming",
+      "ku": "داهاتوو",
+      "ar": "القادم"
+    },
+    "register": {
+      "en": "Register",
+      "ku": "تۆمار بکە",
+      "ar": "سجّل"
+    },
+    "apply": {
+      "en": "Apply",
+      "ku": "داوا بکە",
+      "ar": "قدّم"
+    },
+    "readArticle": {
+      "en": "Read",
+      "ku": "بخوێنەرەوە",
+      "ar": "اقرأ"
+    },
+    "viewRecord": {
+      "en": "View record",
+      "ku": "تۆمارەکە ببینە",
+      "ar": "عرض السجل"
+    },
+    "issue": {
+      "en": "Issue",
+      "ku": "ژمارە",
+      "ar": "عدد"
+    },
+    "by": {
+      "en": "By",
+      "ku": "لەلایەن",
+      "ar": "بقلم"
+    },
+    "keyDates": {
+      "en": "Key dates",
+      "ku": "بەروارە گرنگەکان",
+      "ar": "تواريخ مهمة"
+    },
+    "contents": {
+      "en": "Contents",
+      "ku": "ناوەڕۆک",
+      "ar": "المحتويات"
+    },
+    "noItems": {
+      "en": "Nothing here yet — check back soon.",
+      "ku": "هێشتا هیچ لێرە نییە — بەمزووانە سەردانمان بکەرەوە.",
+      "ar": "لا شيء هنا بعد — عد قريباً."
+    },
+    "skipToContent": {
+      "en": "Skip to content",
+      "ku": "بازدان بۆ ناوەڕۆک",
+      "ar": "تخطَّ إلى المحتوى"
+    },
+    "search": {
+      "en": "Search",
+      "ku": "گەڕان",
+      "ar": "بحث"
+    },
+    "searchPlaceholder": {
+      "en": "Search buildings, articles, projects…",
+      "ku": "گەڕان بە دوای بینا، وتار، پڕۆژە…",
+      "ar": "ابحث في المباني والمقالات والمشاريع…"
+    },
+    "searchHint": {
+      "en": "Type at least two letters. Press Esc to close.",
+      "ku": "لانیکەم دوو پیت بنووسە. بۆ داخستن Esc دابگرە.",
+      "ar": "اكتب حرفين على الأقل. اضغط Esc للإغلاق."
+    },
+    "searchEmpty": {
+      "en": "Nothing matched that.",
+      "ku": "هیچ شتێک نەگونجا.",
+      "ar": "لا نتائج مطابقة."
+    },
+    "close": {
+      "en": "Close",
+      "ku": "داخستن",
+      "ar": "إغلاق"
+    }
+  }
+}

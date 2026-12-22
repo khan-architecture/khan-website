@@ -1,0 +1,46 @@
+{
+  "slug": "contact",
+  "title": {
+    "en": "Contact",
+    "ku": "پەیوەندی",
+    "ar": "تواصل"
+  },
+  "description": {
+    "en": "Reach the KHAN team in Erbil, Kurdistan Region — by email or phone — or tell us which building you think we should document next.",
+    "ku": "پەیوەندی بە تیمی خان بکە لە هەولێر، هەرێمی کوردستان — بە ئیمەیڵ یان تەلەفۆن — یان پێمان بڵێ پێتوایە کام بینا دەبێت دواتر تۆمار بکەین.",
+    "ar": "تواصل مع فريق خان في أربيل، إقليم كردستان — بالبريد أو الهاتف — أو أخبرنا أي مبنى ترى أن نوثّقه تالياً."
+  },
+  "blocks": [
+    {
+      "type": "phead",
+      "eyebrow": {
+        "en": "Contact",
+        "ku": "پەیوەندی",
+        "ar": "تواصل"
+      },
+      "title": {
+        "en": "Get in touch",
+        "ku": "پەیوەندیمان پێوە بکە",
+        "ar": "تواصل معنا"
+      },
+      "lede": {
+        "en": "For partnerships, press, commissions, or to report a site at risk.",
+        "ku": "بۆ هاوبەشی، ڕاگەیاندن، ئەرکی سپێردراو، یان بۆ ڕاپۆرتکردنی شوێنێکی مەترسیدار.",
+        "ar": "للشراكات والصحافة والتكليفات، أو للإبلاغ عن موقع مهدَّد."
+      }
+    },
+    {
+      "type": "contact",
+      "title": {
+        "en": "Send a message",
+        "ku": "نامەیەک بنێرە",
+        "ar": "أرسل رسالة"
+      },
+      "lede": {
+        "en": "We read everything that arrives here and aim to reply within a week.",
+        "ku": "هەموو ئەوەی بۆ ئێرە دێت دەیخوێنینەوە و هەوڵ دەدەین لە ماوەی هەفتەیەکدا وەڵام بدەینەوە.",
+        "ar": "نقرأ كل ما يصل إلى هنا ونسعى للرد خلال أسبوع."
+      }
+    }
+  ]
+}
