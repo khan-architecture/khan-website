@@ -175,6 +175,37 @@ module.exports = function buildConfig(opts) {
     locale: 'en',
     collections: [
       {
+        name: 'inbox', label: 'Inbox', label_singular: 'Inbox item',
+        description: 'Drop photos and rough notes here and Claude turns them into a finished entry — three languages, right branch, right fields. ' +
+          'Nothing goes live: it comes back as a draft for you to check. Write in Kurdish, English or Arabic, whichever is quickest.',
+        folder: 'content/inbox', create: true, delete: true,
+        extension: 'json', format: 'json',
+        slug: '{{year}}-{{month}}-{{day}}-{{hour}}{{minute}}{{second}}',
+        summary: '{{notes}}',
+        fields: [
+          { name: 'notes', label: 'Your notes', widget: 'text',
+            hint: 'Anything you know: what it is, where, when, who, why it matters. Rough is fine — full sentences are not needed. Leave out what you are unsure of rather than guessing; it will not be invented for you.' },
+          { name: 'photos', label: 'Photos', widget: 'list', required: false,
+            hint: 'Up to 8. Claude looks at them and writes the captions.',
+            field: { name: 'image', label: 'Photo', widget: 'image', allow_multiple: false } },
+          { name: 'hint', label: 'What is this?', widget: 'select', default: 'auto', required: false,
+            hint: 'Leave on "Work it out" unless it files it in the wrong place.',
+            options: [
+              { label: 'Work it out from my notes', value: 'auto' },
+              { label: 'A documented building', value: 'records' },
+              { label: 'A news item', value: 'news' },
+              { label: 'An event or activity', value: 'events' },
+              { label: 'An architecture project', value: 'projects' },
+              { label: 'A magazine article', value: 'articles' },
+              { label: 'A competition', value: 'competitions' },
+              { label: 'A publication', value: 'publications' }
+            ]},
+          { name: 'date', label: 'Date it happened', widget: 'datetime', required: false,
+            format: 'YYYY-MM-DD', date_format: 'YYYY-MM-DD', time_format: false,
+            hint: 'Leave empty for today.' }
+        ]
+      },
+      {
         name: 'pages', label: 'Pages', label_singular: 'Page',
         description: 'Every page on the site. Each page is a stack of sections you can reorder, add to or remove.',
         files: [
