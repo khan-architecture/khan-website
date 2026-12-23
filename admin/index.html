@@ -17,20 +17,13 @@
 </head>
 <body>
   <div id="splash"><div><h1>KHAN</h1><p>Loading the content manager…</p></div></div>
-  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+  <!-- Login is GitHub OAuth, brokered by Netlify. The old Netlify Identity
+       widget is deliberately not loaded: Git Gateway is deprecated. -->
   <script src="https://unpkg.com/decap-cms@^3.8.4/dist/decap-cms.js"></script>
   <script>
     window.addEventListener('load', function () {
       var s = document.getElementById('splash');
-      setTimeout(function(){ if (s) s.remove(); }, 1200);
-      // After an invite/confirmation link, send the user straight to the editor.
-      if (window.netlifyIdentity) {
-        window.netlifyIdentity.on('init', function (user) {
-          if (!user) {
-            window.netlifyIdentity.on('login', function () { document.location.href = '/admin/'; });
-          }
-        });
-      }
+      setTimeout(function () { if (s) s.remove(); }, 1200);
     });
   </script>
 </body>
