@@ -1,0 +1,64 @@
+name: Organize inbox
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'content/inbox/**'
+  workflow_dispatch:
+
+concurrency:
+  group: organize-inbox
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  organize:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Ask Claude to organize the inbox
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
+        run: node tools/organize.mjs
+
+      - name: Open a pull request
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+
+          if git diff --quiet -- content; then
+            echo "Nothing was organized — no pull request needed."
+            exit 0
+          fi
+
+          BRANCH="ai/inbox-$(date -u +%Y%m%d-%H%M%S)"
+          git config user.name  "KHAN organizer"
+          git config user.email "noreply@khan-architecture.org"
+          git checkout -b "$BRANCH"
+          git add content
+          git commit -m "Organize inbox items"
+          git push -u origin "$BRANCH"
+
+          BODY_FILE=.organizer-summary.md
+          [ -f "$BODY_FILE" ] || echo "Inbox items organized." > "$BODY_FILE"
+
+          gh pr create \
+            --base main \
+            --head "$BRANCH" \
+            --title "Inbox: new content ready to review" \
+            --body-file "$BODY_FILE"
+
+      - name: Report failures
+        if: failure()
+        run: echo "::warning::The organizer failed. Inbox items were left in place and will be retried."
