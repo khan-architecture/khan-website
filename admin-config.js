@@ -161,7 +161,11 @@ const pageFile = (name, label, file) => ({
 
 module.exports = function buildConfig(opts) {
   return {
-    backend: { name: 'git-gateway', branch: opts.branch || 'main' },
+    backend: {
+      name: 'github',
+      repo: process.env.CMS_REPO || 'khan-architecture/khan-website',
+      branch: opts.branch || 'main'
+    },
     local_backend: true,
     media_folder: 'src/img/uploads',
     public_folder: '/assets/img/uploads',
